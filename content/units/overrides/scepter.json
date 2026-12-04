@@ -1,0 +1,103 @@
+{
+	"details": "于混沌中开辟天地\n多亏原型机‘混沌’的大量实战经验，此机型日趋完善",
+	"armor": 20,
+	"health": 20000,
+	"weapons": [
+		{
+			"name": "权杖",
+			"reload": 45,
+			"shoot": {
+				"shots": 4,
+				"shotDelay": 3
+			},
+			"x": 16,
+			"y": 0,
+			"shootY": 10,
+			"rotate": false,
+			"inaccuracy": 3,
+			"shootSound": "shootScepter",
+			"alternate": true,
+			"top": false,
+			"ejectEffect": "casing4",
+			"shake": 3,
+			"bullet": {
+				"damage": 40,
+				"splashDamage": 45,
+				"splashDamageRadius": 35,
+				"lightningDamage": 30,
+				"lightning": 3,
+				"lightningLength": 7,
+				"lightningLengthRand": 3,
+				"frontColor":"FFFFFF",
+				"backColor":"F3E979",
+				"hitColor":"F3E979",
+				"status": "shocked",
+				"speed": 6,
+				"lifetime": 42,
+				"smokeEffect": "shootBig",
+				"width": 10,
+				"height": 15,
+				"hitEffect": "flakExplosionBig",
+				"despawnEffect": "flakExplosionBig",
+				"bulletInterval": 4,
+				"intervalBullet":{
+					"type":"LightningBulletType",
+					"damage": 8,
+					"lightningLength": 3,
+					"lightningLengthRand": 4,
+					"lightningColor":"F3E979"
+				}
+			}
+		},
+		{
+			"name": "权杖2",
+			"reload": 9,
+			"x": 10,
+			"y": 7,
+			"rotate": true,
+			"rotateSpeed": 9,
+			"inaccuracy": 0,
+			"alternate": true,
+			"ejectEffect": "casing1",
+			"shootSound":"shootScepterSecondary",			
+			"bullet": {
+				"damage": 20,
+				"speed": 12,
+				"lifetime": 18,
+				"width": 4.5,
+				"height": 35,
+				"trailChance": 0.167,
+				"trailColor":"F9C27A",
+				"trailEffect":"bulletSparkSmokeTrailSmall",
+				"trailSpread":12,
+				"shootEffect":"shootScepterSecondary",
+				"hitEffect":"hitScepterSecondary"
+			}
+		},
+		{
+			"name": "权杖2",
+			"reload": 12,
+			"x": 10,
+			"y": -8,
+			"rotate": true,
+			"rotateSpeed": 9,
+			"inaccuracy": 0,
+			"alternate": true,
+			"ejectEffect": "casing1",
+			"shootSound":"shootScepterSecondary",
+			"bullet": {
+				"damage": 20,
+				"speed": 12,
+				"lifetime": 18,
+				"width": 4.5,
+				"height": 35,
+				"trailChance": 0.167,
+				"trailColor":"F9C27A",
+				"trailEffect":"bulletSparkSmokeTrailSmall",
+				"trailSpread":12,
+				"shootEffect":"shootScepterSecondary",
+				"hitEffect":"hitScepterSecondary"
+			}
+		}
+	]
+}

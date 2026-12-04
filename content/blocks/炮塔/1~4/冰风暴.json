@@ -1,0 +1,96 @@
+{
+	"type": "PowerTurret",
+	"name": "冰风暴",
+	"targetAir": true,
+	"targetGround": true,
+	"health": 1200,
+	"size": 2,
+	"heatColor": "turretHeat",
+	"shootSound": "JG1",
+	"shake": 0.2,
+	"inaccuracy": 3,
+	"recoil": 2,
+	"shoot": {
+		"type": "ShootAlternate",
+		"barrels": 2,
+		"spread": 4
+	},
+	"recoilTime": 10,
+	"shootType": {
+		"type": "BasicBulletType",
+		"damage": 15,
+		"frontColor": "FFFFFF",
+		"backColor": "87CEEB",
+		"hitColor": "87CEEB",
+		"width": 4,
+		"height": 8,	   
+		"trailLength": 2.2,
+		"trailWidth": 1,
+		"trailColor": "87CEEB",
+		"pierce": true,
+		"pierceCap": 4,
+		"status": "freezing",
+		"statusDuration": 180,
+		"speed": 7.5,
+		"lifetime": 28.66667,
+		"ammoMultiplier": 1,
+		"hitEffect": {
+			"type":"MultiEffect",
+			"effects":[
+				{
+					"type": "WaveEffect",
+					"lifetime": 8,
+					"sizeFrom": 0,
+					"sizeTo": 8,
+					"strokeFrom": 1,
+					"strokeTo": 0,
+					"colorFrom": "FFFFFF",
+					"colorTo": "87CEEB"
+					},"hitBulletColor"
+				]
+			},
+			"despawnEffect": {
+				"type": "WaveEffect",
+				"lifetime": 8,
+				"sizeFrom": 0,
+				"sizeTo": 8,
+				"strokeFrom": 1,
+				"strokeTo": 0,
+				"colorFrom": "FFFFFF",
+				"colorTo": "87CEEB"
+			},
+			"shootEffect": {
+				"type":"MultiEffect",
+				"effects":[
+					"shootSmallColor",
+					{
+						"type": "WaveEffect",
+						"lifetime": 8,
+						"sizeFrom": 0,
+						"sizeTo": 8,
+						"strokeFrom": 1,
+						"strokeTo": 0,
+						"colorFrom": "FFFFFF",
+						"colorTo": "87CEEB"
+					}
+					]
+				}
+		},
+		"consumes": {
+			"power": 6,
+			"coolant": {
+				"amount": 0.2,
+				"optional": true
+			}
+		},
+		"reload": 5,
+		"rotateSpeed": 13,
+		"range": 200,
+		"category": "turret",
+		"research": "电极",
+		"requirements": [
+			"copper/90",
+			"lead/100",
+			"silicon/90"
+		]
+	}

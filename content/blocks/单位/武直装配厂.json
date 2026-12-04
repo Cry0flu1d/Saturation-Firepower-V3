@@ -1,0 +1,45 @@
+{
+	"type": "UnitAssembler",
+	"name": "武直构建空港",
+	"health": 3600,
+	"size": 6,
+	"liquidCapacity": 200,
+	"consumes": {
+		"power": 15
+	},
+	"areaSize": 10,
+	"plans": [
+		{
+			"unit": "翎羽",
+			"time": 4200,
+			"requirements": [
+				"饱和火力-基础收容块/6"
+			],
+			"liquidReq":[
+				"cryofluid/1"
+			]
+		},
+		{
+			"unit": "游龙",
+			"time": 12000,
+			"requirements": [
+				"饱和火力-基础收容块/8",
+				"饱和火力-裂位收容块/1",
+				"饱和火力-装甲收容块/1"
+			],
+			"liquidReq":[
+				"cryofluid/3"
+			]
+		}
+	],
+	"droneType": "组装机",
+	"requirements": [
+		"titanium/650",
+		"phase-fabric/200",
+		"硅钢/350",
+		"纳米核/200",
+		"二级协议/1"
+	],
+	"research": {"parent": "特种工厂"},
+	"category": "units"
+}

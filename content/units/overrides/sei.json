@@ -1,0 +1,76 @@
+{
+	"details": "换用合金导弹发射器与水冷幽灵炮",
+	"health": 24800,
+	"armor": 18,
+	"faceTarget": false,
+	"weapons": [
+		{
+			"name": "蛟龙1",
+			"mirror": false,
+			"x": 0,
+			"y": 0,
+			"reload": 72,
+			"shoot": {
+				"shots": 8,
+				"shotDelay": 1
+			},
+			"shootSound": "shootMissile",
+			"rotate": true,
+			"rotateSpeed": 4,
+			"xRand": 6,
+			"inaccuracy": 6,
+			"bullet": {
+				"type": "MissileBulletType",
+				"damage": 55,
+				"shootEffect": "none",
+				"smokeEffect": "none",
+				"frontColor":"FFFFFF",
+				"backColor":"F3E979",
+				"hitColor":"F3E979",
+				"trailColor": "F3E979",
+				"splashDamageRadius": 35,
+				"splashDamage": 55,
+				"lightningDamage": 16,
+				"lightning": 2,
+				"lightningLength": 9,
+				"lightningLengthRand": 3,
+				"hitEffect": "flakExplosionBig",
+				"despawnEffect": "flakExplosion",
+				"width": 8,
+				"height": 9,
+				"speed": 4.5,
+				"lifetime": 70
+			}
+		},
+		{
+			"name": "巫妖1",
+			"reload": 18,
+			"shoot": {
+				"shots": 3,
+				"shotDelay": 3
+			},
+			"shake": 2,
+			"rotate": true,
+			"rotateSpeed": 6.5,
+			"x": 17.5,
+			"y": -16.5,
+			"shootX": 0,
+			"shootY": 7,
+			"inaccuracy": 0,
+			"shootSound": "shootSpectre",
+			"alternate": true,
+			"ejectEffect": "casing3",
+			"bullet": {
+				"damage": 80,
+				"pierce": true,
+				"pierceCap": 2,
+				"pierceBuilding":true,
+				"speed": 8,
+				"lifetime": 35,
+				"shootEffect": "shootBig",
+				"width": 13,
+				"height": 18
+			}
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+    "requirements": [
+		"镄/120",
+		"铬/80",
+		"硅钢/100"
+    ],
+    "type": "StorageBlock",
+    "name": "装甲容器",
+    "size": 2,
+    "health": 1800,
+	"insulated":true,
+	"armor": 22,
+	"placeableLiquid": true,
+    "itemCapacity": 800,
+	"buildCostMultiplier": 0.3,
+    "research": {
+        "parent": "vault",
+        "objectives": [
+            {
+                "type": "SectorComplete",
+                "preset": "湍流河谷"
+            }
+        ]
+    },
+    "category": "effect"
+}

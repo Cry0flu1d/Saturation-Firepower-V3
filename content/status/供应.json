@@ -1,0 +1,40 @@
+{
+	"color": "FEEBB3",
+	"damage": -1.666666666666667,
+	"healthMultiplier": 1.125,
+	"speedMultiplier": 1.1,
+	"damageMultiplier": 1.125,
+	"reloadMultiplier": 1.15,
+	"buildSpeedMultiplier": 1.15,
+	"effectChance": 0.05,
+	"effect": {
+		"type": "MultiEffect",
+		"effects": [
+			{
+				"type": "ParticleEffect",
+				"region":"饱和火力-菱形",
+				"particles": 1,
+				"baseLength": 0,
+				"length": 0,
+				"lifetime": 30,
+				"sizeFrom": 0,
+				"sizeTo": 2,
+				"colorFrom": "FEEBB3",
+				"colorTo": "FEEBB300"
+			},
+			{
+				"type": "ParticleEffect",
+				"startDelay":30,
+				"region":"饱和火力-菱形",
+				"particles": 1,
+				"baseLength": 0,
+				"length": 0,
+				"lifetime": 30,
+				"sizeFrom": 2,
+				"sizeTo": 0,
+				"colorFrom": "FEEBB3",
+				"colorTo": "FEEBB300"
+			}
+		]
+	}
+}

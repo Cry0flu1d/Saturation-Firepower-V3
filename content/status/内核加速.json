@@ -1,0 +1,22 @@
+{
+	"color": "EEC591",
+	"damageMultiplier": 1.2,
+	"speedMultiplier": 1.25,
+	"reloadMultiplier": 1.25,
+	"buildSpeedMultiplier": 1.5,
+	"dragMultiplier": 0.95,
+	"effectChance": 0.4,
+	"effect": {
+		"type": "ParticleEffect",
+		"particles": 2,
+		"baseLength": 26,
+		"length": -25,
+		"lifetime": 20,
+		"spin": 7,
+		"region": "饱和火力-菱形",
+		"sizeFrom": 2,
+		"sizeTo": 0,
+		"colorFrom": "EEC591",
+		"colorTo": "EEC59199"
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"name":"「生气了哦！？」",
+	"show": false,
+	"color": "F37CA9",
+	"damageMultiplier": 1.51,
+	"healthMultiplier": 1.838,
+	"effectChance": 0.22,
+	"effect": {
+		"type": "ParticleEffect",
+		"particles": 1,
+		"baseLength": -30,
+		"length": 30,
+		"lifetime": 30,
+		"spin": 1.6,
+		"interp":"pow3Out",
+		"sizeInterp":"pow3In",
+		"region": "饱和火力-菱形",
+		"sizeFrom": 3,
+		"sizeTo": 0,
+		"colorFrom": "F37CA9",
+		"colorTo": "F37CA9"
+	}
+}

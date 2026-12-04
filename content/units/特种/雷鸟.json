@@ -1,0 +1,233 @@
+{
+    "type": "flying",
+    "name": "雷鸟",
+    "autoFindTarget": true,
+    "speed": 13.5,
+    "drag": 0.068,
+    "accel": 0.028,
+    "rotateSpeed": 4,
+    "immunities": [
+		"休克",
+		"electrified",
+		"slow",
+        "sapped",
+        "干扰"
+	],
+    "ammoCapacity": 120,
+    "hitSize": 32,
+    "flying": true,
+    "itemCapacity": 30,
+    "health": 2500,
+    "armor": 8,
+    "lightRadius": 60,
+    "lightColor": "A9D8FF",
+    "fogRadius": 25,
+    "engineOffset": 8.4,
+    "engineSize": 3.2,
+    "trailLength": 6,
+    "omniMovement": false,
+    "faceTarget": true,
+	"circleTarget": true,
+	"circleTargetRadius": 200,
+    "research": {
+        "parent": "雷鸣"
+    },
+    "engines": [
+        {
+            "x": -7,
+            "y": -9,
+            "radius": 2.5,
+            "rotation": -45
+        },
+        {
+            "x": 7,
+            "y": -9,
+            "radius": 2.4,
+            "rotation": -135
+        }
+    ],
+    "abilities":[
+        
+        {
+            "type":"MoveLightningAbility",
+            "damage": 18,
+            "length": 0,
+            "minSpeed":2,
+            "maxSpeed":5,
+            "chance": 0.33,
+            "bulletSpread":360,
+            "bullet": {
+				"type": "LightningBulletType",
+				"damage": 18,
+                "buildingDamageMultiplier":0.75,
+				"lightningColor":"A9D8FFAA",
+				"hitColor": "A9D8FF",
+				"lightningLength": 8,
+				"lightningType": {
+                    "buildingDamageMultiplier":0.75,
+					"lifetime": 10,
+					"width": 0,
+					"height": 0,
+					"speed": 0.0001,
+					"hitSize": 5,
+					"hittable": false,
+                    "hitColor": "A9D8FF",
+					"hitEffect": "hitLancer",
+					"despawnEffect": "none",
+					"status": "shocked"
+				}
+			}  
+        },
+        {
+            "type":"MoveLightningAbility",
+            "damage": 24,
+            "length": 0,
+            "minSpeed":3.2,
+            "maxSpeed":6,
+            "chance": 0.25,
+            "bulletSpread":360,
+            "bullet": {
+				"type": "LightningBulletType",
+                "buildingDamageMultiplier":0.75,
+				"damage": 24,
+				"lightningColor":"A9D8FFCC",
+				"hitColor": "A9D8FF",
+				"lightningLength": 12,
+				"lightningType": {
+                    "buildingDamageMultiplier":0.75,
+					"lifetime": 10,
+					"width": 0,
+					"height": 0,
+					"speed": 0.0001,
+					"hitSize": 5,
+					"hittable": false,
+                    "hitColor": "A9D8FF",
+					"hitEffect": "hitLancer",
+					"despawnEffect": "none",
+					"status": "shocked"
+				}
+			}    
+        },
+        {
+            "type":"MoveLightningAbility",
+            "damage": 32,
+            "length": 0,
+            "minSpeed":4.5,
+            "maxSpeed":8,
+            "chance": 0.2,
+            "bulletSpread":360,
+            "bullet": {
+				"type": "LightningBulletType",
+                "buildingDamageMultiplier":0.75,
+				"damage": 32,
+				"lightningColor":"A9D8FF",
+				"hitColor": "A9D8FF",
+				"lightningLength": 16,
+				"lightningType": {
+                    "buildingDamageMultiplier":0.75,
+					"lifetime": 10,
+					"width": 0,
+					"height": 0,
+					"speed": 0.0001,
+					"hitSize": 5,
+					"hittable": false,
+                    "hitColor": "A9D8FF",
+					"hitEffect": "hitLancer",
+					"despawnEffect": "none",
+					"status": "shocked"
+				}
+			}    
+        }
+    ],
+    "weapons": [
+        {
+			"name": "雷鸟1",
+			"reload": 120,
+			"x": 11,
+			"y": 1.5,
+			"shoot": {
+				"shots": 4,
+				"shotDelay": 4
+			},
+            "shootStatus": "shielded",
+			"shootStatusDuration": 90,
+			"rotate": false,
+			"top": false,
+            "shootCone": 8,
+			"inaccuracy": 0,
+			"alternate": true,
+			"shootSound": "shootLaser",
+			"bullet": {
+                "type":"MissileBulletType",
+				"reflectable": false,
+				"trailLength": 5,
+				"trailWidth": 3,
+				"trailColor": "A9D8FF",
+				"sprite": "circle-bullet",
+				"shrinkY": 0,
+				"frontColor": "FFFFFF",
+				"backColor": "A9D8FF",
+				"shootEffect": "none",
+				"smokeEffect": {
+					"type": "ParticleEffect",
+					"particles": 4,
+					"interp":"pow10Out",
+					"sizeInterp":"pow3In",
+					"sizeFrom": 3,
+					"sizeTo": 0,
+					"length": 32,
+					"baseLength": 0,
+					"lifetime": 32,
+					"colorFrom": "FFFFFF",
+					"colorTo": "A9D8FF",
+					"cone": 18
+				},
+				"homingRange": 120,
+				"homingPower": 0.33,
+                "despawnHit": true,
+				"damage": 45,
+                "lightningDamage": 24,
+                "lightning": 2,
+                "lightningLength": 3,
+                "lightningLengthRand": 3,
+				"lightningColor":"A9D8FF",
+				"status": "休克",
+				"statusDuration": 40,
+				"armorMultiplier": 0.5,
+				"knockback": 1.5,
+				"hitEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 8,
+							"sizeFrom": 6,
+							"sizeTo": 0,
+							"length": 36,
+							"baseLength": 0,
+							"lifetime": 30,
+							"colorFrom": "A9D8FF",
+							"colorTo": "A9D8FFAA"
+						},
+						{
+							"type": "WaveEffect",
+							"interp": "circleOut",
+							"lifetime": 30,
+							"sizeFrom": 0,
+							"sizeTo": 36,
+							"strokeFrom": 4,
+							"strokeTo": 0,
+							"colorFrom": "A9D8FF",
+							"colorTo": "A9D8FFAA"
+						}
+					]
+				},
+				"despawnEffect": "none",
+				"width": 6,
+				"height": 10,
+				"speed": 6,
+				"lifetime": 50
+			}
+		}
+    ]
+}

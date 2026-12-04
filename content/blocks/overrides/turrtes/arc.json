@@ -1,0 +1,30 @@
+{
+    "range": 120,
+    "consumes": {
+        "power": 2.8
+    },
+    "shootType": {
+        "type": "LightningBulletType",
+        "damage": 19,
+        "lightningLength": 27,
+        "lightningLengthRand": 3,
+        "buildingDamageMultiplier":0.2,
+        "shieldDamageMultiplier": 0.4,
+        "armorMultiplier":0.75,
+        "ammoMultiplier": 1,
+        "lightningType": {
+            "lifetime": 10,
+            "width": 0,
+            "height": 0,
+            "speed": 0.0001,
+            "hitSize": 5,
+            "hittable": false,
+            "hitEffect": "hitLancer",
+            "despawnEffect": "none",
+            "status": "shocked",
+            "buildingDamageMultiplier":0.2,
+            "shieldDamageMultiplier": 0.4,
+            "armorMultiplier":0.75
+        }
+    }
+}

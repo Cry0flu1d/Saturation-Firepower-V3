@@ -1,0 +1,26 @@
+{
+	"type": "Constructor",
+	"name": "载荷组装器",
+	"health": 1800,
+	"minBlockSize": 2,
+	"maxBlockSize": 4,
+	"size": 6,
+	"buildSpeed": 1.0,
+	"liquidCapacity": 30,
+	"filter":["基础收容块","裂位收容块","装甲收容块"],
+	"consumes": {
+		"power": 10
+	},
+	"requirements": [
+		"silicon/500",
+		"phase-fabric/350",
+		"硅钢/600",
+		"thorium/450",
+		"纳米核/200",
+		"二级协议/1"
+	],
+	"category": "units",
+	"research": {
+		"parent": "电鳄装配厂"
+	}
+}

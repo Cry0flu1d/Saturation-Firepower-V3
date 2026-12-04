@@ -1,0 +1,41 @@
+{
+	"color": "F2FF9C",
+	"damage": 120,
+	"healthMultiplier": 0.8,
+	"speedMultiplier": 0.8,
+	"transitionDamage": 1000,
+	"dragMultiplier": 1.8,
+	"effectChance": 0.5,
+	"effect": {
+		"type": "MultiEffect",
+		"effects": [
+			{
+				"type": "ParticleEffect",
+				"particles": 1,
+				"baseLength": 20,
+				"length": 30,
+				"lifetime": 60,
+				"spin": 5,
+				"interp": "fastSlow",
+				"sizeInterp": "pow3In",
+				"region": "饱和火力-星",
+				"sizeFrom": 12,
+				"sizeTo": 0,
+				"colorFrom": "F2FF9C",
+				"colorTo": "F2FF9C"
+			},
+			{
+				"type": "ParticleEffect",
+				"particles": 3,
+				"baseLength": 0,
+				"length": 100,
+				"lifetime": 30,
+				"sizeFrom": 6,
+				"sizeTo": 0,
+				"interp": "fastSlow",
+				"colorFrom": "F2FF9C80",
+				"colorTo": "F2FF9C"
+			}
+		]
+	}
+}

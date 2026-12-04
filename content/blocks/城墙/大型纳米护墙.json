@@ -1,0 +1,61 @@
+{
+	"name": "大型纳米墙",
+	//"type": "Wall",
+	"health": 3200,
+	"armor":8,
+	"flashHit": true,
+	"size": 2,
+	"destroyBullet": {
+		"splashDamage": -400,
+		"splashDamageRadius": 40,
+		"splashDamagePierce": true,
+		"collides": false,
+		"instantDisappear": true,
+		"pierceArmor": true,
+		"hittable": false,
+		"absorbable": false,
+		"status": "修复",
+		"statusDuration": 60,
+		"hitSound": "explosionQuad",
+		"hitSoundVolume": 6,
+		"hitShake": 8,
+		"hitEffect": {
+			"type": "MultiEffect",
+			"effects": [
+				{
+					"type": "ParticleEffect",
+					"particles": 16,
+					"sizeFrom": 6,
+					"sizeTo": 0,
+					"length": 40,
+					"baseLength": 2,
+					"spin": 6,
+					"interp": "pow3Out",
+					"sizeInterp": "pow3In",
+					"region": "饱和火力-三角形",
+					"lifetime": 45,
+					"colorFrom": "97FFA880",
+					"colorTo": "97FFA8"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 30,
+					"sizeFrom": 5,
+					"sizeTo": 45,
+					"strokeFrom": 3,
+					"strokeTo": 0,
+					"colorFrom": "97FFA8",
+					"colorTo": "97FFA8"
+				}
+			]
+		}
+	},
+	"requirements": [
+		"纳米核/20",
+		"silicon/12",
+		"phase-fabric/8"
+	],
+	"buildCostMultiplier": 55,
+	"category": "defense",
+	"research": "纳米护墙"
+}

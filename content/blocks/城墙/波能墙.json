@@ -1,0 +1,29 @@
+{
+	"name": "波能墙",
+	//"type": "Wall",
+	"armor": 20,
+	"lightningChance": 0.1,
+	"lightningDamage": 45,
+	"lightningLength": 20,
+	"health": 2000,
+	"size": 1,
+	"insulated": true,
+	"absorbLasers": true,
+	"buildCostMultiplier": 2.75,
+	"requirements": [
+		"metaglass/2",
+		"硅钢/3",
+		"plastanium/3",
+		"surge-alloy/4"
+	],
+	"category": "defense",
+	"research": {
+		"parent":"surge-wall-large",
+				"objectives": [
+			{
+				"type": "SectorComplete",
+				"preset": "裂位科研站"
+			}
+		]
+	}
+}

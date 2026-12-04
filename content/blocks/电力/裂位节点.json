@@ -1,0 +1,71 @@
+{
+	"type": "PowerNode",
+	"name": "裂位节点",
+	"health": 100,
+	"size": 1,
+	"maxNodes": 18,
+	"laserRange": 19.2,
+	"laserScale": 0.4,
+	"research": "power-node-large",
+	"destroyBullet": {
+		"type": "BasicBulletType",
+		"buildingDamageMultiplier": 5.5,
+		"status": "崩溃",
+		"statusDuration": 180,
+		"splashDamageRadius": 20,
+		"splashDamage": 40,
+		"sprite": "circle-bullet",
+		"frontColor": "FFFFFF",
+		"backColor": "FFF2D6",
+		"width": 4,
+		"height": 4,
+		"hitSound": "explosionQuad",
+		"despawnEffect": {
+			"type": "MultiEffect",
+			"effects": [
+				{
+					"type": "WaveEffect",
+					"lifetime": 16,
+					"sizeFrom": 0,
+					"sizeTo": 20,
+					"strokeFrom": 3,
+					"strokeTo": 1,
+					"interp": "fastSlow",
+					"colorFrom": "F19583",
+					"colorTo": "FFF2D6"
+				},
+				{
+					"type": "ParticleEffect",
+					"particles": 23,
+					"line": true,
+					"lenFrom": 10,
+					"lenTo": 0,
+					"strokeFrom": 1.4,
+					"strokeTo": 0.6,
+					"interp": "fastSlow",
+					"sizeInterp": "pow3In",
+					"length": 25,
+					"baseLength": 8,
+					"lifetime": 35,
+					"colorFrom": "FFF2D6",
+					"colorTo": "FFF2D6d0"
+				}
+			]
+		},
+		"hitEffect": "none",
+		"collides": false,
+		"hittable": false,
+		"absorbable": false,
+		"instantDisappear": true,
+		"speed": 0
+	},
+	"laserColor1": "FFF2D6",
+	"laserColor2": "F19583",
+	"requirements": [
+		"metaglass/8",
+		"plastanium/8",
+		"镄/5",
+		"裂位能/3"
+	],
+	"category": "power"
+}

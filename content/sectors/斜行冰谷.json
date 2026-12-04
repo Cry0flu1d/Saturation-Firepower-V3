@@ -1,0 +1,32 @@
+{
+    "planet": "serpulo",
+    "sector": 231,
+    "difficulty": 10,
+    "research": {
+        "parent": "裂位科研站",
+        "objectives": [
+            {
+                "type": "SectorComplete",
+                "preset": "裂位科研站"
+            },
+            {
+                "type": "SectorComplete",
+                "preset": "霜寒壁垒"
+            },
+            {
+                "type": "SectorComplete",
+                "preset": "desolateRift"
+            }
+        ]
+    },
+    "overrideLaunchDefaults": false,
+    "captureWave": 60,
+    "addStartingItems": false,
+    "isLastSector": true,
+    "allowLaunchSchematics": true,
+    "allowLaunchLoadout": true,
+    "generateIcons": false
+}
+
+
+

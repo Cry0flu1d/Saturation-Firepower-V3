@@ -1,0 +1,74 @@
+{
+    "type": "naval",
+    "name": "冥河",
+    "speed": 1.2,
+    "rotateSpeed": 2.4,
+    "fogRadius": 360,
+    "lightRadius": 360,
+    "hitSize": 38,
+    "trailLength": 42,
+    "waveTrailX": 18.75,
+    "waveTrailY": -11.75,
+    "trailScl": 2.8,
+    "health": 2400,
+    "armor": 12,
+    "range": 600,
+    "maxRange": 600,
+    "faceTarget": false,
+    "research": {
+        "parent": "特种工厂",
+        "objectives": [
+            {
+                "type": "SectorComplete",
+                "preset": "littoralShipyard"
+            }
+        ]
+    },
+        "abilities": [
+        {
+            "type": "RegenAbility",
+            "amount": 1.5
+        }
+    ],
+    "weapons": [
+        {
+            
+            "name": "冥河1",
+            "reload": 600,
+            "x": 0,
+            "y": 16,
+            "rotate": false,
+            "inaccuracy": 0,
+            "shootCone": 360,
+            "alternate": true,
+            "mirror":false,
+            "shootSound": "shootScathe",
+            "shake": 2,
+            "parts":[
+                {
+                    "type": "RegionPart",
+                    "mirror": false,
+                    "outline": false,
+                    "suffix": "-preview",
+                    "layerOffset": 0.001,
+                    "under":true,
+                    "color": "FFFFFF",
+                    "colorTo": "FFFFFF00",
+                    "mixColorTo": "BF92F9",
+                    "mixColor": "FFFFFF00",
+                    "progress": "reload",
+                    "moveY": -10
+                        
+                }
+            ],
+            "bullet": {
+                "keepVelocity": false,
+                "speed": 0,
+                "shootEffect": "none",
+                "smokeEffect": "shootSmokeMissileColor",
+                "hitColor": "BF92F9",
+                "spawnUnit": "冥卫"
+            }
+        }
+    ]
+}

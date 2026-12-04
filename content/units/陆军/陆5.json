@@ -1,0 +1,222 @@
+{
+	"type": "tank",
+	"name": "斩首",
+	"squareShape": true,
+	"omniMovement": false,
+	"rotateMoveFirst": false,
+	"speed": 1,
+	"hitSize": 48,
+	"drownTimeMultiplier": 2.6,
+	"crushDamage": 6,
+		"floorMultiplier": 0.5,
+	"treadRects": [
+		{
+			"x": -86,
+			"y": -108,
+			"width": 42,
+			"height": 112
+		},
+		{
+			"x": -72,
+			"y": -124,
+			"width": 21,
+			"height": 16
+		},
+		{
+			"x": -86,
+			"y": 9,
+			"width": 42,
+			"height": 119
+		}
+	],
+	"targetAir": true,
+	"health": 44800,
+	"armor": 42,
+	"rotateSpeed": 1.22,
+	"itemCapacity": 30,
+	"faceTarget": false,
+	"immunities": [
+		"burning",
+		"shocked"
+	],
+	"targetFlags": [
+		"core",
+		"turret"
+	],
+	"research": "陆4",
+	"requirements": {
+		"block": "tetrative-reconstructor",
+		"previous": "陆4"
+	},
+	"weapons": [
+		{
+			"name": "斩首1",
+			"reload": 110,
+			"x": 0,
+			"y": -0.5,
+			"shootY": 33,
+			"cooldownTime": 100,
+			"rotate": true,
+			"top": true,
+			"rotateSpeed": 1.6,
+			"recoil": 5,
+			"mirror": false,
+			"layerOffset": 0.001,
+			"inaccuracy": 0,
+			"shootSound": "shootTank",
+			"shake": 8,
+			"bullet": {
+				"damage": 300,
+				"splashDamage": 185,
+				"splashDamageRadius": 47,
+				"buildingDamageMultiplier": 3,
+				"speed": 31,
+				"lifetime": 13.5,
+				"maxRange": 480,
+				"status": "崩溃",
+				"statusDuration": 400,
+				"lightning": 2,
+				"lightningDamage": 90,
+				"lightningLength": 10,
+				"lightningLengthRand": 5,
+				"lightningColor": "FEEBB3",
+				"shrinkY": 0,
+				"frontColor": "FFFFFF",
+				"backColor": "FEEBB3",
+				"trailLength": 15,
+				"trailWidth": 2.2,
+				"trailColor": "FEEBB3",
+				"absorbable": false,
+				"pierce": true,
+				"pierceCap": 2,
+				"knockback": 8,
+				"hitEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 9,
+							"sizeFrom": 9,
+							"sizeTo": 0,
+							"length": 55,
+							"baseLength": 0,
+							"lifetime": 15,
+							"colorFrom": "FEEBB3",
+							"colorTo": "FFFFFF",
+							"cone": 40
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 10,
+							"sizeFrom": 2,
+							"sizeTo": 48,
+							"strokeFrom": 10,
+							"strokeTo": 0,
+							"colorFrom": "FEEBB3",
+							"colorTo": "FEEBB3"
+						}
+					]
+				},
+				"shootEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 6,
+							"sizeFrom": 8,
+							"sizeTo": 0,
+							"length": 55,
+							"baseLength": 0,
+							"lifetime": 33,
+							"colorFrom": "FEEBB3",
+							"colorTo": "FFFFFF",
+							"cone": 35
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 10,
+							"sizeFrom": 0,
+							"sizeTo": 30,
+							"strokeFrom": 3,
+							"strokeTo": 0,
+							"colorFrom": "FEEBB3",
+							"colorTo": "FFFFFF"
+						}
+					]
+				},
+				"smokeEffect": "smokeCloud",
+				"width": 16,
+				"height": 28,
+				"hitSound": "explosionQuad",
+				"fragLifeMin": 0.5,
+				"fragBullets": 4,
+				"fragRandomSpread": 30,
+				"fragVelocityMin": 0.3,
+				"fragBullet": {
+					"type": "PointBulletType",
+					"trailEffect": "none",
+					"despawnEffect": "none",
+					"status": "blasted",
+					"hitEffect": {
+						"type": "MultiEffect",
+						"effects": [
+							{
+								"type": "ParticleEffect",
+								"particles": 5,
+								"sizeFrom": 5,
+								"sizeTo": 0,
+								"length": 20,
+								"baseLength": 0,
+								"lifetime": 15,
+								"colorFrom": "FEEBB3",
+								"colorTo": "FEEBB3"
+							},
+							{
+								"type": "WaveEffect",
+								"lifetime": 15,
+								"sizeFrom": 2,
+								"sizeTo": 18,
+								"strokeFrom": 6,
+								"strokeTo": 0,
+								"colorFrom": "FEEBB3",
+								"colorTo": "FEEBB3"
+							},
+							{
+								"type": "WaveEffect",
+								"lifetime": 15,
+								"sizeFrom": 4,
+								"sizeTo": 36,
+								"strokeFrom": 6,
+								"strokeTo": 0,
+								"colorFrom": "FEEBB3",
+								"colorTo": "FEEBB3"
+							}
+						]
+					},
+					"hitSound": "shootLancer",
+					"collides": false,
+					"damage": 185,
+					"splashDamageRadius": 18,
+					"splashDamage": 55,
+					"splashDamagePierce": true,
+					"blockArmorMultiplier": 2,
+					"buildingDamageMultiplier": 3,
+					"lifetime": 8,
+					"speed": 10
+				},
+				"despawnEffect": "bigShockwave"
+			},
+			"parts": [
+				{
+					"type": "RegionPart",
+					"mirror": true,
+					"suffix": "-管",
+					"under": true,
+					"moveY": -4,
+					"heatProgress": "recoil",
+					"progress": "recoil"
+				}
+			]
+		}
+	]
+}

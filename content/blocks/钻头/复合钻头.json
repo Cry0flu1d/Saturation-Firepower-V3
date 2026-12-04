@@ -1,0 +1,32 @@
+{
+	"type":"drill",
+	"name": "复合钻头",
+	"size": 2,
+	"tier": 4,
+	"health": 200,
+	"itemCapacity": 10,
+	"liquidCapacity": 20,
+	"hasItems": true,
+	"drillTime": 125,
+	"drillEffect": "mineBig",
+	"updateEffect": "mineBig",
+	"liquidBoostIntensity": 1.6,
+	"hardnessDrillMultiplier": 55,
+	"consumes": {
+		"liquid": {
+			"liquid": "water",
+			"amount": 0.0666666667,
+			"booster": true,
+			"optional": true
+		}
+	},
+	"drillMultipliers": {
+		"thorium": 0.8
+	},
+	"requirements": [
+		"copper/20",
+		"硅钢/16"
+	],
+	"category": "production",
+	"research": "laser-drill"
+}

@@ -1,0 +1,73 @@
+{
+	"health": 48000,
+	"armor": 20,
+	"weapons": [
+		{
+			"name": "海神1",
+			"reload": 105,
+			"x": 0,
+			"y": 0,
+			"shootY": 10,
+			"cooldownTime": 85,
+			"rotate": true,
+			"rotateSpeed": 5,
+			"mirror": false,
+			"inaccuracy": 0,
+			"shootSound": "shootOmura",
+			"shake": 8,
+			"bullet": {
+				"type": "RailBulletType",
+				"setDefaults": false,
+				"despawnHit": false,
+				"fragOnHit":true,
+				"fragOnDespawn":false,
+				"damage": 1350,
+				"pierce": true,
+				"pierceBuilding": true,
+				"pierceEffect": "railHit",
+				"pointEffect": "railTrail",
+				"hitEffect": "massiveExplosion",
+				"shootEffect": "railShoot",
+				"smokeEffect": "smokeCloud",
+				"lineEffect": {
+					"type":"MultiEffect",
+					"effects":[
+						{
+							"type":"WrapEffect",
+							"effect":"chainLightning",
+							"color":"f9c27a"
+						},
+						{
+							"type":"WrapEffect",
+							"effect":"chainEmp",
+							"color":"f9c27a"
+						}
+					]
+				},				
+				"pierceDamageFactor": 0.125,
+				"length": 720,
+				"despawnEffect": "bigShockwave",
+				"fragRandomSpread": 0,
+				"fragSpread": 15,
+				"fragBullets": 4,
+				"fragVelocityMin": 1,
+				"fragBullet": {
+					"type": "RailBulletType",
+					"damage": 125,
+					"knockback": 8,
+					"impact": true,
+					"pierce": true,
+					"pierceBuilding": true,
+					"pierceCap": 4,
+					"pierceEffect": "railHit",
+					"pointEffect": "railTrail",
+					"hitEffect": "massiveExplosion",
+					"shootEffect": "railShoot",
+					"smokeEffect": "smokeCloud",
+					"despawnEffect": "none",
+					"length": 80
+				}
+			}
+		}
+	]
+}

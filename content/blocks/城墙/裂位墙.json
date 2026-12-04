@@ -1,0 +1,61 @@
+{
+	"name": "裂位墙",
+	//"type": "Wall",
+	"health": 1050,
+	"armor":4,
+	"size": 1,
+	"buildCostMultiplier": 2,
+	"destroyBullet": {
+		"splashDamage": 120,
+		"splashDamageRadius": 30,
+		"lightningColor": "EEC591",
+		"lightningDamage": 88,
+		"lightning": 1,
+		"lightningLength": 7,
+		"buildingDamageMultiplier": 0.25,
+		"collides": false,
+		"instantDisappear": true,
+		"pierceArmor": true,
+		"hittable": false,
+		"absorbable": false,
+		"status": "崩溃",
+		"statusDuration": 480,
+		"hitSound": "explosionQuad",
+		"hitSoundVolume": 6,
+		"hitShake": 4,
+		"hitEffect": {
+			"type": "MultiEffect",
+			"effects": [
+				{
+					"type": "ParticleEffect",
+					"particles": 9,
+					"sizeFrom": 6,
+					"sizeTo": 0,
+					"length": 30,
+					"baseLength": 4,
+					"interp": "pow10Out",
+					"sizeInterp": "pow5In",
+					"lifetime": 65,
+					"colorFrom": "EEC59180",
+					"colorTo": "EEC591"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 18,
+					"sizeFrom": 5,
+					"sizeTo": 30,
+					"strokeFrom": 3,
+					"strokeTo": 0,
+					"colorFrom": "EEC591",
+					"colorTo": "EEC591"
+				}
+			]
+		}
+	},
+	"requirements": [
+		"thorium/3",
+		"裂位能/6"
+	],
+	"category": "defense",
+	"research": "phase-wall-large"
+}

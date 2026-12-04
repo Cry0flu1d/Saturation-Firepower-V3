@@ -1,0 +1,40 @@
+{
+	"color": "FEEBB3",
+	"damage": 2,
+	"transitionDamage": 1000,
+	"healthMultiplier": 0.95,
+	"speedMultiplier": 0.86,
+	"dragMultiplier": 1.14,
+	"effectChance": 0.15,
+	"effect": {
+		"type": "MultiEffect",
+		"effects": [
+			{
+				"type": "ParticleEffect",
+				"particles": 5,
+				"baseLength": 0,
+				"length": 25,
+				"lifetime": 10,
+				"sizeFrom": 2,
+				"sizeTo": 0,
+				"colorFrom": "FEEBB3",
+				"colorTo": "FEEBB3"
+			},
+			{
+				"type": "ParticleEffect",
+				"particles": 2,
+				"line": true,
+				"interp": "slowFast",
+				"strokeFrom": 2,
+				"strokeTo": 0,
+				"lenFrom": 10,
+				"lenTo": 0,
+				"length": 23,
+				"baseLength": 0,
+				"lifetime": 10,
+				"colorFrom": "FEEBB3",
+				"colorTo": "FEEBB3"
+			}
+		]
+	}
+}

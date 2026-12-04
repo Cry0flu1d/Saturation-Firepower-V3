@@ -1,0 +1,97 @@
+{
+	"type": "ShockMine",
+	"name": "瘫痪地雷",
+	"size": 1,
+	"hasShadow": false,
+	"underBullets": true,
+	"health": 50,
+	"tileDamage": 10,
+	"damage": 45,
+	"shots": 6,
+	"length": 12,
+	"tendrils": 0,
+	"bullet":{
+		"type": "LightningBulletType",
+		"damage": 45,
+		"status": "干扰",
+		"statusDuration": 120,
+		"lightningColor": "BFFFDB",
+		"hitColor": "BFFFDB",
+		"lightningLength": 12,
+		"shootEffect": "none",
+		"smokeEffect": "none",
+		"lightningType": {
+			"lifetime": 10,
+			"width": 0,
+			"height": 0,
+			"speed": 0.0001,
+			"hitSize": 5,
+			"hittable": false,
+			"hitColor": "BFFFDB",
+			"hitEffect": "circleColorSpark",
+			"despawnEffect": "none",
+			"status": "干扰",
+			"statusDuration": 120
+		}
+	},
+	"lightningColor": "BFFFDB",
+	"destroyBullet": {
+		"type": "BasicBulletType",
+		"damage": 24,
+		"status": "干扰",
+		"statusDuration": 720,
+		"splashDamageRadius": 50,
+		"splashDamage": 30,
+		"buildingDamageMultiplier": 0.3,
+		"sprite": "circle-bullet",
+		"frontColor": "FFFFFF",
+		"backColor": "BFFFDB",
+		"width": 4,
+		"height": 4,
+		"hitSound": "explosionQuad",
+		"despawnEffect": {
+			"type": "MultiEffect",
+			"effects": [
+				{
+					"type": "WaveEffect",
+					"lifetime": 8,
+					"sizeFrom": 0,
+					"sizeTo": 50,
+					"strokeFrom": 3,
+					"strokeTo": 1,
+					"colorFrom": "25C9AB",
+					"colorTo": "BFFFDB"
+				},
+				{
+					"type": "ParticleEffect",
+					"particles": 23,
+					"line": true,
+					"lenFrom": 10,
+					"lenTo": 0,
+					"strokeFrom": 1.2,
+					"strokeTo": 0.8,
+					"interp": "fastSlow",
+					"sizeInterp": "pow3In",
+					"length": 45,
+					"baseLength": 8,
+					"lifetime": 35,
+					"colorFrom": "BFFFDB",
+					"colorTo": "BFFFDBd0"
+				}
+			]
+		},
+		"hitEffect": "none",
+		"collidesAir": false,
+		"collides": false,
+		"hittable": false,
+		"absorbable": false,
+		"instantDisappear": true,
+		"speed": 0
+	},
+	"category": "effect",
+	"research": "shock-mine",
+	"requirements": [
+		"titanium/15",
+		"泰勒合金/2"
+	]
+}

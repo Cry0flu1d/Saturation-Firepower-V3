@@ -1,0 +1,23 @@
+{
+	"health": 110,
+	"size": 1,
+	"speed": 1,
+	"update": "true",
+	"hasItems": "true",
+	"type": "Unloader",
+	"name": "高速卸载器",
+	"group": "transportation",
+	"requirements": [
+		"thorium/20",
+		"silicon/10",
+		"硅钢/15"
+	],
+	"category": "distribution",
+	"research": {
+		"parent":"unloader",
+		"objectives": [
+			{"type": "SectorComplete","preset": "纳米构造中心"}
+		]
+
+}
+}

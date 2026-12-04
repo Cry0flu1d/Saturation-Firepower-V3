@@ -1,0 +1,33 @@
+{
+	"type": "PointDefenseTurret",
+	"name": "折跃光束",
+	"size": 2,
+	"health": 1380,
+	"range": 187,
+	"canOverdrive": false,
+	"hasPower": true,
+	"shootLength": 10,
+	"bulletDamage": 88,
+	"retargetTime": 2.5,
+	"reload": 1,
+	"beamEffect":{
+		"type": "WrapEffect",
+		"effect": "pointBeam",
+		"color": "FEEBB3"
+	},
+	"hitEffect":{
+		"type": "WrapEffect",
+		"effect": "pointHit",
+		"color": "FEEBB3"
+	},
+	"consumes": {
+		"power": 15
+	},
+	"requirements": [
+		"silicon/160",
+		"surge-alloy/60",
+		"裂位能/70"
+	],
+	"category": "turret",
+	"research": "segment"
+}

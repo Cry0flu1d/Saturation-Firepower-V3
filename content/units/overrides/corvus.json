@@ -1,0 +1,59 @@
+{
+	"health": 38900,
+	"armor": 22,
+	"speed": 0.35,
+	"rotateSpeed": 1.6,
+	"details": "新的底盘与能源分配系统，搭载直线爆破光束与高强度装甲，更适应前进压制。",
+	"immunities":["electrified","休克"],
+	"weapons": [
+		{
+			"name": "死星1",
+			"shootSound": "shootCorvus",
+			"chargeSound": "chargeCorvus",
+			"top": false,
+			"mirror": false,
+			"shake": 14,
+			"x": 0,
+			"y": 0,
+			"shootY": 5,
+			"reload": 360,
+			"recoil": 0,
+			"cooldownTime": 350,
+			"shootStatusDuration": 130,
+			"shootStatus": "重载",
+			"parentizeEffects": true,
+			"shoot": {
+				"type": "ShootPattern",
+				"firstShotDelay": 60
+			},
+			"bullet": {
+				"type": "LaserBulletType",
+				"length": 550,
+				"damage": 350,
+				"splashDamage": 650,
+				"splashDamageRadius": 40,
+				"width": 75,
+				"lifetime": 70,
+				"lightningColor": "98FFA9",
+				"lightningSpacing": 32,
+				"lightningLength": 5,
+				"lightningDelay": 1.1,
+				"lightningLengthRand": 15,
+				"lightningDamage": 90,
+				"lightningAngleRand": 40,
+				"largeHit": true,
+				"sideAngle": 20,
+				"sideWidth": 2,
+				"sideLength": 60,
+				"colors": [
+					"98FFA990",
+					"98FFA980",
+					"FFFFFF"
+				],
+				"chargeEffect": "greenLaserCharge",
+				"healPercent": 33,
+				"collidesTeam": true
+			}
+		}
+	]
+}

@@ -1,0 +1,113 @@
+{
+	"type": "ItemTurret",
+	"name": "多管炮",
+	"health": 500,
+	"size": 1,
+	"reload": 40,
+	"range": 160,
+	"ammoPerShot": 2,
+	"consumes": {
+		"coolant": {
+			"amount": 0.1,
+			"optional": true
+		}
+	},
+	"coolantMultiplier": 20,
+	"shoot": {
+		"shots": 4,
+		"shotDelay": 3,
+		"type": "ShootAlternate",
+		"barrels": 2,
+		"spread": 3
+	},
+	"xRand": 1,
+	"ammoUseEffect": "casing2Double",
+	"inaccuracy": 2,
+	"rotateSpeed": 12,
+	"shake": 1,
+	"ammoTypes": {
+		"copper": {
+			"speed": 5,
+			"damage": 11,
+			"knockback": 0.5,
+			"lifetime": 34,
+			"width": 6,
+			"height": 9,
+			"ammoMultiplier": 2,
+			"hitEffect": "hitBulletColor",
+			"despawnEffect": "hitBulletColor",
+			"frontColor": "EAC1A8",
+			"backColor": "D39169",
+			"hitColor": "D39169"
+		},
+		"graphite": {
+			"speed": 6,
+			"damage": 20,
+			"lifetime": 31,
+			"width": 7,
+			"height": 10,
+			"ammoMultiplier": 4,
+			"rangeChange": 16,
+			"hitEffect": "hitBulletColor",
+			"despawnEffect": "hitBulletColor",
+			"frontColor": "DAE1EE",
+			"backColor": "7D89D8",
+			"hitColor": "7D89D8"
+		},
+		"pyratite": {
+			"speed": 6,
+			"lifetime": 27,
+			"damage": 18,
+			"splashDamageRadius": 22,
+			"splashDamage": 12,
+			"backColor": "FF8C00",
+			"frontColor": "FFB90F",
+			"hitColor": "f68021",
+			"hitEffect": {
+				"type": "MultiEffect",
+				"effects": [
+					"flakExplosion",
+					"fireHit"
+				]
+			},
+			"status": "burning",
+			"statusDuration": 600,
+			"makeFire": true,
+			"width": 6,
+			"height": 9,
+			"ammoMultiplier": 5
+		},
+		"silicon": {
+			"speed": 6,
+			"damage": 16,
+			"reloadMultiplier": 1.5,
+			"lifetime": 32,
+			"width": 6,
+			"height": 11,
+			"homingRange": 80,
+			"homingPower": 0.08,
+			"ammoMultiplier": 5,
+			"trailLength": 5,
+			"trailWidth": 1.4,
+			"hitEffect": "hitBulletColor",
+			"despawnEffect": "hitBulletColor",
+			"frontColor": "999BA0",
+			"backColor": "707594",
+			"trailColor": "707594",
+			"hitColor": "707594"
+		}
+	},
+	"researchCostMultiplier": 0.5,
+	"requirements": [
+		{
+			"item": "copper",
+			"amount": 35
+		},
+		{
+			"item": "lead",
+			"amount": 15
+		}
+	],
+	"category": "turret",
+	"research": "scatter"
+}

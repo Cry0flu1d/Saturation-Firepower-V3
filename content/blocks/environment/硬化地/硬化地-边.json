@@ -1,0 +1,13 @@
+{
+	"type": "floor",
+	"name": "硬化地面",
+    "autotile": true,
+	"drawEdgeIn": false,
+	"drawEdgeOut": false,
+	"speedMultiplier": 1.3,
+	"dragMultiplier": 1.25,
+	"attributes":{
+		"oil": -0.125,
+		"water": -0.125
+	}
+}

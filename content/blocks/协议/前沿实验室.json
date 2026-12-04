@@ -1,0 +1,68 @@
+{
+	"type": "GenericCrafter",
+	"name": "前沿实验室",
+	"outputItem":"二级协议/1",
+	"size": 3,
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			{
+				"type": "DrawRegion",
+				"suffix": "-bottom"
+			},
+			{
+				"type": "DrawRegion",
+				"suffix": "-1",
+				"rotateSpeed": 1.08
+			},
+			{
+				"type": "DrawRegion",
+				"suffix": "-2",
+				"rotation": 120,
+				"rotateSpeed": 0.18
+			},
+			{
+				"type": "DrawRegion",
+				"suffix": "-3",
+				"rotation": 240,
+				"rotateSpeed": 0.03
+			},
+			{
+				"type": "DrawFlame",
+				"flameColor": "25C9AB"
+			},
+			"DrawDefault",
+			{
+				"type": "DrawFade",
+				"scale": 30
+			}
+		]
+	},
+	"canOverdrive": false,
+	"health": 2500,
+	"itemCapacity": 20,
+	"hasPower": true,
+	"hasItems": true,
+	"craftTime": 1800,
+	"consumes": {
+		"power": 30
+	},
+	"requirements": [
+		"lead/220",
+		"thorium/180",
+		"硅钢/150",
+		"纳米核/80",
+		"一级协议/5"
+	],
+	"buildCostMultiplier": 0.9,
+	"category": "effect",
+	"research": {
+		"parent": "实验室",
+		"objectives": [
+			{"type": "SectorComplete","preset": "纳米构造中心"},
+			{"type": "SectorComplete","preset": "裂位科研站"},
+			{"type": "SectorComplete","preset": "霜寒壁垒"}
+		]
+		
+	}
+}

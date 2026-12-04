@@ -1,0 +1,271 @@
+{
+	"type": "tank",
+	"name": "裁决",
+	"squareShape": true,
+	"omniMovement": false,
+	"rotateMoveFirst": false,
+	"canDrown":false,
+	"drownTimeMultiplier": 114514,
+	"healColor": "EEC591",
+	"speed": 0.8,
+	"crushDamage": 24,
+	"floorMultiplier": 0,
+	"treadRects": [
+		{
+			"x": -121,
+			"y": -229,
+			"width": 75,
+			"height": 208
+		},
+		{
+			"x": -115,
+			"y": 53,
+			"width": 82,
+			"height": 191
+		}
+	],
+	"hitSize": 60,
+	"immunities": [
+		"wet",
+		"burning",
+		"shocked",
+		"melting",
+		"freezing",
+		"electrified",
+		"unmoving",
+		"阳电",
+		"阴电",
+		"干扰",
+		"拆解",
+		"休克",
+		"崩溃",
+		"绝判",
+		"修复",
+		"抢修",
+		"碎甲",
+		"内溃"
+	],
+	"targetAir": true,
+	"health": 178000,
+	"armor": 110,
+	"drag": 0.5,
+	"rotateSpeed": 0.8,
+	"itemCapacity": 0,
+	"faceTarget": false,
+	"abilities": [
+		{
+			"type": "RegenAbility",
+			"percentAmount": 0.03
+		}
+	],
+	"weapons": [
+		{
+			"name": "裁决1",
+			"reload": 80,
+			"mirror": false,
+			"x": 0,
+			"y": -1.5,
+			"rotate": true,
+			"rotateSpeed": 0.6,
+			"shootCone": 12,
+			"inaccuracy": 0,
+			"layerOffset": 0.01,
+			"shootSound": "shootConquer",
+			"shake": 6,
+			"shoot": {
+				"shots": 3,
+				"shotDelay": 20,
+				"type": "ShootBarrel",
+				"barrels": [
+					0,48,0,
+					-11.5,44,0,
+					11.5,44,0
+				]
+			},
+			"bullet":{
+				"type": "ArtilleryBulletType",
+				"damage": 288,
+				"splashDamage":960,
+				"splashDamageRadius": 72,
+				"scaledSplashDamage":true,
+				"status": "崩溃",
+				"statusDuration": 180,
+				"absorbable": false,
+				"hittable": false,
+				"pierceArmor": true,
+				"collidesAir": true,
+				"lifetime": 25,
+				"speed": 30,
+				"width": 16,
+				"height": 30,
+				"frontColor": "FFFFFF",
+				"backColor": "EEC591",
+				"trailLength": 8,
+				"trailWidth": 3.6,
+				"trailColor": "EEC591",
+				"ammoMultiplier": 1,
+				"hitSound": "blockExplodeEletric",
+				"hitEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 24,
+							"sizeFrom": 4,
+							"sizeTo": 0,
+							"length": 80,
+							"baseLength": 12,
+							"lifetime": 30,
+							"colorFrom": "EEC591",
+							"colorTo": "EEC591AA"
+						},
+						{
+							"type": "ParticleEffect",
+							"interp": "pow10Out",
+							"sizeInterp": "pow5In",
+							"particles": 6,
+							"sizeFrom": 13,
+							"sizeTo": 0,
+							"length": 64,
+							"baseLength": 18,
+							"lifetime": 80,
+							"colorFrom": "EEC591AA",
+							"colorTo": "EEC59177"
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 12,
+							"line": true,
+							"strokeFrom": 4,
+							"strokeTo": 2,
+							"lenFrom": 32,
+							"lenTo": 0,
+							"length": 108,
+							"baseLength": 0,
+							"lifetime": 25,
+							"colorFrom": "EEC591",
+							"colorTo": "EEC591"
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 20,
+							"sizeFrom": 12,
+							"sizeTo": 72,
+							"strokeFrom": 15,
+							"strokeTo": 0,
+							"colorFrom": "EEC591",
+							"colorTo": "EEC591"
+						}
+					]
+				},
+				"despawnEffect": "none",
+				"smokeEffect": "smokeCloud",
+				"trailChance": 0.75,
+				"trailInterval": 5,
+				"trailEffect": {
+					"type": "ParticleEffect",
+					"particles": 2,
+					"region":"饱和火力-菱形",
+					"spin":1.5,
+					"length": 10,
+					"baseLength": 12,
+					"lifetime": 30,
+					"sizeFrom": 4,
+					"sizeTo": 0,
+					"colorFrom": "EEC59150",
+					"colorTo": "EEC591AA"
+				},
+				"fragBullets": 4,
+				"fragLifeMin": 0.2,
+				"fragVelocityMin": 1,
+				"fragBullet": {
+					"type": "ArtilleryBulletType",
+					"hitShake": 2,
+					"splashDamageRadius": 25,
+					"splashDamage": 120,
+					"scaledSplashDamage":true,
+					"splashDamagePierce": true,
+					"lightningDamage": 60,
+					"lightning": 2,
+					"lightningLength": 5,
+					"lightningLengthRand": 5,
+					"lightningColor": "EEC591",
+					"speed": 20,
+					"lifetime": 3,
+					"width": 0,
+					"height": 0,
+					"absorbable": false,
+					"hittable": false,
+					"pierceArmor": true,
+					"backColor": "EEC591",
+					"frontColor": "E3E3E3",
+					"hitEffect": {
+						"type": "WrapEffect",
+						"effect": "dynamicSpikes",
+						"color": "EEC591",
+						"rotation": 20
+					},
+					"despawnEffect": {
+						"type": "ParticleEffect",
+						"particles": 6,
+						"region":"饱和火力-菱形",
+						"spin":0.24,
+						"sizeInterp": "pow5In",
+						"sizeFrom": 6,
+						"sizeTo": 0,
+						"length": 40,
+						"baseLength": 0,
+						"lifetime": 30,
+						"colorFrom": "EEC591",
+						"colorTo": "EEC591AA"
+					},
+					"hitSound": "shootLancer",
+					"hitSoundVolume": 0.3,
+					"status": "绝判",
+					"statusDuration": 25,
+					"collidesAir": true
+				}
+				
+			},
+			"recoils": 3,
+			"parts": [
+				{
+					"type": "RegionPart",
+					"mirror": false,
+					"x": 0,
+					"y":45,
+					"recoilIndex": 0,
+					"heatProgress": "recoil",
+					"suffix": "-管",
+					"under": true,
+					"progress": "recoil",
+					"moveY": -6
+				},
+				{
+					"type": "RegionPart",
+					"mirror": false,
+					"x": -11.5,
+					"y":42,
+					"recoilIndex": 1,
+					"heatProgress": "recoil",
+					"suffix": "-管",
+					"under": true,
+					"progress": "recoil",
+					"moveY": -6
+				},
+				{
+					"type": "RegionPart",
+					"mirror": false,
+					"x": 11.5,
+					"y":42,
+					"recoilIndex": 2,
+					"heatProgress": "recoil",
+					"suffix": "-管",
+					"under": true,
+					"progress": "recoil",
+					"moveY": -6
+				}
+			]
+		}
+	]
+}

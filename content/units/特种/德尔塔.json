@@ -1,0 +1,72 @@
+{
+    "type": "legs",
+	"legCount": 4,
+	"legLength": 8,
+    "legExtension":-2,
+    "legBaseOffset": 3,
+    "legMaxLength":1.1,
+    "legMinLength":0.2,
+    "legLengthScl": 0.96,
+	"legForwardScl": 1.2,
+	"legMoveSpace": 1.5,
+    "hovering": true,
+	"legContinuousMove": true,
+	"name": "德尔塔",
+	"speed": 1.28,
+	"hitSize": 15,
+    "buildRange": 300,
+	"buildSpeed": 1.5,
+	"buildBeamOffset": 3,
+	"itemCapacity": 0,
+	"targetAir": false,
+	"health": 400,
+	"armor": 3,
+	"drag": 0.25,
+	"rotateSpeed": 4,
+	"faceTarget": true,
+    "abilities": [
+		{
+			"type": "ShieldArcAbility",
+			"radius": 12,
+			"width": 4,
+			"max": 500,
+			"regen": 0.25,
+			"cooldown": 1200,
+			"angle": 120
+		}
+    ],
+	"weapons": [
+		{
+            "name": "德尔塔枪",
+            "top": false,
+            "shootY": 5.5,
+            "x": 5.75,
+            "ejectEffect": "casing2",
+            "recoil":1,
+            "shootSound": "shootBreach",
+            "reload":30,
+            "shoot": {
+				"shots": 2,
+				"shotDelay": 5
+			},
+            "bullet":{
+                "type":"BasicBulletType",
+                "damage": 24,
+				"pierce": true,
+				"pierceArmor": true,
+				"pierceCap": 2,
+				"speed": 8,
+				"lifetime": 32,
+				"shootEffect": "shootSmall",
+				"hitEffect":"hitScepterSecondary",
+				"trailLength": 6,
+				"trailWidth": 1,
+                "trailColor":"f9c27a",
+				"width": 6,
+				"height": 20,
+				"buildingDamageMultiplier": 0.01
+            }
+
+		}
+	]
+}

@@ -1,0 +1,167 @@
+{
+	"type": "payload",
+	"payloadCapacity": 576,
+	"pickupUnits": false,
+	"name": "陶",
+	"speed": 4.25,
+	"drag": 0.12,
+	"accel": 0.15,
+	"rotateSpeed": 6,
+	"immunities": [
+		"休克",
+		"electrified",
+		"干扰",
+		"unmoving",
+		"spore-slowed",
+		"崩溃"
+	],
+	"hitSize": 26,
+	"buildRange": 320,
+	"buildSpeed": 4,
+	"drawBuildBeam": false,
+	"drawMineBeam": false,
+	"flying": true,
+	"faceTarget": true,
+	"health": 1800,
+	"armor": 6,
+	"itemCapacity": 120,
+	"engineOffset": 15.25,
+	"engineSize": 3.2,
+	"trailLength": 12,
+	"engines": [
+		{
+			"x": -7.8,
+			"y": -14.0,
+			"radius": 2,
+			"rotation": -112.5
+		},
+		{
+			"x": 7.8,
+			"y": -14.0,
+			"radius": 2,
+			"rotation": -67.5
+		},
+		{
+			"x": -11.5,
+			"y": -9,
+			"radius": 2,
+			"rotation": -112.5
+		},
+		{
+			"x": 11.5,
+			"y": -9,
+			"radius": 2,
+			"rotation": -67.5
+		}
+	],
+	"itemOffsetY": 1,
+	"mineSpeed": 12,
+	"mineTier": 4,
+	"mineRange": 120,
+	"lightRadius": 60,
+	"lightColor": "FEEBB3",
+	"abilities": [
+		{
+			"type": "StatusFieldAbility",
+			"duration": 60,
+			"reload": 150,
+			"range": 60,
+			"applyEffect": "none",
+			"activeEffect": {
+				"type": "WaveEffect",
+				"sides": 6,
+				"lifetime": 30,
+				"sizeFrom": 60,
+				"sizeTo": 60,
+				"strokeFrom": 2,
+				"strokeTo": 0,
+				"colorFrom": "FEEBB3",
+				"colorTo": "FEEBB3AA"
+			},
+			"effect": "修复"
+		}
+	],
+	"weapons": [
+		{
+			"name": "陶1",
+			"reload": 120,
+			"x": 0,
+			"y": 0,
+			"shootY": 12,
+			"rotate": false,
+			"top": false,
+			"recoil": 0,
+			"inaccuracy": 0,
+			"mirror": false,
+			"shootSound": "shootLancer",
+			"continuous": true,
+			"shake": 1.2,
+			"shoot": {
+				"shots": 3,
+				"shotDelay": 15
+				},
+			"bullet": {
+				"type": "LaserBulletType",
+				"recoil": 0.12,
+				"damage": 120,
+				"pierceCap": 3,
+				"healAmount": 200,
+				"healColor": "FEEBB3",
+				"knockback": 12,
+				"buildingDamageMultiplier": 0.01,
+				"status": "崩溃",
+				"statusDuration": 90,
+				"collidesTeam": true,
+				"sideAngle": 135,
+				"sideWidth": 1.35,
+				"sideLength": 45,
+				"smokeEffect": "bigShockwave",
+				"shootEffect": {
+					"type": "ParticleEffect",
+					"line": true,
+					"particles": 9,
+					"lenFrom": 10,
+					"lenTo": 0,
+					"strokeFrom": 1,
+					"strokeTo": 1,
+					"baseLength": 240,
+					"length": 0,
+					"sizeInterp": "pow3In",
+					"lifetime": 20,
+					"colorFrom": "FEEBB3",
+					"colorTo": "FEEBB3",
+					"cone": 0
+				},
+				"colors": [
+					"FEEBB390",
+					"FEEBB3BB",
+					"FFFFFF"
+				],
+				"width": 15,
+				"length": 288
+			}
+		},
+		{
+			"name": "陶建造",
+			"type": "BuildWeapon",
+			"x": 10,
+			"y": 0.5,
+			"layerOffset": -0.01,
+			"shootY": 4,
+			"rotate": false,
+			"top": false,
+			"mirror": true			
+		},
+		{
+			"name": "陶挖矿",
+			"type": "MineWeapon",
+			"x": 10,
+			"y": 0.5,
+			"layerOffset": -0.01,
+			"shootY": 4,
+			"rotate": false,
+			"top": false,
+			"mirror": true			
+		}
+	]
+}

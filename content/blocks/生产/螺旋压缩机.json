@@ -1,0 +1,142 @@
+{
+	"type": "SF.multiplecrafter.MultipleCrafter",
+	"name": "螺旋压缩机",
+	"health": 1800,
+	"size": 4,
+	"hasPower": true,
+	"hasLiquids": true,
+	"hasItems": true,
+	"itemCapacity": 30,
+	"liquidCapacity": 200,
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			"DrawDefault",
+			{
+				"type": "DrawRegion",
+				"suffix": "-转",
+				"spinSprite": true,
+				"rotateSpeed": 1.125
+			}
+		]
+	},
+	"requirements": [
+		"graphite/300",
+		"silicon/150",
+		"plastanium/100",
+		"硅钢/100",
+		"水桶/4",
+		"一级协议/0"
+	],
+	"formulas": [
+		{
+			"craftTime": 20,
+			"inputs": [
+				{
+					"type": "ConsumePower",
+					"usage": 6
+				},
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"coal/8"
+					]
+				},
+				{
+					"type": "ConsumeLiquid",
+					"liquid": "water",
+					"amount": 0.6
+				}
+			],
+			"outputItems": [
+				"graphite/5"
+			]
+		},
+		{
+			"inputs": [
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"spore-pod/6"
+					]
+				},
+				{
+					"type": "ConsumePower",
+					"usage": 6
+				}
+			],
+			"outputLiquids": [
+				"oil/2"
+			],
+			"craftTime": 20
+		},
+		{
+			"inputs": [
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"titanium/2"
+					]
+				},
+				{
+					"type": "ConsumeLiquid",
+					"liquid": "oil",
+					"amount": 2
+				},
+				{
+					"type": "ConsumePower",
+					"usage": 10
+				}
+			],
+			"outputItems": [
+				"plastanium/1"
+			],
+			"craftTime": 7.5
+		},
+		{
+			"inputs": [
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"titanium/8",
+						"饱和火力-石油桶/1"
+					]
+				},
+				{
+					"type": "ConsumePower",
+					"usage": 15
+				}
+			],
+			"outputItems": [
+				"plastanium/5"
+			],
+			"craftTime": 15
+		},
+		{
+			"inputs": [
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"titanium/2",
+						"graphite/1"
+					]
+				},
+				{
+					"type": "ConsumeLiquid",
+					"liquid": "water",
+					"amount": 1.2
+				},
+				{
+					"type": "ConsumePower",
+					"usage": 15
+				}
+			],
+			"outputItems": [
+				"plastanium/1"
+			],
+			"craftTime": 12
+		}
+	],
+	"category": "crafting",
+	"research": "塑钢厂"
+}

@@ -1,0 +1,321 @@
+{
+    "researchCostMultiplier": 0,
+    "name": "伊塔",
+    "playerControllable": true,
+    "logicControllable": true,
+    "defaultCommand": "assist",
+    "useUnitCap": true,
+    "lowAltitude": true,
+	"allowedInPayloads": false,
+    "flying": true,
+	"createWreck": false,
+    "createScorch": false,
+	"deathExplosionEffect": {
+		"type": "MultiEffect",
+		"effects": [
+			{
+				"type": "WaveEffect",
+				"interp": "circleOut",
+				"lifetime": 45,
+				"sizeFrom": 0,
+				"sizeTo": 40,
+				"sides": 4,
+				"strokeFrom": 7,
+				"strokeTo": 0,
+				"colorFrom": "EEC591",
+				"colorTo": "EEC591"
+			},
+			{
+				"type": "WaveEffect",
+				"interp": "circleOut",
+				"lifetime": 45,
+				"sizeFrom": 0,
+				"sizeTo": 60,
+				"sides": 4,
+				"strokeFrom": 9,
+				"strokeTo": 0,
+				"colorFrom": "EEC591",
+				"colorTo": "EEC591"
+			}
+		]
+	},
+    "drag": 0.06,
+    "speed": 3,
+    "rotateSpeed": 4.5,
+    "accel": 0.15,
+    "health": 4000,
+	"targetFlags": ["drill"],
+	"immunities": [
+		"休克",
+		"electrified",
+		"干扰",
+		"shocked",
+		"burning",
+		"spore-slowed",
+		"corroded",
+		"electrified",
+		"sapped",
+		"崩溃",
+        "绝判"
+	],
+	"hitSize": 30,
+	"buildRange": 400,
+	"buildSpeed": 8,
+	"buildBeamOffset": 4,
+	"faceTarget": true,
+	"armor": 12,
+	"itemCapacity": 300,
+	"engineOffset": 15,
+	"engineSize": 4.5,
+	"engines": [
+        {
+			"x": -9,
+			"y": -15,
+			"radius": 3,
+			"rotation": -45
+		},
+		{
+			"x": 9,
+			"y": -15,
+			"radius": 3,
+			"rotation": -135
+		}
+	],
+	"research": {
+        "parent": "伊塔折跃平台"
+	},
+	"mineSpeed": 16,
+	"mineTier": 4,
+	"mineRange": 120,
+	"lightRadius": 80,
+	"lightColor": "FEEBB3",
+    "payloadCapacity": 1024,
+    "weapons": [
+        {
+            "name": "伊塔1",
+			"x":0,
+			"reload": 300,
+			"rotate": false,
+            "mirror": false,
+			"inaccuracy": 0,
+			"shootSound": "shootMalign",
+			"cooldownTime": 240,
+			"heatColor":"EEC591",
+			"shootY": 3,
+            "bullet": {
+				"type": "EmpBulletType",
+				"sprite": "饱和火力-海胆",
+				"recoil": 4,
+				"width": 64,
+				"height": 64,
+				"spin": 3,
+				"shrinkY": 0,
+				"shrinkX": 0,
+				"hitSize": 36,
+				"healPercent": 25,
+				"healColor":"EEC591",
+				"speed": 6,
+				"lifetime": 56,
+				"hittable": false,
+				"laserAbsorb": true,
+				"pierceArmor": true,
+				"hitShake": 4,
+				"damage": 220,
+                "splashDamageRadius": 80,
+				"splashDamage": 220,
+				"radius": 120,
+				"timeIncrease": 4,
+				"timeDuration": 450,
+				"powerDamageScl": 5,
+				"powerSclDecrease": 0.01,
+				"unitDamageScl": 1,
+				"shieldDamageMultiplier": 5,
+				"scaleLife": true,
+				"status": "绝判",
+				"statusDuration": 90,
+				"frontColor": "FFFFFF",
+				"backColor": "EEC591",
+				"trailLength": 16,
+				"trailWidth": 1.6,
+				"trailColor": "EEC591AA",
+				"chargeEffect": {
+					"type": "WaveEffect",
+					"interp":"circleOut",
+					"lifetime": 30,
+					"sizeFrom": 45,
+					"sizeTo": 0,
+					"strokeFrom": 0,
+					"strokeTo": 2.4,
+					"colorFrom": "EEC59190",
+					"colorTo": "EEC591"
+				},
+				"shootEffect": {
+                    "type": "ParticleEffect",
+                    "particles": 11,
+                    "interp": "pow10Out",
+                    "sizeInterp": "pow10In",
+                    "sizeFrom": 6,
+                    "sizeTo": 0,
+                    "length": 80,
+                    "baseLength": 0,
+                    "lifetime": 120,
+                    "colorFrom": "EEC591",
+                    "colorTo": "EEC591AA",
+                    "cone": 15
+				},
+				"smokeEffect": "none",
+				"hitSound": "explosionArtilleryShockBig",
+				"despawnEffect": {
+					"type": "WaveEffect",
+					"lifetime": 45,
+					"sizeFrom": 72,
+					"sizeTo": 80,
+					"strokeFrom": 6,
+					"strokeTo": 0,
+					"colorFrom": "EEC591",
+					"colorTo": "EEC591AA"
+				},
+				"hitEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 24,
+							"sizeFrom": 8,
+							"sizeTo": 0,
+							"length": 50,
+							"baseLength": 80,
+							"lifetime": 42,
+							"colorFrom": "EEC591",
+							"colorTo": "FFFFFFAA"
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 12,
+							"sizeFrom": 16,
+							"sizeTo": 0,
+							"length": 50,
+							"baseLength": 80,
+							"spin":2,
+							"region": "饱和火力-星",
+							"lifetime": 42,
+							"colorFrom": "EEC591",
+							"colorTo": "FFFFFFAA"
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 1,
+							"baseLength": 3,
+							"length": -3,
+							"lifetime": 45,
+							"spin": 4,
+							"interp": "fastSlow",
+							"region": "饱和火力-星",
+							"sizeFrom": 100,
+							"sizeTo": 0,
+							"colorFrom": "EEC591",
+							"colorTo": "FFFFFF"
+						}
+					]
+				},
+				"hitPowerEffect": {
+					"type": "ParticleEffect",
+					"particles": 12,
+					"line": true,
+					"length": 72,
+					"baseLength": 12,
+					"lifetime": 24,
+					"colorFrom": "EEC591",
+					"colorTo": "FFFFFF"
+				},
+				"applyEffect": {
+					"type":"WrapEffect",
+					"effect":"hitLaserColor",
+					"color":"EEC591"
+				},
+				"chainEffect":{
+					"type":"WrapEffect",
+					"effect":"chainEmp",
+					"color":"EEC591"
+				},
+				"bulletInterval": 5,
+				"intervalBullets": 2,
+				"intervalBullet": {
+					"type": "LightningBulletType",
+					"damage": 24,
+					"lightningColor": "EEC591",
+					"hitColor": "EEC591AA",
+					"lightningLength": 4,
+					"lightningLengthRand": 4,
+					"hitEffect": "hitLancer",
+					"despawnEffect": "none",
+					"status": "崩溃",
+					"statusDuration": 30
+				}
+			}
+        },
+		{
+			"name": "伊塔2",
+			"reload": 40,
+			"x": 8,
+			"y": 4,
+			"shoot": {
+				"shots": 4,
+				"shotDelay": 5
+			},
+			"rotate": false,
+			"top": false,
+			"inaccuracy": 0,
+			"alternate": false,
+			"shootSound": "shootLaser",
+			"bullet": {
+				"type": "LaserBoltBulletType",
+				"frontColor": "FFFFFF",
+				"backColor": "FEEBB3",
+				"healPercent": 6,
+				"damage": 42,
+				"armorMultiplier": -0.5,
+				"pierceCap": 3,
+				"collidesTeam": true,
+				"status":"崩溃",
+				"statusDuration": 90,
+				"knockback": 0.4,
+				"speed": 12,
+				"lifetime": 30,
+				"width": 3,
+				"height": 12,
+				"trailLength": 8,
+				"trailWidth": 1.5,
+				"trailColor": "FEEBB3",
+				"healColor":"FEEBB3",
+				"smokeEffect":"none",
+				"shootEffect": {
+					"type": "ParticleEffect",
+					"particles": 8,
+					"interp": "pow5Out",
+					"line": true,
+					"lenFrom": 12,
+					"lenTo": 0,
+					"strokeFrom": 1.5,
+					"strokeTo": 1,
+					"length": 30,
+					"baseLength": 0,
+					"lifetime": 30,
+					"colorFrom": "FEEBB3",
+					"colorTo": "FEEBB3",
+					"cone": 12
+				},
+				"hitEffect":{
+					"type":"WrapEffect",
+					"effect":"hitLaserBlast",
+					"color":"FEEBB3"
+				},
+				"despawnEffect":{
+					"type":"WrapEffect",
+					"effect":"hitLaserColor",
+					"color":"FEEBB3"
+				}
+			}
+		}
+    ]
+  }

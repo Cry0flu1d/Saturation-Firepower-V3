@@ -1,0 +1,33 @@
+{
+	"type": "SF.adaptBridge.AdaptItemBridge",
+	"name": "全向物品桥试做",
+	"health": 560,
+	"armor": 8,
+	"arrowSpacing": 8,
+	"arrowOffset": 4,
+	"arrowTimeScl": 12,
+	"bridgeWidth": 8,
+	"transportTime":1,
+	"range": 12,
+	"allowDiagonal": true,
+	"swapDiagonalPlacement": true,
+	"consumes": {"power": 4},
+	"category": "distribution",	
+		"requirements": [
+		"thorium/20",
+		"泰勒合金/12",
+		"裂位能/18",
+		"铬/15"
+	],
+	"research": {
+		"parent":"裂位传送塔",
+		"objectives": [
+			{"type": "SectorComplete","preset": "星稀山脉"}
+		]
+	},
+	"canOverdrive":true,
+	"hasPower": true,
+	"consumesPower": true,
+	"conductivePower": true,
+	"placeableLiquid": true
+}

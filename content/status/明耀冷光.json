@@ -1,0 +1,28 @@
+{
+  "color": "c0ecff",
+  "show": false,
+  "damageMultiplier": 1.67,
+  "healthMultiplier": 2.17,
+  "speedMultiplier": 1.5,
+  "reloadMultiplier": 1.67,
+  "effectChance": 0.12,
+  "opposites": [
+    "burning",
+    "melting",
+    "殁火"
+  ],
+  "effect": {
+    "type": "ParticleEffect",
+    "particles": 2,
+    "baseLength": 26,
+    "length": -25,
+    "lifetime": 40,
+    "spin": 4,
+    "interp": "fastSlow",
+    "region": "饱和火力-星",
+    "sizeFrom": 4,
+    "sizeTo": 0,
+    "colorFrom": "6ecdec",
+    "colorTo": "FFFFFF"
+  }
+}

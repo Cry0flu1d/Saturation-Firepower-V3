@@ -1,0 +1,13 @@
+{
+	"name": "铜铅合金墙",
+	//"type": "Wall",
+	"health": 400,
+	"armor": 1,
+	"size": 1,
+	"requirements": [
+		"copper/4",
+		"lead/4"
+	],
+	"category": "defense",
+	"research": "copper-wall"
+}

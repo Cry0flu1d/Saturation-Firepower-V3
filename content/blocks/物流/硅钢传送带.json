@@ -1,0 +1,16 @@
+{
+	"type": "StackConveyor",
+	"name": "硅钢传送带",
+	"placeableLiquid":true,
+	"health": 110,
+	"requirements": [
+	"thorium/1",
+	"silicon/1",
+	"硅钢/1",
+	"plastanium/1"
+	],
+	"category": "distribution",
+	"research":"plastanium-conveyor",
+	"speed": 0.1,
+	"itemCapacity":30
+}

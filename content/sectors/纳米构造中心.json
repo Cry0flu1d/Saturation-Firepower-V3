@@ -1,0 +1,24 @@
+{
+  "planet": "serpulo",
+  "sector": 122,
+  "difficulty": 6,
+  "research": {
+    "parent": "啸风山脉",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "啸风山脉"
+      }
+    ]
+  },
+  "overrideLaunchDefaults": false,
+  "captureWave": 0,
+  "addStartingItems": false,
+  "isLastSector": false,
+  "allowLaunchSchematics": true,
+  "allowLaunchLoadout": true,
+  "generateIcons": false
+}
+
+
+

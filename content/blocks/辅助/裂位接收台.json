@@ -1,0 +1,159 @@
+{
+	"type":"LandingPad", 
+	"name":"裂位接收台", 
+	"description":"接受裂位发射台发射的物品，需要纳米流体冷却缓冲系统。", 
+	"health":4800,
+	"armor":24,
+	"size":5, 
+	"itemCapacity":750,
+    "liquidCapacity": 2400,
+    "arrivalDuration": 150,
+    "cooldownTime": 600,
+    "consumeLiquidAmount": 600,
+    "consumeLiquid":"纳米流体",
+    "consumes": {"power":28},
+    "coolingEffectChance": 0.2,
+	"lightColor":"FEEBB3A8",
+	"category": "effect",
+	"buildVisibility":"notLegacyLaunchPadOnly",
+	"destroyBullet":{
+		"type": "PointBulletType",
+		"despawnEffect": "none",
+		"hitEffect": {
+			"type": "MultiEffect",
+			"effects": [
+				{
+					"type": "ParticleEffect",
+					"particles": 15,
+					"sizeFrom": 9,
+					"sizeTo": 0,
+					"length": 85,
+					"baseLength": 9,
+					"lifetime": 15,
+					"colorFrom": "FEEBB3",
+					"colorTo": "FFFFFF",
+					"cone": 70
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 10,
+					"sizeFrom": 5,
+					"sizeTo": 80,
+					"strokeFrom": 9,
+					"strokeTo": 0,
+					"colorFrom": "FEEBB3",
+					"colorTo": "FEEBB3"
+				}
+			]
+		},
+		"hitSound": "explosionQuad",
+		"trailEffect": "none",
+		"speed": 1,
+		"lifetime": 5,
+		"buildingDamageMultiplier": 5,
+		"hitShake": 8,
+		"fragBullets": 8,
+		"fragLifeMin":0.3,
+		"fragBullet": {
+			"hitEffect": {
+				"type": "MultiEffect",
+				"effects": [
+					{
+						"type": "ParticleEffect",
+						"particles": 8,
+						"sizeFrom": 6,
+						"sizeTo": 0,
+						"length": 55,
+						"baseLength": 9,
+						"lifetime": 15,
+						"colorFrom": "FEEBB3",
+						"colorTo": "FFFFFF",
+						"cone": 40
+					},
+					{
+						"type": "WaveEffect",
+						"lifetime": 10,
+						"sizeFrom": 6,
+						"sizeTo": 50,
+						"strokeFrom": 6,
+						"strokeTo": 0,
+						"colorFrom": "FEEBB3",
+						"colorTo": "FEEBB3"
+					}
+				]
+			},
+			"despawnEffect": "instBomb",
+			"hitSound": "explosionQuad",
+			"width": 0,"height": 0,
+			"damage": 45,
+			"splashDamageRadius": 52,
+			"splashDamage": 55,
+			"lifetime": 10,
+			"speed": 9,
+			"lightningDamage": 35,
+			"lightning": 2,
+			"lightningLength": 9,
+			"buildingDamageMultiplier": 5,
+			"fragRandomSpread": 180,
+			"fragBullets": 3,
+			"fragLifeMin":0.3,
+			"fragBullet": {
+				"hitEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 8,
+							"sizeFrom": 6,
+							"sizeTo": 0,
+							"length": 55,
+							"baseLength": 9,
+							"lifetime": 15,
+							"colorFrom": "FEEBB3",
+							"colorTo": "FFFFFF",
+							"cone": 40
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 10,
+							"sizeFrom": 6,
+							"sizeTo": 50,
+							"strokeFrom": 6,
+							"strokeTo": 0,
+							"colorFrom": "FEEBB3",
+							"colorTo": "FEEBB3"
+						}
+					]
+				},
+				"despawnEffect": "instBomb",
+				"hitSound": "explosionQuad",
+				"width": 0,"height": 0,
+				"damage": 26,
+				"splashDamageRadius": 52,
+				"splashDamage": 55,
+				"lifetime": 10,
+				"speed": 4,
+				"lightningDamage": 15,
+				"lightning": 2,
+				"lightningLength": 9,
+				"buildingDamageMultiplier": 5
+			}
+		}
+	},
+		"research": {
+		"parent": "裂位发射台",
+		"objectives": [
+			{
+				"type": "SectorComplete",
+				"preset": "惶恐滩"
+			}
+		]
+	},
+	"requirements": [
+		"镄/1500",
+		"metaglass/800",
+		"泰勒合金/600",
+		"裂位能/1200",
+        "二级协议/8"
+	]
+}

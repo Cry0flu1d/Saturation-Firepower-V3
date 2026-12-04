@@ -1,0 +1,29 @@
+{
+	"type": "TractorBeamTurret",
+	"name": "天罚",
+	"health": 3300,
+	"size": 3,
+	"rotateSpeed": 10,
+	"range": 280,
+	"scaledForce": 0,
+	"force": 0,
+	"targetGround": true,
+	"targetAir": true,
+	"hasPower": true,
+	"canOverdrive": false,
+	"damage": 38.1,
+	"status": "干扰",
+	"statusDuration": 30,
+	"consumes": {
+		"power": 30
+	},
+	"requirements": [
+		"titanium/300",
+		"silicon/350",
+		"plastanium/260",
+		"泰勒合金/120",
+		"二级协议/0"
+	],
+	"category": "turret",
+	"research": "parallax"
+}

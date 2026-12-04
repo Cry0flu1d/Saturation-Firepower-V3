@@ -1,0 +1,86 @@
+{
+	"type": "PowerTurret",
+	"name": "挫刀",
+	"targetAir": true,
+	"targetGround": false,
+	"health": 1100,
+	"size": 2,
+	"shootSound": "shootDisperse",
+	"shake": 0.05,
+	"inaccuracy": 2,
+	"recoil": 0.5,
+	"recoilTime": 16,
+	"cooldownTime": 80,
+	"drawer": {
+		"type": "DrawTurret",
+		"parts": [
+			{
+				"type": "RegionPart",
+				"mirror": false,
+				"under": false,
+				"suffix": "-管",
+				"progress": "recoil",
+				"moveY": -1.5
+			}
+		]
+	},
+	"shootEffect": "shootBig",
+	"shootType": {
+		"type": "PointBulletType",
+		"collidesGround": false,
+		"smokeEffect":{
+			"type": "ParticleEffect",
+			"particles": 5,
+			"line": true,
+			"strokeFrom": 0.4,
+			"strokeTo": 0.4,
+			"lenFrom": 24,
+			"lenTo": 0,
+			"length": 60,
+			"cone":10,
+			"lifetime": 12,
+			"colorFrom": "FFF8E8",
+			"colorTo": "F9C27A"
+		},
+		"trailEffect": "none",
+		"hitEffect": "none",
+		"despawnEffect": "none",
+		"splashDamageRadius": 24,
+		"splashDamage": 35,
+		"knockback": 2.5,
+		"speed": 20,
+		"lifetime": 30,
+		"ammoMultiplier": 1,
+		"fragBullets": 4,
+		"fragBullet": {
+			"type": "PointBulletType",
+			"collidesGround": false,
+			"trailEffect": "none",
+			"hitEffect": "flakExplosion",
+			"despawnEffect": "flakExplosion",
+			"splashDamageRadius": 16,
+			"splashDamage": 10,
+			"status": "blasted",
+			"statusDuration": 30,
+			"speed": 20,
+			"lifetime": 1
+		}
+	},
+	"consumes": {
+		"power": 5,
+		"coolant": {
+			"amount": 0.2,
+			"optional": true
+		}
+	},
+	"reload": 20,
+	"rotateSpeed": 7,
+	"range": 200,
+	"category": "turret",
+	"research": "parallax",
+	"requirements": [
+		"copper/85",
+		"titanium/60",
+		"silicon/70"
+	]
+}

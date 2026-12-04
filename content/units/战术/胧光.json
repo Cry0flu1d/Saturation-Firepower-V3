@@ -1,0 +1,309 @@
+{
+	"type": "mech",
+	"healColor": "6ecdec",
+	"engineColor": "6ecdec",
+	"name": "胧光",
+	"hidden": true,
+	"boostMultiplier": 1.8,
+	"engineOffset": 9.5,
+	"engineSize": 4.2,
+	"canBoost": true,
+	"faceTarget": true,
+	"alwaysUnlocked": true,
+	"hitSize": 30,
+	"drownTimeMultiplier": 999,
+	"armor": 61,
+	"speed": 0.75,
+	"rotateSpeed": 2.6,
+	"baseRotateSpeed": 2.4,
+	"health": 33489,
+	"mechStepParticles": true,
+	"mechFrontSway": 0.75,
+	"mechSideSway": 0.45,
+	"shieldColor": "6ecdec",
+	"immunities": [
+		"blasted",
+		"burning",
+		"electrified",
+		"freezing",
+		"melting",
+		"disarmed",
+		"sapped",
+		"shocked",
+		"slow",
+		"tarred",
+		"休克",
+		"unmoving",
+		"wet",
+		"spore-slowed",
+		"corroded",
+		"标记",
+		"裂位标记",
+		"崩溃",
+		"干扰",
+		"殁火",
+		"急冻",
+		"余热",
+		"崩解",
+		"阴电",
+		"阳电",
+		"碎甲"
+	],
+	"abilities": [
+		{
+			"type": "StatusFieldAbility",
+			"duration": 400,
+			"reload": 300,
+			"range": 160,
+			"applyEffect": {
+				"type": "WaveEffect",
+				"interp": "circleOut",
+				"lifetime": 60,
+				"sizeFrom": 6,
+				"sizeTo": 40,
+				"strokeFrom": 6,
+				"strokeTo": 0,
+				"colorFrom": "6ecdec",
+				"colorTo": "6ecdecA8"
+			},
+			"activeEffect": {
+				"type": "MultiEffect",
+				"effects": [
+					{
+						"type": "WaveEffect",
+						"interp": "circleOut",
+						"lifetime": 60,
+						"sizeFrom": 12,
+						"sizeTo": 160,
+						"strokeFrom": 10,
+						"strokeTo": 0,
+						"colorFrom": "6ecdec",
+						"colorTo": "6ecdecA8"
+					},
+					{
+						"type": "WaveEffect",
+						"interp": "circleOut",
+						"startDelay": 15,
+						"lifetime": 60,
+						"sizeFrom": 12,
+						"sizeTo": 160,
+						"strokeFrom": 10,
+						"strokeTo": 0,
+						"colorFrom": "6ecdec",
+						"colorTo": "6ecdecA8"
+					},
+					{
+						"type": "WaveEffect",
+						"interp": "circleOut",
+						"startDelay": 30,
+						"lifetime": 60,
+						"sizeFrom": 12,
+						"sizeTo": 160,
+						"strokeFrom": 10,
+						"strokeTo": 0,
+						"colorFrom": "6ecdec",
+						"colorTo": "6ecdecA8"
+					}
+				]
+			},
+			"effect": "明耀冷光"
+		},
+		{
+			"type": "LiquidExplodeAbility",
+			"liquid": "cryofluid",
+			"amount": 183,
+			"radScale": 1.83
+		},
+		{
+			"type": "LiquidRegenAbility",
+			"liquid": "cryofluid",
+			"slurpSpeed": 18.3,
+			"regenPerSlurp": 23.56
+		},
+		{
+			"type": "ArmorPlateAbility",
+			"healthMultiplier": 1.83,
+			"color": "6ecdec77"
+		},
+		{
+			"type": "ShieldArcAbility",
+			"region": "饱和火力-胧光-甲",
+			"y": -10,
+			"radius": 28,
+			"width": 6,
+			"angle": 115,
+			"max": 9600,
+			"regen": 18,
+			"cooldown": 420,
+			"chanceDeflect": 0.4
+		},
+		{
+			"type": "RegenAbility",
+			"amount": 3.05
+		}
+	],
+	"weapons": [
+		{
+			"name": "胧光-激",
+			"x": -14,
+			"reload": 90,
+			"shootY": 10.5,
+			"rotate": false,
+			"mirror": false,
+			"top": false,
+			"shootCone": 3,
+			"inaccuracy": 0,
+			"shootSound": "shootMalign",
+			"shoot": {
+				"shots": 3,
+				"shotDelay": 8,
+				"type": "ShootHelix",
+				"scl": 2.6,
+				"mag": 4
+			},
+			"bullet": {
+				"type": "BasicBulletType",
+				"frontColor": "FFFFFF",
+				"backColor": "6ecdec",
+				"hitSound": "shootLancer",
+				"damage": 220,
+				"armorMultiplier": -0.75,
+				"status": "急冻",
+				"statusDuration": 60,
+				"splashDamageRadius": 30,
+				"splashDamage": 96,
+				"trailLength": 6,
+				"trailWidth": 1.5,
+				"trailColor": "6ecdec",
+				"trailChance": 0.55,
+				"trailInterval": 20,
+				"trailEffect": {
+					"type": "WrapEffect",
+					"effect": "squareWaveEffect",
+					"color": "6ecdec",
+					"rotation": 60
+				},
+				"sprite": "circle-bullet",
+				"shrinkY": 0,
+				"absorbable": false,
+				"pierce": true,
+				"speed": 28,
+				"lifetime": 14,
+				"width": 8,
+				"height": 8,
+				"spawnBullets": [
+					{
+						"type": "LaserBulletType",
+						"showStats": true,
+						"damage": 360,
+						"collidesTeam": true,
+						"armorMultiplier": -1,
+						"sideAngle": 42,
+						"sideWidth": 0.5,
+						"sideLength": 34,
+						"lifetime": 60,
+						"status": "freezing",
+						"statusDuration": 160,
+						"colors": [
+							"78ABD1A0",
+							"6ecdecCC",
+							"FFFFFF"
+						],
+						"width": 16,
+						"length": 340
+					}
+				],
+				"hitEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 4,
+							"sizeFrom": 4,
+							"sizeTo": 0,
+							"length": 30,
+							"baseLength": 8,
+							"interp": "pow5Out",
+							"sizeInterp": "pow5In",
+							"lifetime": 75,
+							"colorFrom": "6ecdec",
+							"colorTo": "6ecdecAA"
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 30,
+							"sizeFrom": 2,
+							"sizeTo": 30,
+							"strokeFrom": 4,
+							"strokeTo": 0,
+							"colorFrom": "6ecdecAA",
+							"colorTo": "6ecdec80"
+						}
+					]
+				},
+				"despawnEffect": "none"
+			}
+		},
+		{
+			"name": "胧光-炮",
+			"x": 14,
+			"reload": 192,
+			"shootY": 11,
+			"rotate": false,
+			"mirror": false,
+			"top": false,
+			"shootCone": 5,
+			"inaccuracy": 0,
+			"shootSound": "shootConquer",
+			"shoot": {
+				"shots": 3,
+				"shotDelay": 20
+			},
+			"bullet": {
+				"type": "BasicBulletType",
+				"lifetime": 30,
+				"speed": 16,
+				"damage": 1120,
+				"hitShake": 5,
+				"lightning": 5,
+				"lightningLength": 6,
+				"lightningDamage": 96,
+				"status": "急冻",
+				"statusDuration": 200,
+				"splashDamageRadius": 60,
+				"splashDamage": 360,
+				"trailInterval": 0.3,
+				"pierce": true,
+				"pierceArmor": true,
+				"pierceCap": 9,
+				"trailChance": 0.5,
+				"trailEffect": {
+					"type": "ParticleEffect",
+					"sizeFrom": 2,
+					"sizeTo": 0,
+					"baseLength": 6,
+					"length": 12,
+					"sizeInterp": "circleOut",
+					"interp": "circleOut",
+					"colorFrom": "6ecdecCC",
+					"colorTo": "6ecdecA0"
+				},
+				"width": 12,
+				"height": 42,
+				"backColor": "6ecdec",
+				"lightningColor": "6ecdec",
+				"trailLength": 13,
+				"trailWidth": 2.4,
+				"trailColor": "6ecdec",
+				"hitSound": "explosionQuad",
+				"despawnEffect": "none",
+				"hitEffect": {
+					"type": "WrapEffect",
+					"effect": "shootQuellPulse",
+					"color": "6ecdec",
+					"rotation": 60
+				}
+			}
+		}
+	]
+}

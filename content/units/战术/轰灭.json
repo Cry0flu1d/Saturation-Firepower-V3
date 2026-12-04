@@ -1,0 +1,339 @@
+{
+    "type": "hover",
+    "flying": false,
+    "hovering": true,
+    "outlineColor":"383848",
+    "name": "轰灭",
+    "canDrown":false,
+    "rotateSpeed": 1.5,
+    "speed": 0.85,
+    "accel": 0.12,
+    "drag": 0.1,
+    "hitSize": 67,
+    "health": 106000,
+    "armor": 25,
+    "immunities": [
+        "shocked",
+        "burning",
+        "spore-slowed",
+        "corroded",
+        "electrified",
+        "sapped",
+        "崩溃",
+        "殁火",
+        "余热"
+    ],
+    "itemCapacity": 0,
+    "faceTarget": false,
+    "fogRadius": 132,
+    "parts": [
+        {
+            "type": "HoverPart",
+            "layerOffset": -1,
+            "mirror": true,
+            "x": 30,
+            "y": -28,
+            "radius": 24,
+            "color": "F2FF9C",
+            "phase": 120,
+            "circles": 3,
+            "stroke": 3,
+            "minStroke": 0
+        },
+        {
+            "type": "HoverPart",
+            "layerOffset": -1,
+            "mirror": true,
+            "x": 27,
+            "y": 23,
+            "radius": 16,
+            "color": "F2FF9C",
+            "phase": 120,
+            "circles": 3,
+            "stroke": 3,
+            "minStroke": 0
+        }
+    ],
+    "weapons": [
+        {
+            "name":"轰灭-炮",
+            "reload": 420,
+            "recoil":6,
+            "y": -11.25,
+            "x": 0,
+            "shootY": 16,
+            "layerOffset":0.01,
+            "rotate": true,
+            "mirror":false,
+            "rotateSpeed": 0.75,
+            "cooldownTime": 300,
+            "heatColor": "F2FF9C",
+            "shake": 4,
+            "parentizeEffects":true,
+            "shootSound": "shootCorvus",
+            "shootStatus": "重载",
+			"shootStatusDuration": 160,
+            "shoot": {
+                "type": "ShootPattern",
+                "firstShotDelay": 80
+            },
+            "bullet": {
+                "type": "PointBulletType",
+                "lifetime": 16,
+                "speed": 60,
+                "damage": 12000,
+                "splashDamageRadius": 60,
+                "splashDamage": 12000,
+                "buildingDamageMultiplier": 0.3,
+                "status": "余热",
+                "statusDuration": 90,
+                "hitSound": "explosionQuad",
+                "chargeEffect": {
+                    "type": "MultiEffect",
+                    "lifetime": 80,
+                    "effects": [
+                        {
+                            "type": "ParticleEffect",
+                            "particles": 24,
+                            "sizeInterp": "pow5Out",
+                            "interp": "pow5In",
+                            "sizeFrom": 0,
+                            "sizeTo": 4,
+                            "length": 100,
+                            "baseLength": -100,
+                            "lifetime": 60,
+                            "colorFrom": "F2FF9C40",
+                            "colorTo": "F2FF9C"
+                        },
+                        {
+                            "type": "ParticleEffect",
+                            "sizeInterp": "pow3In",
+                            "particles": 1,
+                            "sizeFrom": 0,
+                            "sizeTo": 15,
+                            "length": 0,
+                            "baseLength": -0,
+                            "lifetime": 56,
+                            "colorFrom": "F2FF9C",
+                            "colorTo": "F2FF9C"
+                        },
+                        {
+                            "type": "ParticleEffect",
+                            "particles": 1,
+                            "sizeFrom": 15,
+                            "sizeTo": 10,
+                            "length": 0,
+                            "baseLength": -0,
+                            "startDelay": 55,
+                            "lifetime": 21,
+                            "colorFrom": "F2FF9C",
+                            "colorTo": "F2FF9C"
+                        }
+                    ]
+                },
+                "smokeEffect": {
+                    "type": "ParticleEffect",
+                    "particles": 10,
+                    "sizeFrom": 8,
+                    "interp": "pow5Out",
+                    "sizeInterp": "pow10In",
+                    "sizeTo": 0,
+                    "length": 60,
+                    "baseLength": 0,
+                    "lifetime": 125,
+                    "colorFrom": "F2FF9C80",
+                    "colorTo": "F2FF9C40"
+                },
+                "despawnEffect": {
+                    "type": "ParticleEffect",
+                    "particles": 12,
+                    "sizeFrom": 4,
+                    "sizeTo": 0,
+                    "length": 160,
+                    "baseLength": 0,
+                    "lifetime": 10,
+                    "colorFrom": "F2FF9CAA",
+                    "colorTo": "F2FF9CAAA",
+                    "cone": 60
+                },
+                "hitEffect": {
+                    "type": "MultiEffect",
+                    "effects": [
+                        {
+                            "type": "ParticleEffect",
+                            "particles": 1,
+                            "sizeFrom": 60,
+                            "sizeTo": 0,
+                            "length": 0,
+                            "baseLength": -0,
+                            "lifetime": 55,
+                            "colorFrom": "F2FF9CCC",
+                            "colorTo": "F2FF9C66"
+                        },
+                        {
+                            "type": "WaveEffect",
+                            "lifetime": 32,
+                            "sizeFrom": 0,
+                            "sizeTo": 180,
+                            "strokeFrom": 40,
+                            "strokeTo": 0,
+                            "colorFrom": "F2FF9C",
+                            "colorTo": "F2FF9C40"
+                        },
+                        {
+                            "type": "ParticleEffect",
+                            "particles": 32,
+                            "region":"饱和火力-星",
+                            "interp": "fastSlow",
+                            "sizeInterp": "pow5In",
+                            "spin": 4,
+                            "sizeFrom": 15,
+                            "sizeTo": 0,
+                            "length": 133,
+                            "baseLength": 0,
+                            "lifetime": 72,
+                            "colorFrom": "F2FF9C",
+                            "colorTo": "F2FF9CAA"
+                        },
+                        "titanExplosion",
+                        "titanSmoke",
+                        {
+                            "type": "ParticleEffect",
+                            "layer":10.001,
+                            "particles": 1,
+                            "sizeFrom": 60,
+                            "sizeTo": 60,
+                            "length": 0,
+                            "baseLength": -0,
+                            "lifetime": 240,
+                            "colorFrom": "F2FF9C",
+                            "colorTo": "F2FF9C"
+                        },
+                        {
+                            "type": "ParticleEffect",
+                            "layer":10.001,
+                            "startDelay":239,
+                            "particles": 1,
+                            "sizeFrom": 60,
+                            "sizeTo": 0,
+                            "length": 0,
+                            "baseLength": -0,
+                            "sizeInterp":"pow10In",
+                            "lifetime": 22,
+                            "colorFrom": "F2FF9C",
+                            "colorTo": "F2FF9C00"
+                        },
+                        {
+                            "type": "ParticleEffect",
+                            "layer":10.002,
+                            "particles": 18,
+                            "sizeFrom": 12,
+                            "sizeTo": 0,
+                            "length": 0,
+                            "baseLength": 66,
+                            "sizeInterp":"pow5In",
+                            "lifetime": 270,
+                            "colorFrom": "95AE61CC",
+                            "colorTo": "95AE6100"
+                        },
+                        {
+                            "type": "ParticleEffect",
+                            "layer":10.003,
+                            "particles": 12,
+                            "sizeFrom": 4,
+                            "sizeTo": 0,
+                            "length": 0,
+                            "baseLength": 66,
+                            "sizeInterp":"pow5In",
+                            "lifetime": 270,
+                            "colorFrom": "F8FFB8CC",
+                            "colorTo": "F8FFB800"
+                        }
+                    ]
+                },
+                "hitColor": "F2FF9CA0",
+                "trailSpacing": 12,
+                "trailEffect": {
+                    "type": "MultiEffect",
+                    "effects": [
+                        {
+                            "type": "ParticleEffect",
+                            "sizeInterp": "pow5Out",
+                            "particles": 1,
+                            "length": 0,
+                            "baseLength": 0.2,
+                            "lifetime": 11,
+                            "line": true,
+                            "randLength": false,
+                            "lenFrom": 13,
+                            "lenTo": 13,
+                            "strokeFrom": 0,
+                            "strokeTo": 8.5,
+                            "colorFrom": "F2FF9C",
+                            "colorTo": "F2FF9C",
+                            "cone": 0
+                        },
+                        {
+                            "type": "ParticleEffect",
+                            "particles": 1,
+                            "length": 0,
+                            "baseLength": 0.2,
+                            "startDelay": 8.5,
+                            "lifetime": 41.5,
+                            "line": true,
+                            "randLength": false,
+                            "lenFrom": 13,
+                            "lenTo": 13,
+                            "strokeFrom": 8.5,
+                            "strokeTo": 0,
+                            "colorFrom": "F2FF9C",
+                            "colorTo": "F2FF9C",
+                            "cone": 0
+                        },
+                        {
+                            "type": "ParticleEffect",
+                            "particles": 2,
+                            "sizeFrom": 6,
+                            "region":"饱和火力-星",
+                            "spin": 0.8,
+                            "interp": "pow10Out",
+                            "sizeInterp": "pow5In",
+                            "sizeTo": 0,
+                            "length": 13,
+                            "baseLength": 0,
+                            "lifetime": 55,
+                            "colorFrom": "F2FF9C",
+                            "colorTo": "F2FF9C"
+                        }
+                    ]
+                },
+                "fragBullets": 1,
+                "fragBullet": {
+                    "type":"EmptyBulletType",
+                    "lifetime": 300,
+                    "bulletInterval": 10,
+                    "collides": false,
+                    "hitEffect":"none",
+                    "despawnEffect": "none",
+                    "intervalBullet":{
+                        "type":"EmptyBulletType",
+                        "splashDamageRadius": 60,
+                        "splashDamage": 0.1,
+                        "status": "余热",
+                        "statusDuration": 3,
+                        "pierce":true,
+                        "pierceArmor": true,
+                        "pierceBuilding": true,
+                        "splashDamagePierce": true,
+                        "collidesGround":true,
+                        "collidesAir":false,
+                        "hitEffect":"none",
+                        "despawnEffect": "none"
+                    }
+                    
+                    
+                }
+            }
+        }
+    ]
+}

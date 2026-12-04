@@ -1,0 +1,16 @@
+{
+	"type": "PayloadConveyor",
+	"name": "大型载荷传送带",
+	"requirements": [
+		"plastanium/12",
+		"graphite/24",
+		"copper/20"
+	],
+	"category": "units",
+	"size": 5,
+	"payloadLimit": 5,
+	"research": {
+		"parent": "payload-conveyor"
+	},
+	"canOverdrive": false
+}

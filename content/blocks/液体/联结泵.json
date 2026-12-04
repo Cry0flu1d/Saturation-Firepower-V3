@@ -1,0 +1,35 @@
+{
+    "type": "Pump",
+    "category": "liquid",
+    "hasPower": true,
+    "floating": true,
+    "drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+	"DrawPumpLiquid",
+	"DrawDefault"
+	]},
+    "conductivePower": true,
+    "size": 2,
+    "placeableLiquid": true,
+    "squareSprite": false,
+    "health": 420,
+    "liquidCapacity": 200,
+    "pumpAmount": 0.30,
+    "warmupSpeed": 0.05,
+    "consumes": {
+        "power":1.1,
+        "coolant": {
+            "amount": 0,
+            "optional": true,
+            "booster": false,
+            "maxTemp": 10,
+            "maxFlammability": 10
+          }
+    },
+    "requirements": [
+        "metaglass/80","silicon/60","plastanium/55","thorium/30","一级协议/0"
+    ],
+    "research": "thermal-pump"
+    
+}

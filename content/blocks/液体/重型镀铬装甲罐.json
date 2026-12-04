@@ -1,0 +1,28 @@
+{
+	"type": "LiquidRouter",
+	"name": "重型镀铬装甲罐",
+	"size": 4,
+	"health": 4800,
+	"armor": 8,
+	"liquidCapacity": 10800,
+	"insulated": true,
+	"absorbLasers": true,
+	"buildCostMultiplier": 0.5,
+	"requirements": [
+		"metaglass/300",
+		"plastanium/160",
+		"硅钢/150",
+		"镄/100",
+		"铬/80"
+	],
+	"category": "liquid",
+	//"research": {
+		//"parent": "硅钢储液罐",
+		//"objectives": [
+			// {
+				// "type": "SectorComplete",
+				// "preset": "两河流域"
+			// }
+		//]
+	//}
+}

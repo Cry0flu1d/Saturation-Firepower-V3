@@ -1,0 +1,14 @@
+{
+	"consumes": {
+		"power": 15
+	},
+	"requirements": [
+		"lead/2000",
+		"silicon/1500",
+		"thorium/1000",
+		"硅钢/1000",
+		"plastanium/600",
+		"phase-fabric/600",
+		"一级协议/5"
+	]
+}

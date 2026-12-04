@@ -1,0 +1,24 @@
+{
+  "planet": "serpulo",
+  "sector": 126,
+  "difficulty": 4,
+  "research": {
+    "parent": "facility32m",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "facility32m"
+      }
+    ]
+  },
+  "overrideLaunchDefaults": false,
+  "captureWave": 25,
+  "addStartingItems": false,
+  "isLastSector": false,
+  "allowLaunchSchematics": true,
+  "allowLaunchLoadout": true,
+  "generateIcons": false
+}
+
+
+

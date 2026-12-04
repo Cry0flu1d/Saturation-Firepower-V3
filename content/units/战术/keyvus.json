@@ -1,0 +1,386 @@
+{
+	"type": "legs",
+	"healColor":"F37CA9",
+	"outlineColor":"383848",
+	"legCount": 4,
+	"legLength": 16,
+	"legBaseOffset":11,
+	"legMoveSpace": 1.5,
+	"legForwardScl": 0.58,
+	"hovering": true,
+	"canDrown": false,
+	"drownTimeMultiplier": 1384,
+	"allowLegStep": true,
+	"legSplashDamage": 103.3,
+	"legSplashRange": 24,
+	"alwaysUnlocked":true,
+	"groundLayer":75,
+	"name": "甜筒钥匙",
+	"fogRadius": 200,
+	"rotateSpeed": 1.384,
+	"speed": 0.66,
+	"hitSize": 29,
+	"immunities":[
+		"blasted","burning","electrified",
+		"freezing","melting","disarmed",
+		"sapped","shocked","slow",
+		"tarred","休克","unmoving","wet",
+		"spore-slowed","corroded",
+		"标记","裂位标记","崩溃","干扰","急冻",
+		"绝判","余热","阴电","阳电","碎甲"
+	],
+	"health": 48482,
+	"armor": 38,
+	"drag": 0.15,
+	"accel": 0.35,
+	"itemCapacity": 0,
+	    "range": 560,
+	"faceTarget": true,
+	"weapons": [
+		{
+			"name": "辉光·新星",
+			"shootSound": "shootCorvus",
+			"chargeSound": "chargeCorvus",
+			"top": false,
+			"mirror": false,
+			"shake": 14,
+			"x": 0,
+			"y": 0,
+			"shootY": 5,
+			"reload": 240,
+			"recoil": 0,
+			"cooldownTime": 300,
+			"shootStatusDuration": 120,
+			"shootStatus": "重载",
+			"parentizeEffects": true,
+			
+			"shoot": {
+				"type": "ShootPattern",
+				"firstShotDelay": 80
+			},
+			"bullet": {
+				"type": "BasicBulletType",
+				"sprite":"circle-bullet",
+				"shrinkY": 0,
+				"damage": 964.1,
+				"scaleLife":true,
+				"splashDamage": 1033,
+				"splashDamageRadius":120,
+				"scaledSplashDamage": true,
+				"pierceArmor": true,
+				"hittable": false,
+				"absorbable": false,
+				"reflectable": false,
+				"height": 45,
+				"width": 45,
+				"lifetime": 25,
+				"speed":22,
+				"backColor":"F37CA9",
+				"frontColor":"FFFFFF",
+				"trailChance": 1,
+				"trailInterval": 10,
+				"trailLength": 12,
+				"trailWidth": 20,
+				"trailColor":"F37CA9",
+				"hitColor":"F37CA9",
+				"statusDuration": 150,
+				"status": "slow",
+				"shootEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 8,
+							"line": true,
+							"strokeFrom": 2,
+							"strokeTo": 1,
+							"lenFrom": 30,
+							"lenTo": 0,
+							"interp": "pow10Out",
+							"sizeInterp": "pow3In",
+							"length": 80,
+							"baseLength": 0,
+							"lifetime": 60,
+							"colorFrom": "F37CA9",
+							"colorTo": "F37CA9",
+							"cone": 20
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 12,
+							"sizeFrom": 8,
+							"sizeTo": 0,
+							"length": 80,
+							"baseLength": 0,
+							"lifetime": 120,
+							"interp": "pow10Out",
+							"sizeInterp": "pow3In",
+							"colorFrom": "F37CA9AA",
+							"colorTo": "FCC5DFAA",
+							"cone": 20
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 20,
+							"sizeFrom": 0,
+							"sizeTo": 60,
+							"strokeFrom": 6,
+							"strokeTo": 0,
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						}
+					]
+				},
+				"trailEffect":{
+					"type": "ParticleEffect",
+					"particles": 3,
+					"strokeFrom": 2,
+					"strokeTo": 2,
+					"line": true,
+					"sizeInterp":"pow5Out",
+					"lenFrom": 30,
+					"lenTo": 0,
+					"length": 30,
+					"baseLength": 40,
+					"lifetime": 30,
+					"colorFrom": "FCC5DF",
+					"colorTo": "F37CA9AA"
+				},
+				"hitEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 40,
+							"sizeFrom": 42,
+							"sizeTo": 0,
+							"length": 150,
+							"baseLength": 24,
+							"lifetime": 120,
+							"interp": "pow3Out",
+							"colorFrom": "F37CA9",
+							"colorTo": "FCC5DF"
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 1,
+							"sizeFrom": 120,
+							"sizeTo": 0,
+							"length": 0,
+							"baseLength": 0,
+							"lifetime": 30,
+							"colorFrom": "F37CA9AA",
+							"colorTo": "FCC5DF00"
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 40,
+							"line": true,
+							"strokeFrom": 6,
+							"strokeTo": 0,
+							"lenFrom": 0,
+							"lenTo": 40,
+							"length": 135,
+							"baseLength": 40,
+							"lifetime": 120,
+							"interp": "pow5Out",
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 40,
+							"sizeFrom": 40,
+							"sizeTo": 160,
+							"strokeFrom": 20,
+							"strokeTo": 0,
+							"colorFrom": "F37CA9",
+							"colorTo": "FCC5DF"
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 10,
+							"sizeFrom": 1,
+							"sizeTo": 80,
+							"strokeFrom": 8,
+							"strokeTo": 0,
+							"colorFrom": "F37CA9",
+							"colorTo": "FCC5DF"
+						}
+					]
+				},
+				"chargeEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "WaveEffect",
+							"lifetime": 60,
+							"sizeFrom": 180,
+							"sizeTo": 0,
+							"strokeFrom": 0,
+							"strokeTo": 6,
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 30,
+							"startDelay": 10,
+							"sizeFrom": 180,
+							"sizeTo": 0,
+							"strokeFrom": 0,
+							"strokeTo": 6,
+							"interp": "circleIn",
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 30,
+							"startDelay": 20,
+							"sizeFrom": 180,
+							"sizeTo": 0,
+							"strokeFrom": 0,
+							"strokeTo": 6,
+							"interp": "circleIn",
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 30,
+							"startDelay": 30,
+							"sizeFrom": 180,
+							"sizeTo": 0,
+							"strokeFrom": 0,
+							"strokeTo": 6,
+							"interp": "circleIn",
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 30,
+							"startDelay": 40,
+							"sizeFrom": 180,
+							"sizeTo": 0,
+							"strokeFrom": 0,
+							"strokeTo": 6,
+							"interp": "circleIn",
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 13,
+							"strokeFrom": 0,
+							"strokeTo": 2,
+							"line": true,
+							"sizeInterp": "pow5Out",
+							"interp": "pow5In",
+							"lenFrom": 0,
+							"lenTo": 16,
+							"length": -200,
+							"baseLength": 200,
+							"lifetime": 80,
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 13,
+							"strokeFrom": 0,
+							"strokeTo": 2,
+							"line": true,
+							"sizeInterp": "pow5Out",
+							"interp": "pow5In",
+							"lenFrom": 0,
+							"lenTo": 16,
+							"length": -200,
+							"baseLength": 200,
+							"lifetime": 80,
+							"startDelay": 4,
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 13,
+							"strokeFrom": 0,
+							"strokeTo": 2,
+							"line": true,
+							"sizeInterp": "pow5Out",
+							"interp": "pow5In",
+							"lenFrom": 0,
+							"lenTo": 16,
+							"length": -200,
+							"baseLength": 200,
+							"lifetime": 80,
+							"startDelay": 8,
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						},
+						{
+							"type": "ParticleEffect",
+							"particles": 1,
+							"sizeFrom": 0,
+							"sizeTo": 12,
+							"length": 0,
+							"baseLength": -0,
+							"lifetime": 60,
+							"colorFrom": "FCC5DF",
+							"colorTo": "F37CA9"
+						}
+					]
+				}
+			}
+		},
+		{
+			"name": "增幅",	
+			"alwaysShooting": true,
+			"controllable": false,
+			"rotate": false,
+			"reload": 2400,
+			"shoot": {
+                "type": "ShootPattern",
+                "firstShotDelay": 1200
+            },
+			"x": 0,
+			"y": 0,
+			"mirror": false,
+			"shootSound": "none",
+			"ejectEffect": "none",
+			"noAttack": true,
+			"display": false,
+			"recoil": 0,
+			"bullet": {
+                "spawnUnit": "凯伊中介",
+				"instantDisappear": true,
+				"shootEffect":{
+						"type": "WaveEffect",
+						"lifetime": 90,
+						"sizeFrom": 24,
+						"sizeTo": 320,
+						"strokeFrom": 6,
+						"strokeTo": 0,
+						"colorFrom": "F37CA9",
+						"colorTo": "F37CA910"
+					},
+				"smokeEffect": "none",
+				"despawnEffect": "none",
+				"hitEffect": "none"
+			}
+		}
+	],
+	"parts": [
+		{
+			
+			"type": "RegionPart",
+			"suffix":"-halo",
+			"color": "FCC5DF",
+			"outline": false,
+			"layer":110
+			
+		}
+	]
+}

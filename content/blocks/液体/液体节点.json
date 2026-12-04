@@ -1,0 +1,28 @@
+{
+	"type": "SF.adaptBridge.AdaptLiquidBridge",
+	"name": "全向液体桥试做",
+	"health": 560,
+	"armor": 8,
+	"liquidCapacity": 200,
+	"arrowOffset": 4,
+	"arrowTimeScl": 12,
+	"bridgeWidth": 8,
+	"range": 12,
+		"allowDiagonal": true,
+	"swapDiagonalPlacement": true,
+	"consumes": {"power": 4},
+	"canOverdrive":true,
+	"category": "liquid",
+	"requirements": [
+		"metaglass/20",
+		"泰勒合金/12",
+		"裂位能/18",
+		"铬/15"
+	],
+	"research": {
+		"parent":"裂位导管塔",
+		"objectives": [
+			{"type": "SectorComplete","preset": "星稀山脉"}
+		]
+	}
+}

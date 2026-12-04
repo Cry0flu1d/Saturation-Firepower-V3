@@ -1,0 +1,21 @@
+{
+	"name": "大型波能墙",
+	//"type": "Wall",
+	"armor": 20,
+	"lightningChance": 0.1,
+	"lightningDamage": 45,
+	"lightningLength": 20,
+	"health": 8000,
+	"size": 2,
+	"insulated": true,
+	"absorbLasers": true,
+	"buildCostMultiplier": 2.75,
+	"requirements": [
+		"metaglass/8",
+		"硅钢/12",
+		"plastanium/12",
+		"surge-alloy/16"
+	],
+	"category": "defense",
+	"research": "波能墙"
+}

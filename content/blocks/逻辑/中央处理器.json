@@ -1,0 +1,23 @@
+{
+    "name": "中央处理器",
+    "type": "LogicBlock",
+    "size": 4,
+    "health": 1120,
+    "instructionsPerTick": 80,
+    "consumes": {
+		"power": 6,
+		"liquid": "纳米流体/0.15"
+	},
+    "range": 800,
+    "requirements": [ "thorium/600","泰勒合金/100","硅钢/400", "裂位能/240","一级协议/1"],  
+    "category": "logic",
+    "research": {
+      "parent": "hyper-processor",
+      "objectives": [ 
+        {
+          "type": "OnSector",
+          "preset": "迫降区"
+        }
+      ]
+    }
+  }

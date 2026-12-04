@@ -1,0 +1,12 @@
+
+{
+  "name": "饱和火力",
+  "displayName": "Saturation firepower",
+  "java": true,
+  "main": "SF.SFMod",
+  "author": " mkrd X Cry0flu1d",
+  "version": "3.5.0",
+  "minGameVersion": "159",
+  "hideInBrowser": false,
+  "description": "写在最前：\nDeepspace模组及其作者Alon（QQ号2315079583），使用其他开源模组作者的贴图和代码融合进自己的模组内，并以“保护自己代码”为名将原本应公开的代码私有化转为闭源，经原作者要求删除相关代码后毫无悔过之意态度恶劣，根据GNU GPL v3协议构成侵权，严重危害了模组圈的和谐生态和开源精神，在此特进行声讨。希望各位玩家明辨是非，模组作者引以为戒，积极维护新人modder基本利益。\n\n\n\n当前版本：[green[]]3.5.0 True Final Farewell[white[]]\n前往Github以视奸RA火力II/4.0最新状态\n[green[]]———————————————[white[]]\n在3.5.0之后饱和火力V3大版本将不再进行内容更新，感谢大家六年的一路陪伴，请静待饱和火力II/V4更新\n\n[green[]]———————————————[white[]]\n特别鸣谢: \nRA2.exe：RA说要有绝对火力，于是便有了......\nmkrd: 帮助进行平衡调试，地图重置;\nminer,pardon,悠闲的小凡：提供部分js代码\n鸽子无言，zxs，Mirrorking:提供Java支持库\n苏泽，鸽子无言，SFXG，维生素，白小惜：绘制部分贴图；\n沉尘(cccco)，小鸟游星野，NaN3（一个憨憨），BB38L：参与地图制作\n\n\n以及在屏幕前游玩sf的你"
+}

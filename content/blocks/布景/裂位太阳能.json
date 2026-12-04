@@ -1,0 +1,17 @@
+{
+	"name": "裂位太阳能阵列",
+	"type": "SolarGenerator",
+    "powerProduction": 19,
+	"health": 1200,
+	"size": 6,
+	"requirements": [
+        "metaglass/360",
+		"镄/250",
+		"硅钢/320",
+		"裂位能/300",
+        "二级协议/2"
+	],
+	"buildCostMultiplier": 0.5,
+	"buildVisibility":"editorOnly",
+	"category": "power"
+}

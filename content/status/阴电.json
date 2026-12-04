@@ -1,0 +1,20 @@
+{
+	"color": "#EFDDFF",
+	"healthMultiplier": 1.25,
+	"reloadMultiplier": 0.95,
+	"speedMultiplier": 0.66,
+	"dragMultiplier": 1.2,
+	"transitionDamage": 90,
+	"effectChance": 0.8,
+	"effect": {
+		"type": "ParticleEffect",
+		"particles": 2,
+		"baseLength": 16,
+		"length": -16,
+		"lifetime": 10,
+		"sizeFrom": 1,
+		"sizeTo": 0,
+		"colorFrom": "#EFDDFF",
+		"colorTo": "#EFDDFF"
+	}
+}

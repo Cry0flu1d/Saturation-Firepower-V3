@@ -1,0 +1,48 @@
+{
+	//"type": "ForceProjector",
+	"name": "肘人力墙试做",
+	"health": 4000,
+	"armor": 8,
+	"size": 2,
+	"sides": 4,
+	"radius": 80,
+	"canOverdrive": false,
+	"shieldRotation": 45,
+	"shieldHealth": 6000,
+	"phaseRadiusBoost": 0,
+	"cooldownNormal": 3.6,
+	"cooldownLiquid": 2.4,
+	"cooldownBrokenBase": 6,
+	"coolantConsumption": 0.6,
+	"itemCapacity": 10,
+	"liquidCapacity": 120,
+	"absorbEffect": {
+		"type": "ParticleEffect",
+		"particles": 1,
+		"sizeFrom": 5,
+		"sizeTo": 0,
+		"length": 0,
+		"baseLength": 0,
+		"lifetime": 180,
+		"sizeInterp": "pow3In",
+		"colorFrom": "FEEBB3",
+		"colorTo": "FEEBB300"
+	},
+	"consumes": {
+		"power": 20
+	},
+	"requirements": [
+		"plastanium/600",
+		"铬/400",
+		"silicon/750",
+		"泰勒合金/600",
+		"二级协议/3"
+	],
+	"research": {
+		"parent":"铁幕",
+		"objectives": [
+			{"type": "SectorComplete","preset": "星稀山脉"}
+		]
+	},
+	"category": "effect"
+}

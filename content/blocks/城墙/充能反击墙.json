@@ -1,0 +1,15 @@
+{
+    "name":"充能反击墙",
+    "buildCostMultiplier": 0.85,
+    "update": true,
+    "flashHit": true,
+    "size":2,
+    "health":8000,
+    "armor": 12,
+    "requirements":[
+        "镄/48",
+        "裂位能/36"
+    ],
+    "category":"defense",
+    "research":"大裂位墙"
+}

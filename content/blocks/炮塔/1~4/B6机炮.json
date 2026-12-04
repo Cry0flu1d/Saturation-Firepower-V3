@@ -1,0 +1,169 @@
+{
+	"type": "ItemTurret",
+	"name": "B6机炮",
+	"health": 1400,
+	"size": 2,
+	"reload": 25,
+	"range": 200,
+	"maxAmmo": 120,
+	"recoilTime": 10,
+	"recoil": 0.5,
+	"consumes": {
+		"coolant": {
+			"amount": 0.2,
+			"optional": true
+		}
+	},
+	"shoot": {
+		"shots": 6,
+		"shotDelay": 2
+	},
+	"drawer": {
+		"type": "DrawTurret",
+		"parts": [
+			{
+				"type": "RegionPart",
+				"mirror": false,
+				"suffix": "-管",
+				"progress": "recoil",
+				"moveY": -2
+			}
+		]
+	},
+	"shake": 1.1,
+	"liquidCapacity": 30,
+	"consumeAmmoOnce": false,
+	"ammoUseEffect": "casing2",
+	"targetGround": true,
+	"targetAir": true,
+	"inaccuracy": 0.5,
+	"rotateSpeed": 15,
+	"ammoTypes": {
+		"copper": {
+			"speed": 5,
+			"damage": 12,
+			"knockback": 0.5,
+			"lifetime": 42.5,
+			"width": 6,
+			"height": 9,
+			"ammoMultiplier": 2,
+			"hitEffect": "hitBulletColor",
+			"despawnEffect": "hitBulletColor",
+			"frontColor": "EAC1A8",
+			"backColor": "D39169",
+			"hitColor": "D39169"
+		},
+		"lead": {
+			"speed": 4.5,
+			"damage": 8,
+			"knockback": 1,
+			"fragBullets": 3,
+			"fragBullet": {
+				"speed": 0.8,
+				"damage": 6,
+				"lifetime": 32
+			},
+			"lifetime": 46,
+			"width": 6,
+			"height": 9,
+			"ammoMultiplier": 2
+		},
+		"graphite": {
+			"speed": 6,
+			"damage": 22,
+			"lifetime": 38,
+			"width": 7,
+			"height": 10,
+			"ammoMultiplier": 4,
+			"rangeChange": 20,
+			"hitEffect": "hitBulletColor",
+			"despawnEffect": "hitBulletColor",
+			"frontColor": "DAE1EE",
+			"backColor": "7D89D8",
+			"hitColor": "7D89D8"
+		},
+		"pyratite": {
+			"speed": 6,
+			"lifetime": 35,
+			"damage": 20,
+			"splashDamageRadius": 22,
+			"splashDamage": 12,
+			"backColor": "FF8C00",
+			"frontColor": "FFB90F",
+			"hitColor": "f68021",
+			"hitEffect": {
+				"type": "MultiEffect",
+				"effects": [
+					"flakExplosion",
+					"fireHit"
+				]
+			},
+			"status": "burning",
+			"statusDuration": 600,
+			"makeFire": true,
+			"width": 6,
+			"height": 9,
+			"ammoMultiplier": 5
+		},
+		"silicon": {
+			"speed": 6,
+			"damage": 17,
+			"reloadMultiplier": 1.5,
+			"lifetime": 36,
+			"width": 6,
+			"height": 11,
+			"homingRange": 80,
+			"homingPower": 0.08,
+			"ammoMultiplier": 5,
+			"trailLength": 5,
+			"trailWidth": 1.4,
+			"hitEffect": "hitBulletColor",
+			"despawnEffect": "hitBulletColor",
+			"frontColor": "999BA0",
+			"backColor": "707594",
+			"trailColor": "707594",
+			"hitColor": "707594"
+		},
+		"titanium": {
+			"speed": 7,
+			"lifetime": 32.5,
+			"damage": 20,
+			"reloadMultiplier": 1.25,
+			"width": 8,
+			"height": 10,
+			"ammoMultiplier": 4,
+			"rangeChange": 20,
+			"hitEffect": "hitBulletColor",
+			"despawnEffect": "hitBulletColor",
+			"shootEffect": "shootBig",
+			"frontColor": "FFFFFF",
+			"backColor": "8DA1E3",
+			"hitColor": "8DA1E3"
+		},
+		"thorium": {
+			"speed": 8,
+			"damage": 26,
+			"lifetime": 29,
+			"width": 10,
+			"height": 11,
+			"ammoMultiplier": 4,
+			"armorMultiplier": 0.8,
+			"pierce": true,
+			"pierceCap": 2,
+			"rangeChange": 20,
+			"hitEffect": "hitBulletColor",
+			"despawnEffect": "hitBulletColor",
+			"shootEffect": "shootBig",
+			"frontColor": "FFFFFF",
+			"backColor": "F595BE",
+			"hitColor": "F595BE"
+		}
+	},
+	"requirements": [
+		"copper/140",
+		"graphite/70",
+		"titanium/60"
+	],
+	"category": "turret",
+	"research": "F2机炮"
+}

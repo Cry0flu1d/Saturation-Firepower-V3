@@ -1,0 +1,25 @@
+{
+	"type": "StackConveyor",
+	"name": "裂位传送带",
+	"health": 560,
+	"armor": 8,
+	"requirements": [
+		"硅钢/1",
+		"plastanium/1",
+		"裂位能/1",
+		"铬/1"
+	],
+	"category": "distribution",
+	"research": "硅钢传送带",
+	"speed": 0.1,
+	"itemCapacity": 40,
+	"baseEfficiency": 1,
+	"consumes": {
+		"power": 0.6
+	},
+	"hasPower": true,
+	"consumesPower": true,
+	"conductivePower": true,
+	"placeableLiquid": true,
+	"displayFlow": true
+}

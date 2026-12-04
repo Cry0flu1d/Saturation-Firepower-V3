@@ -1,0 +1,156 @@
+{
+	"type": "tank",
+	"name": "暴风",
+	"squareShape": true,
+	"omniMovement": false,
+	"rotateMoveFirst": false,
+	"speed": 1.36,
+	"hitSize": 52,
+	"drownTimeMultiplier": 3.6,
+	"crushDamage": 5.2,
+	"floorMultiplier": 0.25,
+	"treadRects": [
+		{
+			"x": -98,
+			"y": -125,
+			"width": 46,
+			"height": 255
+		}
+	],
+	"treadFrames": 8,
+	"targetAir": true,
+	"health": 43500,
+	"armor": 38,
+	"rotateSpeed": 1.75,
+	"itemCapacity": 60,
+	"faceTarget": false,
+	"immunities": [
+		"burning",
+		"shocked",
+		"崩溃",
+		"electrified",
+		"sapped",
+		"干扰",
+		"休克",
+		"unmoving",
+		"拆解"
+	],
+	"targetFlags": [
+		"core"
+	],
+	"weapons": [
+		{
+			"name": "先进1",
+			"reload": 80,
+			"x": 0,
+			"y": 0,
+			"cooldownTime": 120,
+			"shootCone": 5,
+			"rotate": true,
+			"top": true,
+			"rotateSpeed": 1.8,
+			"recoil": 0,
+			"mirror": false,
+			"layerOffset": 0.001,
+			"inaccuracy": 0,
+			"shootSound": "shootArc",
+			"shootSoundVolume": 2.5,
+			"shake": 8,
+			"shoot": {
+				"shots": 2,
+				"shotDelay": 12,
+				"type": "ShootBarrel",
+				"barrels": [
+					-10.5,29,0,
+					10.5,29,0
+				]
+			},
+			"bullet": {
+				"type": "RailBulletType",
+				"setDefaults": false,
+				"despawnHit": false,
+				"fragOnDespawn":false,
+				"damage": 650,
+				"buildingDamageMultiplier": 0.6,
+				"status": "shocked",
+				"pierceCap": 2,
+				"pointEffect": "none",
+				"hitEffect": "none",
+				"shootEffect": "shootBig",
+				"smokeEffect": "shootSmokeSquareBig",
+				"hitColor":"FEEBB3",
+				"lineEffect": {
+					"type":"MultiEffect",
+					"effects":[
+						{
+							"type":"WrapEffect",
+							"effect":"chainLightning",
+							"color":"FEEBB3"
+						},
+						{
+							"type":"WrapEffect",
+							"effect":"chainEmp",
+							"color":"FEEBB3"
+						}
+					]
+				},				
+				"length": 400,
+				"despawnEffect": "bigShockwave",
+				"fragRandomSpread": 0,
+				"fragBullets": 1,
+				"fragVelocityMin": 1,
+				"fragBullet": {
+					"type": "BasicBulletType",
+					"lightning": 3,
+					"lightningDamage": 150,
+					"lightningLength": 8,
+					"lightningLengthRand": 2,
+					"lightningColor": "FEEBB3",
+					"buildingDamageMultiplier": 0.6,
+					"status": "崩溃",
+					"statusDuration": 180,
+					"hitEffect": "none",
+					"collides": false,
+					"hittable": false,
+					"absorbable": false,
+					"instantDisappear": true,
+					"hitSound": "explosionQuad",
+					"despawnEffect": {
+						"type": "MultiEffect",
+						"effects": [
+							{
+								"type": "ParticleEffect",
+								"particles": 11,
+								"line": true,
+								"lenFrom": 12,
+								"lenTo": 0,
+								"strokeFrom": 1.2,
+								"strokeTo": 0,
+								"interp": "fastSlow",
+								"sizeInterp": "pow5In",
+								"length": 40,
+								"baseLength": 5,
+								"lifetime": 40,
+								"colorFrom": "FEEBB3",
+								"colorTo": "FEEBB3"
+							},
+							{
+								"type": "ParticleEffect",
+								"particles": 6,
+								"sizeFrom": 4,
+								"sizeTo": 0,
+								"length": 40,
+								"baseLength": 5,
+								"lifetime": 40,
+								"interp": "fastSlow",
+								"sizeInterp": "pow5In",
+								"colorFrom": "FEEBB3",
+								"colorTo": "FEEBB3"
+							}
+						]
+					}
+				}
+			}
+		}
+	]
+}

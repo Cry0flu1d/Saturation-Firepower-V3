@@ -1,0 +1,479 @@
+{
+    "type": "tank",
+    "name": "泰伯利亚禁卫",
+    "healColor":"FF5B5B",
+    "outlineColor":"383848",
+    "alwaysUnlocked":true,
+    "squareShape": true,
+    "omniMovement": false,
+    "rotateMoveFirst": false,
+    "dpsEstimate": 999999,
+    "speed": 0.55,
+    "hitSize": 70,
+    "crushDamage": 999.999,
+    "drownTimeMultiplier": 999,
+    "floorMultiplier": 1,
+    "treadPullOffset": 4,
+    "treadFrames": 32,
+    "treadRects": [
+        {
+            "x": -118,
+            "y": -174,
+            "width": 53,
+            "height": 348
+        }
+        
+    ],
+    "targetAir": true,
+    "health": 332000,
+    "armor": 320,
+    "rotateSpeed": 0.5,
+    "itemCapacity": 0,
+    "faceTarget": false,
+    "immunities":[
+        "blasted","burning","electrified",
+        "freezing","melting","disarmed",
+        "sapped","shocked","slow",
+        "tarred","休克","unmoving","wet",
+        "spore-slowed","corroded",
+        "标记","裂位标记","崩溃","干扰","御守",
+        "崩解","失衡","急冻","明耀冷光","余热",
+		"碎甲","内溃"
+    ],
+    "targetFlags": [
+        "core"
+    ],
+    "abilities": [ 
+    {
+        "type":"SpawnDeathAbility",
+        "unit":"铁幕中介",
+        "spread":0
+    }
+],
+"weapons": [
+{
+    "name": "天启-炮",
+    "layerOffset":0.01,
+    "reload": 180,
+    "x": 0,
+    "y": -3,
+    "shoot": {
+        "type": "ShootBarrel",
+        "shots": 2,
+        "shotDelay": 60,
+        "barrels": [
+            -9.5,66.75,0,
+            9.5,66.75,0
+        ]
+        
+    },
+    "cooldownTime": 100,
+    "rotate": true,
+    "rotateSpeed": 0.75,
+    "recoil": 6,
+    "recoils": 2,
+    "mirror": false,
+    "inaccuracy": 0.5,
+    "shootSound": "shootConquer",
+    "soundPitchMin": 1.5,
+    "soundPitchMax": 1.5,
+    "shake": 12,
+    "bullet":{
+        "type": "BasicBulletType",
+        "damage": 8000,
+        "buildingDamageMultiplier": 0.75,
+        "width": 16,
+        "height": 42,
+        "hitSize": 40,
+        "speed": 30,
+        "lifetime": 15,
+        "collides": true,
+        "pierce": true,
+        "pierceBuilding": true,
+        "pierceCap": 6,
+        "armorMultiplier": -25,
+        "hittable": false,
+        "absorbable": false,
+        "reflectable": false,  
+        "knockback": 120,
+        "impact": true,
+        "status": "碎解",
+        "statusDuration": 1200,
+        "frontColor": "FFFFFF",
+        "backColor": "FF5B5B",
+        "trailColor": "FF5B5B",
+        "trailRotation": true,
+        "trailLength": 18,
+        "trailWidth": 2.4,
+        "trailChance": 0.5,
+        "trailInterval": 0.75,
+        "trailEffect": {
+            "type":"MultiEffect",
+            "effects":[
+                {
+                    "type": "ParticleEffect",
+                    "particles": 4,
+                    "sizeFrom": 5,
+                    "interp": "pow5Out",
+                    "sizeInterp": "pow2In",
+                    "sizeTo": 0,
+                    "length": -60,
+                    "baseLength": 0,
+                    "lifetime": 40,
+                    "colorFrom": "FF5B5BAA",
+                    "colorTo": "FF5B5B80",
+                    "cone": 12
+                },
+                {
+                    "type": "ParticleEffect",
+                    "particles": 1,
+                    "startDelay": 0.5,
+                    "region": "饱和火力-箭头",
+                    "sizeInterp": "pow3Out",
+                    "sizeFrom": 4,
+                    "sizeTo": 12,
+                    "length": 0,
+                    "baseLength": 0,
+                    "lifetime": 8,
+                    "colorFrom": "FF5B5B",
+                    "colorTo": "FF5B5B",
+                    "cone": 0
+                }
+            ]
+        },
+        "shrinkY": 0,
+        "hitShake": 10,
+        "hitEffect": {
+            "type": "MultiEffect",
+            "effects": [
+                {
+                    "type": "ParticleEffect",
+                    "particles": 10,
+                    "strokeFrom": 2.22,
+                    "strokeTo": 0,
+                    "lenFrom": 24,
+                    "lenTo": 0,
+                    "sizeInterp": "pow5In",
+                    "line": true,
+                    "length": 160,
+                    "baseLength": 5,
+                    "lifetime": 60,
+                    "colorFrom": "FF5B5B",
+                    "colorTo": "FF5B5B",
+                    "cone": 23
+                },
+                {
+                    "type": "ParticleEffect",
+                    "particles": 4,
+                    "sizeFrom": 5,
+                    "sizeTo": 0,
+                    "interp": "pow5Out",
+                    "sizeInterp": "pow3In",
+                    "region":"饱和火力-菱形",
+                    "spin": 2,
+                    "length": 160,
+                    "baseLength": 5,
+                    "lifetime": 60,
+                    "cone": 23,
+                    "colorFrom": "FF5B5BCC",
+                    "colorTo": "FF5B5BAA"
+                }
+            ]
+        },
+        "hitSound": "explosionQuad",
+        "despawnSound": "explosionTitan",
+        "shootEffect": {
+            "type": "WaveEffect",
+            "lifetime": 20,
+            "sizeFrom": 0,
+            "sizeTo": 35,
+            "strokeFrom": 6,
+            "strokeTo": 0,
+            "colorFrom": "FF5B5B",
+            "colorTo": "737373"           
+        },
+        "smokeEffect": {
+            "type": "ParticleEffect",
+            "particles": 5,
+            "interp": "pow5Out",
+            "sizeInterp": "pow3In",
+            "sizeFrom": 6,
+            "sizeTo": 0,
+            "length": 72,
+            "baseLength": 0,
+            "lifetime": 60,
+            "colorFrom": "FF5B5BCC",
+            "colorTo": "FF5B5B66",
+            "cone": 15
+        },
+        "despawnEffect": {
+            "type": "MultiEffect",
+            "effects": [
+                {
+                    "type": "ParticleEffect",
+                    "particles": 9,
+                    "sizeFrom": 9,
+                    "sizeTo": 0,
+                    "interp": "pow5Out",
+                    "sizeInterp": "pow3In",
+                    "region":"饱和火力-菱形",
+                    "spin": 3,
+                    "length": 120,
+                    "baseLength": 0,
+                    "lifetime": 60,
+                    "cone": 24,
+                    "colorFrom": "FF5B5BCC",
+                    "colorTo": "FF5B5BAA"
+                },
+                {
+                    "type": "ParticleEffect",
+                    "particles": 16,
+                    "sizeFrom": 12,
+                    "sizeTo": 0,
+                    "interp": "pow5Out",
+                    "sizeInterp": "pow2In",
+                    "length": 60,
+                    "baseLength": 0,
+                    "lifetime": 45,
+                    "colorFrom": "FF5B5B",
+                    "colorTo": "FF5B5BAA"
+                },
+                {
+                    "type": "WaveEffect",
+                    "lifetime": 42,
+                    "sizeFrom": 2,
+                    "sizeTo": 60,
+                    "strokeFrom": 4,
+                    "strokeTo": 0,
+                    "colorFrom": "FF5B5B",
+                    "colorTo": "FF5B5B"
+                }
+            ]
+        }
+    },
+    "parts": [
+        {
+            "type": "RegionPart",
+            "mirror": true,
+            "suffix": "-导",
+            "x":28,
+            "y":-15.75,
+            "layerOffset":0.001
+        },
+        {
+            "type": "RegionPart",
+            "mirror": true,
+            "suffix": "-导",
+            "x":15.75,
+            "y":-22.75,
+            "layerOffset":0.002
+        },
+        {
+            "type": "RegionPart",
+            "mirror": false,
+            "suffix": "-前",
+            "x":0,
+            "y":18,
+            "layerOffset":0.001
+        },
+        {
+            "type": "RegionPart",
+            "mirror": false,
+            "suffix": "-前-2",
+            "x":0,
+            "y":8.75
+        },
+        {
+            "type": "RegionPart",
+            "mirror": false,
+            "suffix": "-管-r",
+            "x":11.5,
+            "y":49.5,
+            "moveY":-10,
+            "under": true,
+            "recoilIndex":1,
+            "progress":{ 
+            "type": "recoil",
+            "op":"curve",
+            "interp":"pow10Out"
+        }    
+    },
+    {
+        "type": "RegionPart",
+        "mirror": false,
+        "suffix": "-管-l",
+        "x":-11.5,
+        "y":49.5,
+        "moveY":-10,
+        "under": true,
+        "recoilIndex":0,
+        "progress":{ 
+        "type": "recoil",
+        "op":"curve",
+        "interp":"pow10Out"
+    }
+}
+]
+},
+{
+    "name": "天启-导",
+    "layerOffset":0.01,
+    "reload": 480,
+    "x": 0,
+    "y": -3,
+    "shoot": {
+        "type": "ShootBarrel",
+        "shots": 30,
+        "shotDelay": 1,
+        "barrels": [
+            -28,-15.75,0,
+            -15.75,-22.75,0,
+            15.75,-22.75,0,
+            28,-15.75,0
+        ]
+        
+    },
+    "shootWarmupSpeed":0.00375,
+    "minWarmup": 0.9,
+    "linearWarmup": true,
+    "cooldownTime": 100,
+    "rotate": true,
+    "rotateSpeed": 0.75,
+    "recoil": 6,
+    "recoils": 2,
+    "mirror": false,
+    "inaccuracy": 0.5,
+    "shootSound": "shootMissilePlasma",
+    "shake": 4,
+    "bullet":{
+        "type": "MissileBulletType",
+        "splashDamageRadius": 60,
+        "splashDamage": 280,
+        "scaledSplashDamage":true,
+        "damage": 280,
+        "lightning":3,
+        "lightningDamage": 80,
+        "lightningLength": 6,
+        "armorMultiplier": -1,
+        "blockArmorMultiplier": 0.5,
+        "buildingDamageMultiplier": 2,
+        "shieldDamageMultiplier": 2.5,
+        "status": "blasted",
+        "statusDuration": 60,
+        "sprite": "missile-large",
+        "backColor": "FF5B5B",
+        "hitColor": "FF5B5B",
+        "frontColor": "FFFFFF",
+        "lightningColor": "FF5B5B",
+        "lifetime": 36,
+        "speed": 8,
+        "drag": -0.025,
+        "homingPower": 0.25,
+        "homingRange": 180,
+        "homingDelay": 15,
+        "knockback": 12,
+        "width": 6,
+        "height": 12,
+        "trailColor": "FF5B5B",
+        "trailLength": 12,
+        "trailWidth": 1,
+        "despawnEffect": "blastExplosion",
+        "shootEffect": "shootBig",
+        "smokeEffect":"shootSmokeSquareBig",
+        "hittable": false,
+        "absorbable": false,
+        "reflectable": false,
+        "hitEffect": {
+            "type": "MultiEffect",
+            "effects": [
+                {
+                    "type": "ParticleEffect",
+                    "particles": 8,
+                    "sizeFrom": 6,
+                    "sizeTo": 0,
+                    "length": 42,
+                    "baseLength": 15,
+                    "lifetime": 40,
+                    "sizeInterp":"pow2In",
+                    "colorFrom": "FF5B5BAA",
+                    "colorTo": "FF5B5B77"
+                },
+                {
+                    "type": "ParticleEffect",
+                    "particles": 12,
+                    "line": true,
+                    "strokeFrom": 1.5,
+                    "strokeTo": 0,
+                    "lenFrom": 12,
+                    "lenTo": 0,
+                    "length": 42,
+                    "baseLength": 12,
+                    "lifetime": 22,
+                    "colorFrom": "FFFFFF",
+                    "colorTo": "FF5B5BFF"
+                },
+                {
+                    "type": "WaveEffect",
+                    "lifetime": 30,
+                    "sizeFrom": 1,
+                    "sizeTo": 60,
+                    "strokeFrom": 4,
+                    "strokeTo": 0,
+                    "interp":"pow3Out",
+                    "colorFrom": "FF5B5BAA",
+                    "colorTo": "FFFFFFAA"
+                }
+            ]
+        }
+    }
+},
+
+
+{
+    "name": "近战保护",
+    "x": 0,
+    "y": 0,
+    "reload": 100,
+    "display":false,
+    "mirror": false,
+    "rotate": true,
+    "shake": 10,
+    "shootSound": "none",
+    "shootOnDeath": true,
+    "shootCone": 360,
+    "controllable": false,
+    "autoTarget": true,
+    "useAttackRange":false,
+    "shootStatusDuration": 150,
+    "shootStatus": "御守",
+    "bullet": {
+        "maxRange": 90,
+        "collides": false,
+        "instantDisappear": true,
+        "ammoMultiplier": 1,
+        "hitSound": "explosionTitan",
+        "hitSoundVolume": 3,
+        "splashDamageRadius": 100,
+        "splashDamage": 9999.99,
+        "status": "碎解",
+        "statusDuration": 600,
+        "hitShake": 15,
+        "shootEffect": {
+            "type": "WaveEffect",
+            "interp": "circleOut",
+            "lifetime": 30,
+            "sizeFrom": 0,
+            "sizeTo": 100,
+            "strokeFrom": 8,
+            "strokeTo": 0,
+            "colorFrom": "FFFFFF30",
+            "colorTo": "596ab8A8",
+            "layer": 50
+        },
+        "smokeEffect": "none",
+        "despawnEffect": "none",
+        "hitEffect": "none"
+    }
+}
+]
+}

@@ -1,0 +1,286 @@
+{
+	"type": "SF.multiplecrafter.MultipleCrafter",
+	"name": "复合合金冶炼厂",
+	"health": 6000,
+	"armor": 22,
+	"size": 6,
+	"hasPower": true,
+	"hasLiquids": true,
+	"hasItems": true,
+	"itemCapacity": 100,
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			{
+				"type": "DrawRegion",
+				"suffix": "-bottom"
+			},
+			"DrawDefault",
+			{
+				"type": "DrawFlame",
+				"flameColor": "FFF2D6"
+			},
+			{
+				"type": "DrawRegion",
+				"suffix": "-顶"
+			}
+		]
+	},
+	"requirements": [
+		"硅钢/1000",
+		"泰勒合金/350",
+		"裂位能/550",
+		"莱普合金/300",
+		"三级协议/8"
+	],
+	"formulas": [
+		{
+			"craftTime": 15,
+			"inputs": [
+				{
+					"type": "ConsumePower",
+					"usage": 50
+				},
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"titanium/4",
+						"silicon/4"
+					]
+				}
+			],
+			"outputItems": [
+				"硅钢/5"
+			],
+			"craftEffect": {
+				"type": "ParticleEffect",
+				"particles": 5,
+				"baseLength": 18,
+				"length": 5,
+				"interp": "pow5Out",
+				"region": "饱和火力-菱形",
+				"sizeInterp": "pow5In",
+				"lifetime": 30,
+				"sizeFrom": 5,
+				"sizeTo": 0,
+				"colorFrom": "FFFFFF",
+				"colorTo": "7595D2AA"
+			}
+		},
+		{
+			"craftTime": 60,
+			"inputs": [
+				{
+					"type": "ConsumePower",
+					"usage": 75
+				},
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"silicon/8",
+						"scrap/18"
+					]
+				}
+			],
+			"outputItems": [
+				"surge-alloy/3"
+			],
+			"craftEffect": {
+				"type": "ParticleEffect",
+				"particles": 5,
+				"baseLength": 18,
+				"length": 5,
+				"interp": "pow5Out",
+				"region": "饱和火力-菱形",
+				"sizeInterp": "pow5In",
+				"lifetime": 30,
+				"sizeFrom": 5,
+				"sizeTo": 0,
+				"colorFrom": "F2E77080",
+				"colorTo": "F2E770"
+			}
+		},
+		{
+			"craftTime": 60,
+			"inputs": [
+				{
+					"type": "ConsumePower",
+					"usage": 50
+				},
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"copper/12",
+						"lead/16",
+						"silicon/10",
+						"titanium/8"
+					]
+				}
+			],
+			"outputItems": [
+				"surge-alloy/5"
+			],
+			"craftEffect": {
+				"type": "ParticleEffect",
+				"particles": 5,
+				"baseLength": 18,
+				"length": 5,
+				"interp": "pow5Out",
+				"region": "饱和火力-菱形",
+				"sizeInterp": "pow5In",
+				"lifetime": 30,
+				"sizeFrom": 5,
+				"sizeTo": 0,
+				"colorFrom": "F2E77080",
+				"colorTo": "F2E770"
+			}
+		},
+		{
+			"craftTime": 30,
+			"inputs": [
+				{
+					"type": "ConsumePower",
+					"usage": 100
+				},
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"copper/15",
+						"lead/20",
+						"silicon/12",
+						"titanium/10"
+					]
+				}
+			],
+			"outputItems": [
+				"surge-alloy/5",
+				"scrap/3"
+			],
+			"craftEffect": {
+				"type": "ParticleEffect",
+				"particles": 5,
+				"baseLength": 18,
+				"length": 5,
+				"interp": "pow5Out",
+				"region": "饱和火力-菱形",
+				"sizeInterp": "pow5In",
+				"lifetime": 30,
+				"sizeFrom": 5,
+				"sizeTo": 0,
+				"colorFrom": "F2E77080",
+				"colorTo": "F2E770"
+			}
+		},
+		{
+			"craftTime": 100,
+			"inputs": [
+				{
+					"type": "ConsumePower",
+					"usage": 67.5
+				},
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"copper/12",
+						"lead/16",
+						"silicon/15",
+						"titanium/12"
+					]
+				}
+			],
+			"outputItems": [
+				"泰勒合金/5"
+			],
+			"craftEffect": {
+				"type": "ParticleEffect",
+				"particles": 5,
+				"baseLength": 18,
+				"length": 5,
+				"interp": "pow5Out",
+				"region": "饱和火力-菱形",
+				"sizeInterp": "pow5In",
+				"lifetime": 30,
+				"sizeFrom": 5,
+				"sizeTo": 0,
+				"colorFrom": "25C9AB",
+				"colorTo": "25C9AB"
+			}
+		},
+		{
+			"craftTime": 75,
+			"inputs": [
+				{
+					"type": "ConsumePower",
+					"usage": 50
+				},
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"surge-alloy/4",
+						"硅钢/4"
+					]
+				}
+			],
+			"outputItems": [
+				"泰勒合金/5"
+			],
+			"craftEffect": {
+				"type": "ParticleEffect",
+				"particles": 5,
+				"baseLength": 18,
+				"length": 5,
+				"interp": "pow5Out",
+				"region": "饱和火力-菱形",
+				"sizeInterp": "pow5In",
+				"lifetime": 30,
+				"sizeFrom": 5,
+				"sizeTo": 0,
+				"colorFrom": "25C9AB",
+				"colorTo": "25C9AB"
+			}
+		},
+		{
+			"craftTime": 75,
+			"inputs": [
+				{
+					"type": "ConsumePower",
+					"usage": 100
+				},
+				{
+					"type": "ConsumeItems",
+					"items": [
+						"镄/3",
+						"铬/3"
+					]
+				}
+			],
+			"outputItems": [
+				"莱普合金/4"
+			],
+			"craftEffect": {
+				"type": "ParticleEffect",
+				"particles": 5,
+				"baseLength": 18,
+				"length": 5,
+				"interp": "pow5Out",
+				"region": "饱和火力-菱形",
+				"sizeInterp": "pow5In",
+				"lifetime": 30,
+				"sizeFrom": 5,
+				"sizeTo": 0,
+				"colorFrom": "5C5D79",
+				"colorTo": "5C5D79"
+			}
+		}
+	],
+	"category": "crafting",
+	"research": {
+		"parent": "电磁合金冶炼炉",
+		"objectives": [
+			{
+				"type": "SectorComplete",
+				"preset": "星稀山脉"
+			}
+		]
+	}
+}

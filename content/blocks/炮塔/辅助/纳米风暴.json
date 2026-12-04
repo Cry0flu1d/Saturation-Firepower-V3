@@ -1,0 +1,180 @@
+{
+	"type": "ItemTurret",
+	"name": "纳米风暴",
+	"health": 2300,
+	"size": 3,
+	"reload": 360,
+	"range": 400,
+	"fogRadiusMultiplier": 0.75,
+	"ammoUseEffect": "bigShockwave",
+	"heatColor": "98FFA9",
+	"cooldownTime": 120,
+	"targetHealing": true,
+	"canOverdrive": false,
+	"inaccuracy": 5,
+	"velocityRnd": 0.2,
+	"rotateSpeed": 3,
+	"shake": 1,
+	"shootSound": "shootLancer",
+	"shootEffect": "hitEmpSpark",
+	"consumes": {
+		"power": 5
+	},
+	"ammoPerShot": 4,
+	"ammoTypes": {
+		"纳米核": {
+			"type": "EmpBulletType",
+			"timeIncrease": 2.75,
+			"timeDuration": 450,
+			"splashDamageRadius": 160,
+			"splashDamage": 15,
+			"speed": 6.5,
+			"lifetime": 70,
+			"damage": 18,
+			"shrinkY": 0,
+			"shrinkX": 0,
+			"spin": 2,
+			"sprite": "large-bomb",
+			"backColor": "98FFA9",
+			"frontColor": "FFFFFF",
+			"trailLength": 10,
+			"trailWidth": 2.2,
+			"trailInterval": 20,
+			"trailColor": "98FFA9",
+			"scaleLife": true,
+			"collidesTeam": false,
+			"healPercent": 15,
+			"healAmount": 1500,
+			"status": "干扰",
+			"statusDuration": 200,
+			"drag": 0.001,
+			"width": 24,
+			"height": 24,
+			"hitShake": 1,
+			"ammoMultiplier": 1,
+			"hitEffect": {
+				"type": "MultiEffect",
+				"effects": [
+					{
+						"type": "WrapEffect",
+						"effect": "dynamicSpikes",
+						"color": "98FFA9",
+						"rotation": 160
+					},
+					{
+						"type": "ParticleEffect",
+						"particles": 23,
+						"sizeFrom": 1.5,
+						"sizeTo": 0,
+						"length": 160,
+						"baseLength": 8,
+						"lifetime": 100,
+						"interp": "fastSlow",
+						"sizeInterp": "pow3In",
+						"colorFrom": "98FFA9",
+						"colorTo": "98FFA9"
+					},
+					{
+						"type": "ParticleEffect",
+						"particles": 23,
+						"sizeFrom": 1.2,
+						"sizeTo": 0,
+						"length": 160,
+						"baseLength": 8,
+						"lifetime": 100,
+						"interp": "fastSlow",
+						"sizeInterp": "pow3In",
+						"colorFrom": "98FFA9",
+						"colorTo": "98FFA9"
+					},
+					{
+						"type": "WaveEffect",
+						"lifetime": 30,
+						"sizeFrom": 0,
+						"sizeTo": 160,
+						"strokeFrom": 8,
+						"strokeTo": 0,
+						"interp": "circleOut",
+						"colorFrom": "98FFA9",
+						"colorTo": "98FFA9"
+					},
+					{
+						"type": "ParticleEffect",
+						"particles": 56,
+						"sizeFrom": 11,
+						"sizeTo": 0,
+						"interp": "pow10Out",
+						"sizeInterp": "pow10In",
+						"length": 140,
+						"baseLength": 0,
+						"lifetime": 200,
+						"colorFrom": "98FFA9",
+						"colorTo": "98FFA999"
+					},
+					{
+						"type": "ParticleEffect",
+						"particles": 32,
+						"sizeFrom": 32,
+						"sizeTo": 0,
+						"interp": "pow10Out",
+						"sizeInterp": "pow10In",
+						"length": 140,
+						"baseLength": 0,
+						"lifetime": 200,
+						"colorFrom": "98FFA9",
+						"colorTo": "98FFA999"
+					}
+				]
+			},
+			"fragBullets": 1,
+			"fragBullet": {
+				"type": "EmptyBulletType",
+				"lifetime": 180,
+				"bulletInterval": 30,
+				"collides": false,
+				"hitEffect": "none",
+				"despawnEffect": "none",
+				"intervalBullet": {
+					"type": "EmptyBulletType",
+					"splashDamageRadius": 160,
+					"splashDamage": 11,
+					"status": "拆解",
+					"statusDuration": 90,
+					"pierce": true,
+					"pierceBuilding": true,
+					"splashDamagePierce": true,
+					"healPercent": 6,
+					"healAmount": 300,
+					"collidesTeam": true,
+					"collidesGround": true,
+					"collidesAir": true,
+					"hitEffect": "none",
+					"despawnEffect": "none"
+				},
+				"parts": [
+					{
+						"type": "ShapePart",
+						"color": "97FFA8",
+						"colorTo": "97FFA8AA",
+						"circle": true,
+						"hollow": true,
+						"layer": 100,
+						"stroke": 3,
+						"strokeTo": 0,
+						"radius": 160,
+						"radiusTo": 160
+					}
+				]
+			}
+		}
+	},
+	"requirements": [
+		"lead/135",
+		"silicon/85",
+		"plastanium/110",
+		"纳米核/150",
+		"一级协议/3"
+	],
+	"category": "effect",
+	"research": "纳米组装机"
+}

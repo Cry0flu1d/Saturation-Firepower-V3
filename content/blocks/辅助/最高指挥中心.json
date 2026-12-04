@@ -1,0 +1,29 @@
+{
+	"name": "最高指挥中心",
+	"research": {
+		"parent": "勤务核心",
+		"objectives": [
+			{
+				"type": "SectorComplete",
+				"preset": "第五战区"
+			}
+		]
+	},
+	"requirements": [
+		"thorium/10000",
+		"silicon/8000",
+		"plastanium/3000",
+		"surge-alloy/1200",
+		"镄/5400",
+		"硅钢/3600",
+		"三级协议/50"
+	],
+	"unitType": "欧米茄",
+	"health": 48000,
+	"armor": 48,
+	"itemCapacity": 20000,
+	"size": 8,
+	"unitCapModifier": 50,
+	"researchCostMultiplier": 0.8,
+	"category": "effect"
+}

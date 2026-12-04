@@ -1,0 +1,17 @@
+{
+	"name": "大型浮墙",
+	//"type": "Wall",
+	"health": 3400,
+	"armor": 4,
+	"size": 2,
+	"absorbLasers": true,
+	"insulated": true,
+	"placeableLiquid": true,
+	"requirements": [
+		"metaglass/12",
+		"plastanium/12",
+		"thorium/8"
+	],
+	"category": "defense",
+	"research": "浮墙"
+}

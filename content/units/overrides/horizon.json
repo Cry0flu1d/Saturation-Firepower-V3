@@ -1,0 +1,43 @@
+{
+	"details": "专业反建筑攻顶燃烧弹",
+	"speed": 3,
+	"targetAir": false,
+	"hitSize": 12,
+	"health": 450,
+	"weapons": [
+		{
+			"name": "天垠1",
+			"minShootVelocity": 1.5,
+			"reload": 85,
+			"shoot": {
+				"shots": 6,
+				"shotDelay": 4
+			},
+			"x": 0,
+			"y": 0,
+			"ignoreRotation": true,
+			"rotate": true,
+			"shootCone": 120,
+			"inaccuracy": 15,
+			"mirror": false,
+			"shootSound": "shootHorizon",
+			"bullet": {
+				"type": "BombBulletType",
+				"splashDamage": 35,
+				"splashDamageRadius": 30,
+				"status": "blasted",
+				"buildingDamageMultiplier": 1.3,
+				"incendAmount": 1,
+				"incendSpread": 16,
+				"incendChance": 0.05,
+				"lifetime": 30,
+				"width": 9,
+				"height": 15,
+				"shootEffect": "none",
+				"smokeEffect": "none",
+				"hitEffect": "flakExplosion",
+				"despawnEffect": "flakExplosion"
+			}
+		}
+	]
+}

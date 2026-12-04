@@ -1,0 +1,55 @@
+{
+	"type": "GenericCrafter",
+	"name": "相位稳定塔",
+	"health": 16000,
+	"outputItem": "phase-fabric/50",
+	"size": 8,
+	"hasPower": true,
+	"hasLiquids": false,
+	"hasItems": true,
+	"canOverdrive": false,
+	"craftTime": 1000,
+	"itemCapacity": 200,
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			"DrawDefault",
+			{
+				"type": "DrawFade",
+				"scale": 2,
+				"alpha": 0.98
+			},
+			{
+				"type": "DrawArcSmelt",
+				"midColor": "FFF1D2",
+				"flameColor": "EEC591",
+				"flameRad": 9,
+				"flameRadiusScl": 0,
+				"flameRadiusMag": 0,
+				"circleSpace": 800,
+				"circleStroke": 8,
+				"alpha": 0.8,
+				"particles": 120,
+				"particleLife": 120,
+				"particleRad": 800,
+				"particleStroke": 2,
+				"particleLen": 22
+			},
+			{
+				"type": "DrawGlowRegion",
+				"glowScale": 16,
+				"alpha": 0.8
+			}
+		]
+	},
+	"consumes": {
+		"power": 1500,
+		"items": [
+			"裂位能/100"
+		]
+	},
+	"breakable":false,
+	"buildVisibility":"sandboxOnly",
+	//"buildVisibility":"editorOnly",
+	"category": "crafting"
+}

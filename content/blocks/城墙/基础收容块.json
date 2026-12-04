@@ -1,0 +1,14 @@
+{
+	"name": "基础收容块",
+	"health": 1200,
+	"requirements": [
+		"硅钢/100",
+		"thorium/80",
+		"silicon/160"
+	],
+	"buildCostMultiplier":1.6,
+	"size": 2,
+	//"type": "wall",
+	"category": "defense",
+	"research": {"parent": "载荷组装器"}
+}

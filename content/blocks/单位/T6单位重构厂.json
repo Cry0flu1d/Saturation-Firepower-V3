@@ -1,0 +1,53 @@
+{
+	"type": "Reconstructor",
+	"name": "泰特级单位重构工厂",
+	"size": 11,
+	"liquidCapacity": 3000,
+	"consumes": {
+		"power": 50,
+		"items": [
+			"silicon/1300",
+			"plastanium/850",
+			"surge-alloy/700",
+			"硅钢/800",
+			"泰勒合金/600",
+			"裂位能/600"
+		],
+		"liquid": "cryofluid/5"
+	},
+	"upgrades":[
+        ["reign","陆战6"],
+		["eclipse","空战6"], 
+		["omura","海战6"],
+		["toxopid","爬爬6"],
+		["corvus","路辅6"],
+		["oct","空辅6"],
+		["navanax","海辅6"],
+		["陆5","陆6"],
+		["空5","空6"],
+		["海5","海6"]
+	],
+	"constructTime": 21600,
+	"requirements": [
+		"lead/5500",
+		"silicon/4000",
+		"plastanium/3000",
+		"镄/1600",
+		"硅钢/3000",
+		"泰勒合金/1500",
+		"裂位能/900",
+		"三级协议/30"
+	],
+	"category": "units",
+	"buildVisibility": "shown",
+	"researchCostMultiplier": 0,
+	"research": {
+		"parent": "tetrative-reconstructor",
+		"objectives": [
+			{
+				"type": "OnSector",
+				"preset": "第五战区"
+			}
+		]
+	}
+}

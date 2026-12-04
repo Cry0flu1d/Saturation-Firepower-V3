@@ -1,0 +1,24 @@
+{
+  "planet": "serpulo",
+  "sector": 232,
+  "difficulty": 8,
+  "research": {
+    "parent": "纳米构造中心",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "纳米构造中心"
+      }
+    ]
+  },
+  "overrideLaunchDefaults": false,
+  "captureWave": 0,
+  "addStartingItems": false,
+  "isLastSector": false,
+  "allowLaunchSchematics": true,
+  "allowLaunchLoadout": true,
+  "generateIcons": false
+}
+
+
+

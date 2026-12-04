@@ -1,0 +1,20 @@
+{
+	"name": "装甲收容块",
+	//"type": "Wall",
+	"health":8000,
+	"size":4,
+	"buildCostMultiplier":0.8,
+	"requirements": [
+	"plastanium/400","surge-alloy/300","镄/160"
+	],
+	"category": "defense",
+	"research": {
+		"parent": "基础收容块"/*,
+	"objectives": [
+			{
+				"type": "SectorComplete",
+				"preset": "雷师殿"
+			}
+		]*/
+	}
+}

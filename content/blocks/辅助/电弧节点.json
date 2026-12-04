@@ -1,0 +1,24 @@
+{
+	"name": "电弧节点试做",
+	"health": 200,
+	"size": 1,
+	"maxNodes": 3,
+	"laserRange": 10,
+	"laserScale": 0.4,
+	"consumesPower": true,
+	"update":true,
+	"consumes": {
+		"power": 2
+	},
+	"research": {
+		"parent":"power-node",
+		"objectives": [
+			{"type": "SectorComplete","preset": "biomassFacility"}
+		]
+	},
+	"requirements": [
+		"metaglass/24",
+		"silicon/36",
+		"lead/36"
+	]
+}

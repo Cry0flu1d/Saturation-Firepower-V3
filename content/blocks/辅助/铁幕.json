@@ -1,0 +1,41 @@
+{
+	//"type": "ForceProjector",
+	//"name": "铁幕",
+	"health": 2000,
+	"armor": 8,
+	"size": 2,
+	"radius": 96,
+	"canOverdrive": false,
+	"shieldHealth": 8000,
+	"phaseRadiusBoost": 48,
+	"cooldownNormal": 6,
+	"cooldownLiquid": 6,
+	"cooldownBrokenBase": 2.5,
+	"coolantConsumption": 0.3,
+	"absorbEffect": {
+		"type": "ParticleEffect",
+		"particles": 1,
+		"sizeFrom": 0,
+		"sizeTo": 12,
+		"length": 0,
+		"baseLength": 0,
+		"sizeInterp": "pow10Out",
+		"lifetime": 20,
+		"layer": 120,
+		"colorFrom": "000000",
+		"colorTo": "00000000"
+	},
+	"consumes": {
+		"power": 16
+	},
+	"requirements": [
+		"镄/200",
+		"silicon/240",
+		"plastanium/90",
+		"泰勒合金/80",
+		"二级协议/1"
+	],
+	"itemCapacity": 5,
+	"research": "force-projector",
+	"category": "effect"
+}

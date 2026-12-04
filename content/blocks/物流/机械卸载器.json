@@ -1,0 +1,21 @@
+{
+	"health": 50,
+	"size": 1,
+	"speed": 7.5,
+	"update": "true",
+	"hasItems": "true",
+	"type": "Unloader",
+	"name": "机械卸载器",
+	"group": "transportation",
+	"requirements": [
+		"copper/20",
+		"lead/20"
+	],
+	"category": "distribution",
+	"research": {
+		"parent":"铜铅带",
+		"objectives": [
+			{"type": "SectorComplete","preset": "crateredBattleground"}
+		]
+	}
+}

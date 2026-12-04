@@ -1,0 +1,163 @@
+{
+  "type": "SF.multiplecrafter.MultipleCrafter",
+  "name": "倾倒站",
+  "health": 240,
+  "size": 2,
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "liquidCapacity": 120,
+  "itemCapacity": 20,
+  "requirements": [
+    "lead/80",
+    "metaglass/20",
+    "silicon/30"
+  ],
+  "formulas": [
+    {
+      "craftTime": 60,
+      "inputs": [
+        {
+          "type": "ConsumeItems",
+          "items": [
+            "metaglass/2"
+          ]
+        },
+        {
+          "type": "ConsumeLiquid",
+          "liquid": "water",
+          "amount": 1
+        },
+        {
+          "type": "ConsumePower",
+          "usage": 1
+        }
+      ],
+      "outputItems": [
+        "饱和火力-水桶/1"
+      ]
+    },
+    {
+      "craftTime": 60,
+      "inputs": [
+        {
+          "type": "ConsumeItems",
+          "items": [
+            "metaglass/2"
+          ]
+        },
+        {
+          "type": "ConsumeLiquid",
+          "liquid": "slag",
+          "amount": 1
+        },
+        {
+          "type": "ConsumePower",
+          "usage": 1
+        }
+      ],
+      "outputItems": [
+        "饱和火力-矿渣桶/1"
+      ]
+    },
+    {
+      "craftTime": 60,
+      "inputs": [
+        {
+          "type": "ConsumeItems",
+          "items": [
+            "metaglass/2"
+          ]
+        },
+        {
+          "type": "ConsumeLiquid",
+          "liquid": "cryofluid",
+          "amount": 1
+        },
+        {
+          "type": "ConsumePower",
+          "usage": 1
+        }
+      ],
+      "outputItems": [
+        "饱和火力-冷冻液桶/1"
+      ]
+    },
+    {
+      "craftTime": 60,
+      "inputs": [
+        {
+          "type": "ConsumeItems",
+          "items": [
+            "metaglass/2"
+          ]
+        },
+        {
+          "type": "ConsumeLiquid",
+          "liquid": "oil",
+          "amount": 1
+        },
+        {
+          "type": "ConsumePower",
+          "usage": 1
+        }
+      ],
+      "outputItems": [
+        "饱和火力-石油桶/1"
+      ]
+    },
+    {
+      "craftTime": 60,
+      "inputs": [
+        {
+          "type": "ConsumeItems",
+          "items": [
+            "metaglass/2"
+          ]
+        },
+        {
+          "type": "ConsumeLiquid",
+          "liquid": "纳米流体",
+          "amount": 1
+        },
+        {
+          "type": "ConsumePower",
+          "usage": 1
+        }
+      ],
+      "outputItems": [
+        "饱和火力-纳米流体桶/1"
+      ]
+    },
+    {
+      "craftTime": 60,
+      "inputs": [
+        {
+          "type": "ConsumeItems",
+          "items": [
+            "metaglass/2"
+          ]
+        },
+        {
+          "type": "ConsumeLiquid",
+          "liquid": "硝化重油",
+          "amount": 1
+        },
+        {
+          "type": "ConsumePower",
+          "usage": 1
+        }
+      ],
+      "outputItems": [
+        "饱和火力-硝化桶/1"
+      ]
+    }
+  ],
+  "category": "crafting",
+  "research": {
+    "parent":"kiln",
+		"objectives": [
+			{"type": "SectorComplete","preset": "ruinousShores"}
+		]
+  }
+}

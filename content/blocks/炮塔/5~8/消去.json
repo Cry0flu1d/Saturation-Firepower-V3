@@ -1,0 +1,90 @@
+{
+	//"type": "PointDefenseTurret",
+	"name": "消去",
+	"size": 5,
+	"health": 5300,
+	"range": 500,
+	"hasPower": true,
+	"rotateSpeed": 20,
+	"bulletDamage": 360,
+	"retargetTime": 1,
+	//如果你要高效拦截的话，上下这俩家伙记得相等
+	//如果你要来一波奇妙操作的话，上面往死里提升，下面往死里下降
+	"reload": 2,
+	//45装弹6连发1间隔，Java实现
+	//"shoot":{"shots":6,"shotDelay":1},
+	//ra你就是个几把我写了更好的solution啊哈哈哈哈（失智）
+	"consumes": {
+		"power": 96,
+		"liquid": "cryofluid/1.2"
+	},
+	"hitEffect":{
+		"type":"MultiEffect",
+		"effects":[
+			{
+				"type": "WrapEffect",
+				"effect": "pointHit",
+				"color": "FEEBB3"
+			},
+			{
+				"type": "ParticleEffect",
+				"particles": 8,
+				"strokeFrom": 2,
+				"strokeTo": 2,
+				"line": true,
+				"lenFrom": 16,
+				"lenTo": 0,
+				"length": 30,
+				"baseLength": 18,
+				"lifetime": 25,
+				"colorFrom": "FEEBB3",
+				"colorTo": "FEEBB3"
+			},
+			{
+				"type": "ParticleEffect",
+				"particles": 4,
+				"sizeFrom": 9,
+				"sizeTo": 0,
+				"length": 42,
+				"baseLength": 16,
+				"lifetime": 30,
+				"colorFrom": "FEEBB3",
+				"colorTo": "FEEBB3"
+			},
+			{
+				"type": "WaveEffect",
+				"lifetime": 25,
+				"sizeFrom": 36,
+				"sizeTo": 36,
+				"strokeFrom": 3,
+				"strokeTo": 2,
+				"colorFrom": "FEEBB3",
+				"colorTo": "FEEBB300"
+			}
+		]
+	},
+	"beamEffect":{
+		"type": "WrapEffect",
+		"effect": "chainLightning",
+		"color": "FEEBB3"
+		
+	},
+	"liquidCapacity": 100,
+	"requirements": [
+		"镄/1250",
+		"硅钢/800",
+		"泰勒合金/600",
+		"裂位能/900",
+		"二级协议/10"
+	],
+	//忒麻麻的，点防炮不能用drawer，[W]了
+	"category": "turret",
+	"researchCostMultiplier": 0.4,
+	"research": {
+		"parent": "折跃",
+		"objectives": [
+			{"type": "SectorComplete","preset": "断层带"},
+			{"type": "SectorComplete","preset": "风沙谷"}
+		]
+	}
+}

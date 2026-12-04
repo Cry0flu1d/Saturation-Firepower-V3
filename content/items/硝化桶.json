@@ -1,0 +1,9 @@
+{
+	"name": "硝化重油桶",
+	"color": "333333",
+	"alwaysUnlocked":false,
+	"radioactivity": 0,
+	"explosiveness": 1,
+	"flammability": 2.5,
+	"research": "硝化重油"
+}

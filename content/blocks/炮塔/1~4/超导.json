@@ -1,0 +1,169 @@
+{
+	"type": "PowerTurret",
+	"name": "超导",
+	"targetAir": true,
+	"targetGround": true,
+	"health": 1800,
+	"size": 2,
+	"shootSound": "shootMissilePlasma",
+	"shake": 1.5,
+	"inaccuracy": 30,
+	"recoil": 3.5,
+	"recoilTime": 90,
+	"unitSort": "farthest",
+	"shoot": {
+		"shots": 3,
+		"shotDelay": 2
+	},
+	"shootType": {
+		"type": "BasicBulletType",
+		"sprite": "mine-bullet",
+		"drag": 0.032,
+		"lifetime": 125,
+		"speed": 7.2,
+		"height": 16,
+		"width": 16,
+		"shrinkY": 0,
+		"spin": 10,
+		"backColor": "A9D8FF",
+		"frontColor": "FFFFFF",
+		"trailLength": 18,
+		"trailWidth": 5,
+		"trailColor": "A9D8FF",
+		"pierceArmor": true,
+		"damage": 48,
+		"splashDamageRadius": 48,
+		"splashDamage": 48,
+		"buildingDamageMultiplier":0.5,
+		"armorMultiplier": 1.5,
+		"weaveMag": 3,
+		"weaveScale": 9,
+		"homingPower": 0.05,
+		"homingRange": 40,
+		"homingDelay": 30,
+		"status": "shocked",
+		"pierce": true,
+		"pierceBuilding": false,
+		"absorbable": false,
+		"reflectable": false,
+		"despawnEffect": {
+			"type": "MultiEffect",
+			"effects": [
+				{
+					"type": "ParticleEffect",
+					"particles": 10,
+					"sizeFrom": 8,
+					"sizeTo": 0,
+					"length": 60,
+					"baseLength": 4,
+					"lifetime": 35,
+					"colorFrom": "A9D8FF",
+					"colorTo": "FFFFFF"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 10,
+					"sizeFrom": 2,
+					"sizeTo": 40,
+					"strokeFrom": 2,
+					"strokeTo": 0,
+					"colorFrom": "A9D8FF",
+					"colorTo": "A9D8FF"
+				}
+			]
+		},
+		"hitEffect":
+		{
+			"type": "ParticleEffect",
+			"particles": 8,
+			"line": true,
+			"strokeFrom": 3,
+			"strokeTo": 0,
+			"lenFrom": 8,
+			"lenTo": 0,
+			"length": 52,
+			"baseLength": 8,
+			"lifetime": 35,
+			"colorFrom": "A9D8FF",
+			"colorTo": "FFFFFF"
+		},
+		"bulletInterval": 12,
+		"intervalBullets": 1,
+		"intervalBullet": {
+			"type": "EmpBulletType",
+			"sprite": "饱和火力-海胆",
+			"hitSound": "shockBullet",
+			"speed": 0,
+			"instantDisappear": true,
+			"reflectable": false,
+			"hittable": false,
+			"absorbable": false,
+			"buildingDamageMultiplier":0.33,
+			"damage": 30,
+			"armorMultiplier": 1.67,
+			"lightningDamage": 20,
+			"lightning": 2,
+			"lightningLength": 8,
+			"lightningColor": "A9D8FF",
+			"timeIncrease": 1,
+			"powerDamageScl": 1,
+			"powerSclDecrease": 1,
+			"unitDamageScl": 1,
+			"radius": 50,
+			"hitUnits": true,
+			"scaleLife": true,
+			"status": "shocked",
+			"frontColor": "A9D8FF",
+			"backColor": "A9D8FF",
+			"despawnEffect": "none",
+			"hitPowerEffect": {
+				"type": "ParticleEffect",
+				"particles": 8,
+				"line": true,
+				"length": 60,
+				"baseLength": 10,
+				"lifetime": 20,
+				"colorFrom": "A9D8FF",
+				"colorTo": "FFFFFF"
+			},
+			"applyEffect": "none"
+		},
+		"parts": [
+			{
+				"type": "ShapePart",
+				"color": "A9D8FFAA",
+				"circle": true,
+				"hollow": true,
+				"layer": 100,
+				"stroke": 0,
+				"strokeTo": 2,
+				"radius": 1,
+				"radiusTo": 48,
+                "progress":{ 
+                "type": "life",
+                "op":"curve",
+                "interp":"pow5Out"
+            }
+			}
+		]
+	},
+	"consumes": {
+		"power": 15,
+		"coolant": {
+			"amount": 0.4,
+			"optional": true
+		}
+	},
+	"coolantMultiplier": 2.1,
+	"reload": 180,
+	"rotateSpeed": 2.5,
+	"range": 260,
+	"category": "turret",
+	"research": "电光箭",
+	"requirements": [
+		"silicon/180",
+		"plastanium/125",
+		"phase-fabric/50",
+		"一级协议/0"
+	]
+}

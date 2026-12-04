@@ -1,0 +1,24 @@
+{
+	"health": 500,
+	"name": "量子定向输出仪",
+	"canOverdrive": false,
+	"consumes": {
+		"power": 5
+	},
+	"requirements": [
+		"硅钢/120",
+		"裂位能/80",
+		"莱普合金/50",
+		"三级协议/3"
+	],
+	"research": {
+		"parent": "高速卸载器",
+		"objectives": [
+			{
+				"type": "SectorComplete",
+				"preset": "星稀山脉"
+			}
+		]
+	},
+	"category": "distribution"
+}

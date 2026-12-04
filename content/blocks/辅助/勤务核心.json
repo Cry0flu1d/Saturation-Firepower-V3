@@ -1,0 +1,27 @@
+{
+	"name": "勤务核心",
+	"research": {
+		"parent": "core-nucleus",
+		"objectives": [
+			{
+				"type": "SectorComplete",
+				"preset": "荒芜矿区"
+			}
+		]
+	},
+	"requirements": [
+		"plastanium/4500",
+		"silicon/6400",
+		"thorium/3600",
+		"硅钢/3000",
+		"二级协议/20"
+	],
+	"unitType": "陶",
+	"health": 15000,
+	"armor": 9,
+	"itemCapacity": 32000,
+	"size": 6,
+	"unitCapModifier": 24,
+	"researchCostMultiplier": 0.5,
+	"category": "effect"
+}

@@ -1,0 +1,14 @@
+{
+	"name": "镄墙",
+	//"type": "Wall",
+	"health": 2450,
+	"armor":14,
+	"size": 1,
+	"absorbLasers":true,
+	"requirements": [
+		"镄/16"
+	],
+	"buildCostMultiplier": 0.85,
+	"category": "defense",
+	"research": "大型波能墙"
+}

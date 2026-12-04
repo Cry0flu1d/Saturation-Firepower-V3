@@ -1,0 +1,32 @@
+{
+	"type": "MendProjector",
+	"name": "纳米修复投射器",
+	"health": 900,
+	"size": 3,
+	"range": 280,
+	"reload": 60,
+	"healPercent": 5,
+	"phaseBoost": 7.5,
+	"phaseRangeBoost": 0,
+	"canOverdrive": false,
+	"useTime": 500,
+	"consumes": {
+		"power": 10,
+		"items": {
+			"items": [
+				"纳米核/3"
+			],
+			"booster": true,
+			"optional": true
+		}
+	},
+	"requirements": [
+		"silicon/150",
+		"plastanium/80",
+		"surge-alloy/45",
+		"纳米核/120",
+		"一级协议/1"
+	],
+	"category": "effect",
+	"research": "mend-projector"
+}

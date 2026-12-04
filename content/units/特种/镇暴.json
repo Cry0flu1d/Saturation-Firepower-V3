@@ -1,0 +1,126 @@
+{
+	"type": "mech",
+	"name": "镇暴",
+	"hitSize": 24,
+	"armor": 8,
+	"speed": 0.51,
+	"rotateSpeed": 1.8,
+	"baseRotateSpeed": 1.9,
+	"health": 1800,
+	"mechStepParticles": true,
+	"mechFrontSway": 0.95,
+	"mechSideSway": 0.4,
+	"immunities": [
+		"wet",
+		"burning",
+		"blasted",
+		"slow",
+		"tarred",
+		"electrified"
+	],
+	"research": "特种工厂",
+	"abilities": [
+		{
+			"type": "ShieldArcAbility",
+			"whenShooting": false,
+			"radius": 108,
+			"y": -66,
+			"width": 5,
+			"max": 4200,
+			"regen": 6,
+			"cooldown": 750,
+			"angle": 80
+		}
+	],
+	"weapons": [
+		{
+			"name": "镇暴枪",
+			"reload": 30,
+			"shoot": {
+				"shots": 16
+			},
+			"inaccuracy": 15,
+			"shootCone": 16,
+			"x": -17.5,
+			"y": -2.5,
+			"shootY": 16,
+			"shootX": 2,
+			"rotate": false,
+			"layerOffset": -0.01,
+			"shake": 2,
+			"recoil": 2.5,
+			"shootSound": "shootTank",
+			"velocityRnd": 0.2,
+			"bullet": {
+				"type": "BasicBulletType",
+				"speed": 8,
+				"splashDamageRadius": 24,
+				"splashDamage": 21,
+				"scaledSplashDamage": true,
+				"knockback": 3.6,
+				"lifetime": 21,
+				"width": 8,
+				"height": 12,
+				"armorMultiplier": 0.333,
+				"trailColor": "f9c27a",
+				"trailLength": 2,
+				"trailWidth": 1.6,
+				"hitEffect": "flakExplosion",
+				"hitColor": "f9c27a",
+				"despawnEffect": "hitBulletColor",
+				"shootEffect": {
+					"type": "ParticleEffect",
+					"particles": 1,
+					"sizeFrom": 9,
+					"sizeTo": 0,
+					"line": true,
+					"length": 55,
+					"baseLength": 0,
+					"lifetime": 15,
+					"colorFrom": "dedede",
+					"colorTo": "aaaaaa",
+					"cone": 60
+				},
+				"smokeEffect": "none"
+			}
+		},
+		{
+			"name": "镇暴2",
+			"reload": 80,
+			"shoot": {
+				"shots": 2,
+				"shotDelay": 20
+			},
+			"inaccuracy": 0,
+			"x": -10.75,
+			"y": -7,
+			"rotate": true,
+			"mirror": false,
+			"recoil": 2,
+			"shake": 0.5,
+			"shootSound": "shootArtillery",
+			"bullet": {
+				"type": "BasicBulletType",
+				"backColor": "7595D2",
+				"hitColor": "7595D2",
+				"pierceArmor": true,
+				"speed": 6,
+				"width": 12,
+				"height": 12,
+				"lifetime": 45,
+				"shootEffect": "shootBig",
+				"smokeEffect": "shootBigSmoke",
+				"hitEffect": "blastExplosion",
+				"despawnEffect": "hitBulletColor",
+				"damage": 12,
+				"splashDamageRadius": 48,
+				"splashDamage": 60,
+				"buildingDamageMultiplier": 2.5,
+				"status": "休克",
+				"statusDuration": 90,
+				"sticky": true,
+				"stickyExtraLifetime": 42
+			}
+		}
+	]
+}

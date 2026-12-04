@@ -1,0 +1,44 @@
+{
+    "buildTime": 600,
+    "unitType": "伊塔",
+    "category": "units",
+    "size": 6,
+    "unitBuildTime": 2000,
+    "polyRotateSpeed": 0.25,
+    "polyColor": "FEEBB3",
+    "canOverdrive": false,
+    "polySides": 4,
+    "polyRadius": 16,
+    "polyStroke": 3.6,
+    "consumes": {
+        "power": 30,
+        "items": {
+            "items": [
+                "二级协议/4"
+            ]
+        },
+        "liquids": [
+            "纳米流体/0.8"
+        ]
+    },
+    "itemCapacity": 8,
+    "hasLiquids": true,
+    "liquidCapacity": 120,
+    "requirements": [
+        "裂位能/1200",
+        "铬/800",
+        "plastanium/1000",
+        "纳米核/750",
+        "泰勒合金/800",
+        "二级协议/8"
+    ],
+    "research": {
+        "parent": "特种工厂",
+        "objectives": [
+            {
+                "type": "OnSector",
+                "preset": "第五战区"
+            }
+        ]
+    }
+}

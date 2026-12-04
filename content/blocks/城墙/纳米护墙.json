@@ -1,0 +1,61 @@
+{
+	"name": "纳米墙",
+	//"type": "Wall",
+	"health": 800,
+	"armor":8,
+	"flashHit": true,
+	"size": 1,
+	"destroyBullet": {
+		"splashDamage": -400,
+		"splashDamageRadius": 20,
+		"splashDamagePierce": true,
+		"collides": false,
+		"instantDisappear": true,
+		"pierceArmor": true,
+		"hittable": false,
+		"absorbable": false,
+		"status": "修复",
+		"statusDuration": 30,
+		"hitSound": "explosionQuad",
+		"hitSoundVolume": 6,
+		"hitShake": 8,
+		"hitEffect": {
+			"type": "MultiEffect",
+			"effects": [
+				{
+					"type": "ParticleEffect",
+					"particles": 6,
+					"sizeFrom": 2,
+					"sizeTo": 0,
+					"length": 25,
+					"baseLength": 2,
+					"spin": 6,
+					"interp": "pow3Out",
+					"sizeInterp": "pow3In",
+					"region": "饱和火力-三角形",
+					"lifetime": 45,
+					"colorFrom": "97FFA880",
+					"colorTo": "97FFA8"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 30,
+					"sizeFrom": 3,
+					"sizeTo": 25,
+					"strokeFrom": 1.75,
+					"strokeTo": 0,
+					"colorFrom": "97FFA8",
+					"colorTo": "97FFA8"
+				}
+			]
+		}
+	},
+	"requirements": [
+		"纳米核/5",
+		"silicon/3",
+		"phase-fabric/2"
+	],
+	"buildCostMultiplier": 55,
+	"category": "defense",
+	"research": "硅钢墙"
+}

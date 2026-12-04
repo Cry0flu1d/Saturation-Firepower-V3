@@ -1,0 +1,41 @@
+{
+	"type": "PowerNode",
+	"name": "镀层装甲节点",
+	"health": 3200,
+	"armor": 28,
+	"size": 3,
+	"maxNodes": 30,
+	"laserRange": 27,
+	"laserScale": 0.5,
+	"research": "power-node-large",
+	"laserColor2": "5f6a89",
+	"placeableLiquid": true,
+	"requirements": [
+		"硅钢/30",
+		"metaglass/15",
+		"裂位能/15",
+		"铬/10",
+		"一级协议/0"
+	],
+	"buildCostMultiplier": 0.3,
+	"destroyBullet": {
+		"splashDamage": 60,
+		"splashDamageRadius": 40,
+		"lightningColor": "EEC591",
+		"lightningDamage": 45,
+		"lightning": 4,
+		"lightningLength": 25,
+		"collides": false,
+		"instantDisappear": true,
+		"pierceArmor": true,
+		"hittable": false,
+		"absorbable": false,
+		"status": "崩溃",
+		"statusDuration": 30,
+		"hitSound": "explosionQuad",
+		"hitSoundVolume": 0.4,
+		"hitShake": 4,
+		"hitEffect": "instBomb"
+	},
+	"category": "power"
+}

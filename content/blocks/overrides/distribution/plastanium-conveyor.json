@@ -1,0 +1,11 @@
+{
+	"placeableLiquid":true,
+	"displayFlow":true,
+	"itemCapacity":15,
+	"requirements":[
+		"graphite/1",
+		"metaglass/1",
+		"silicon/1",
+		"plastanium/1"
+	]
+}

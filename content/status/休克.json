@@ -1,0 +1,26 @@
+{
+	"color": "7595D2",
+	"damage": 0.6,
+	"speedMultiplier": 0.75,
+	"healthMultiplier": 0.9,
+	"reloadMultiplier": 0.85,
+    "dragMultiplier": 3,
+	"effectChance": 0.05,
+	"effect": {
+		"type": "MultiEffect",
+		"effects": [
+			{
+				"type": "WrapEffect",
+				"effect": "colorSparkBig",
+				"color": "7595D2",
+				"rotation": -45
+			},
+			{
+				"type": "WrapEffect",
+				"effect": "colorSparkBig",
+				"color": "7595D2",
+				"rotation": 135
+			}
+		]
+	}
+}

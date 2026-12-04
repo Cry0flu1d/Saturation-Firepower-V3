@@ -1,0 +1,81 @@
+{
+	"type": "payload",
+	"payloadCapacity": 1152,
+	"name": "翱鸽",
+	"controller": "DefenderAI",
+	"speed": 3.6,
+	"rotateSpeed": 3,
+	"drag": 0.12,
+	"accel": 0.15,
+	"targetFlags": ["drill"],
+	"immunities": [
+		"休克",
+		"electrified",
+		"disarmed",
+		"sapped"
+	],
+	"hitSize": 30,
+	"flying": true,
+	"faceTarget": true,
+	"health": 2000,
+	"armor": 10,
+	"itemCapacity": 225,
+	"itemOffsetY": 1.25,
+	"buildRange": 240,
+	"buildSpeed": 1,
+	"buildBeamOffset": 22.5,
+	"engineOffset": 20.5,
+	"engineSize": 6,
+	"engineColor":"BF92F9",
+	"trailLength": 9,
+	"trailColor":"BF92F9",
+		"research": {
+		"parent": "雷鸣"
+	},
+	"engines": [
+		{
+			"x": -16,
+			"y": -12.25,
+			"radius": 3,
+			"rotation": -135
+		},
+		{
+			"x": 16,
+			"y": -12.25,
+			"radius": 3,
+			"rotation": -45
+		}
+	],
+	"lightRadius": 80,
+	"lightColor": "BF92F9",
+	"shieldColor":"BF92F9",
+	"abilities": [
+		{
+			"type": "RepairFieldAbility",
+			"amount": 200,
+			"reload": 150,
+			"range": 100,
+			"healEffect": "none",
+			"activeEffect": {
+				"type": "WaveEffect",
+				"sides": 5,
+				"lifetime": 60,
+				"sizeFrom": 60,
+				"sizeTo": 90,
+				"strokeFrom": 4,
+				"strokeTo": 0,
+				"interp": "circleOut",
+				"colorFrom": "BF92F9",
+				"colorTo": "665C9F00"
+			}
+		},
+					{
+			"type": "ForceFieldAbility",
+			"sides": 5,
+			"radius": 100,
+			"regen": 4,
+			"max": 4200,
+			"cooldown": 420
+		}
+	]
+}

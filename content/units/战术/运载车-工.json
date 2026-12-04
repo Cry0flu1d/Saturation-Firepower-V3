@@ -1,0 +1,247 @@
+{
+	"type": "tank",
+	"template": "TankUnitType",
+	"healFlash": false,
+	"treadFrames": 16,
+	"treadPullOffset": 8,
+	"crushDamage": 12,
+	"buildRange": 400,
+	"buildSpeed": 25,
+	"floorMultiplier": 0,
+	"omniMovement": false,
+	"rotateMoveFirst": true,
+	"drawBuildBeam": false,
+	"rotateToBuilding": false,
+	"treadRects": [
+		{
+			"x": -60,
+			"y": -76,
+			"width": 24,
+			"height": 152
+		}
+	],
+	"immunities": [
+		"shocked",
+		"burning",
+		"melting",
+		"electrified",
+		"sapped",
+		"崩溃",
+		"休克",
+		"干扰",
+		"绝判",
+		"毁灭",
+		"供应"
+	],
+	"abilities": [
+		{
+			"type": "StatusFieldAbility",
+			"duration": 10,
+			"reload": 8,
+			"range": 240,
+			"applyEffect": "none",
+			"activeEffect": "none",
+			"effect": "供应"
+		},
+		{
+			"type": "LiquidExplodeAbility",
+			"liquid": "硝化重油",
+			"amount": 15,
+			"radScale": 1.5
+		}
+	],
+	"name": "两栖装甲工程车",
+	"rotateSpeed": 1.2,
+	"speed": 0.55,
+	"accel": 0.11,
+	"drag": 0.11,
+	"hitSize": 35,
+	"hovering": true,
+	"canDrown": false,
+	"health": 18000,
+	"armor": 42,
+	"itemCapacity": 0,
+	"faceTarget": true,
+	"lightRadius": 240,
+	"fogRadius": 180,
+	"parts": [
+		{
+			"type": "RegionPart",
+			"mirror": false,
+			"suffix": "-铲",
+			"layer": 59
+		},
+		{
+			"type": "RegionPart",
+			"mirror": false,
+			"outline": false,
+			"layerOffset":0.0015,
+			"suffix": "-爆-盖",
+			"y": 11.75
+		},
+		{
+			"type": "RegionPart",
+			"mirror": false,
+			"suffix": "-桶",
+			"layerOffset":0.0025,
+			"x":0,
+			"y":0
+		}
+		
+	],
+	"weapons": [
+		{
+			"name": "运载车-工-爆",
+			"reload": 150,
+			"shootStatus": "unmoving",
+			"shootStatusDuration": 180,
+			"recoil": 1.2,
+			"recoilTime": 60,
+			"x": 0,
+			"y": 14.25,
+			"shootY": 22.25,
+			"rotate": true,
+			"rotationLimit": 20,
+			"rotateSpeed": 0.25,
+			"shootCone":0,
+			"mirror": false,
+			"inaccuracy": 0,
+			"shootSound": "shootTank",
+			"shake":6,
+			"layerOffset":0.001,
+			"bullet": {
+				"type": "ArtilleryBulletType",
+				"inaccuracy": 5,
+				"speed": 16,
+				"lifetime": 32,
+				"width": 18,
+				"height": 28,
+				"shrinkX": 0,
+				"shrinkY": 0,
+				"scaleLife": true,
+				"backColor": "FEEBB3",
+				"frontColor": "FEEBB3",
+				"scaledSplashDamage": true,
+				"splashDamageRadius": 75,
+				"splashDamage": 350,
+				"buildingDamageMultiplier": 8,
+				"armorMultiplier": 6,
+				"blockArmorMultiplier": 0,
+				"hitSound": "explosionTitan",
+				"hitShake": 9,
+				"status": "blasted",
+				"shootEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 10,
+							"sizeFrom": 10,
+							"sizeTo": 0,
+							"interp": "pow10Out",
+							"sizeInterp": "pow5In",
+							"length": 70,
+							"baseLength": 3,
+							"lifetime": 185,
+							"colorFrom": "FEEBB3",
+							"colorTo": "73737380",
+							"cone": 30
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 9,
+							"sizeFrom": 1,
+							"sizeTo": 70,
+							"strokeFrom": 6,
+							"strokeTo": 0,
+							"colorFrom": "FFFFFF",
+							"colorTo": "FFFFFF"
+						}
+					]
+				},
+				"smokeEffect": "none",
+				"trailChance": 0.75,
+				"trailEffect": {
+					"type": "ParticleEffect",
+					"particles": 3,
+					"lifetime": 30,
+					"interp": "circleOut",
+					"sizeInterp": "pow3In",
+					"sizeFrom": 4,
+					"sizeTo": 0,
+					"length": 15,
+					"baseLength": 0,
+					"colorFrom": "FEEBB390",
+					"colorTo": "FEEBB3"
+				},
+				"hitEffect": {
+					"type": "MultiEffect",
+					"effects": [
+						{
+							"type": "ParticleEffect",
+							"particles": 20,
+							"sizeFrom": 10,
+							"sizeTo": 0,
+							"interp": "pow10Out",
+							"sizeInterp": "pow5In",
+							"length": 70,
+							"baseLength": 3,
+							"lifetime": 180,
+							"colorFrom": "FEEBB3",
+							"colorTo": "FEEBB390"
+						},
+						{
+							"type": "WaveEffect",
+							"lifetime": 12,
+							"sizeFrom": 1,
+							"sizeTo": 70,
+							"strokeFrom": 8,
+							"strokeTo": 0,
+							"colorFrom": "FEEBB3",
+							"colorTo": "FEEBB3"
+						}
+					]
+				},
+				"despawnEffect": {
+					"type": "ParticleEffect",
+					"particles": 1,
+					"sizeFrom": 18,
+					"sizeTo": 0,
+					"sizeInterp": "pow5In",
+					"length": 0,
+					"baseLength": 0,
+					"lifetime": 120,
+					"colorFrom": "FEEBB3",
+					"colorTo": "FEEBB300"
+				}
+			}
+		},
+		{
+			"name": "运载车-工-修",
+			"type": "RepairBeamWeapon",
+			"layerOffset":0.0025,
+			"x": -8,
+			"y": 9.5,
+			"shootY": 4,
+			"beamWidth": 0.8,
+			"mirror": false,
+			"targetBuildings": true,
+			"fractionRepairSpeed": 0.0666666666667,
+			"repairSpeed": 6.66666666666667,
+			"laserColor":"FEEBB3",
+			"healColor":"FEEBB3",
+			"recentDamageMultiplier":1,
+			"bullet": {
+				"maxRange": 240
+			}	
+		},
+		{
+			"name": "运载车-工-造",
+			"type": "BuildWeapon",
+			"layerOffset":0.0025,
+			"x": 7.5,
+			"y": 9.75,
+			"mirror": false			
+		}
+	]
+}

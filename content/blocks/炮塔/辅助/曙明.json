@@ -1,0 +1,394 @@
+{
+	"type": "PowerTurret",
+	"name": "！？史？！",
+	"health": 2000,
+	"size": 5,
+	"accurateDelay": false,
+	"moveWhileCharging": false,
+	"shake": 15,
+	"inaccuracy": 0,
+	"recoil": 5,
+	"cooldownTime": 180,
+	"liquidCapacity": 180,
+	"canOverdrive": false,
+	"recoilTime": 120,
+	"shoot": {
+		"type": "ShootPattern",
+		"firstShotDelay": 80
+	},
+	"shootY": 10,
+	"coolantMultiplier": 0.6,
+	"heatColor": "FF4040",
+	"shootSound": "shootLancer",
+	"shootEffect": {
+		"type": "WaveEffect",
+		"lifetime": 45,
+		"interp":"circleOut",
+		"sizeFrom": 0,
+		"sizeTo": 200,
+		"strokeFrom": 9,
+		"strokeTo": 0,
+		"colorFrom": "FFFFFF",
+		"colorTo": "25C9AB"
+	},
+	"chargeSound": "lasercharge",
+	"shootType": {
+		
+		"type": "PointBulletType",
+		"trailSpacing": 10,
+		"trailEffect": {
+			"type": "ParticleEffect",
+			"particles": 1,
+			"length": 0,
+			"baseLength": 1,
+			"lifetime": 13,
+			"line": true,
+			"randLength": false,
+			"lenFrom": 11,
+			"lenTo": 11,
+			"strokeFrom": 24,
+			"strokeTo": 0,
+			"sizeInterp": "pow5In",
+			"colorFrom": "25C9AB",
+			"colorTo": "25C9AB",
+			"cone": 0
+		},
+		"lifetime": 12,
+		"speed": 70,
+		"splashDamage": 2800,
+		"splashDamageRadius": 100,
+		"shootEffect": {
+			"type": "ParticleEffect",
+			"particles": 1,
+			"sizeFrom": 16,
+			"sizeTo": 88,
+			"sizeInterp": "pow10Out",
+			"length": 0,
+			"baseLength": 0,
+			"lifetime": 180,
+			"colorFrom": "25C9AB",
+			"colorTo": "25C9AB00"
+		},
+		"smokeEffect": "bigShockwave",
+		"chargeEffect": {
+			"type": "MultiEffect",
+			"effects": [
+				{
+					"type": "ParticleEffect",
+					"particles": 1,
+					"sizeFrom": 100,
+					"sizeTo": 16,
+					"sizeInterp": "pow10Out",
+					"length": 0,
+					"baseLength": 0,
+					"lifetime": 130,
+					"colorFrom": "25C9AB00",
+					"colorTo": "25C9AB"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 26,
+					"sizeFrom": 130,
+					"sizeTo": 0,
+					"strokeFrom": 2,
+					"strokeTo": 6,
+					"colorFrom": "25C9AB00",
+					"colorTo": "25C9AB"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 26,
+					"sizeFrom": 130,
+					"sizeTo": 0,
+					"strokeFrom": 2,
+					"strokeTo": 6,
+					"startDelay": 32,
+					"colorFrom": "25C9AB00",
+					"colorTo": "25C9AB"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 26,
+					"sizeFrom": 130,
+					"sizeTo": 0,
+					"strokeFrom": 2,
+					"strokeTo": 6,
+					"startDelay": 48,
+					"colorFrom": "25C9AB00",
+					"colorTo": "25C9AB"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 26,
+					"sizeFrom": 130,
+					"sizeTo": 0,
+					"strokeFrom": 2,
+					"strokeTo": 6,
+					"startDelay": 64,
+					"colorFrom": "25C9AB00",
+					"colorTo": "25C9AB"
+				}
+			]
+		},
+		"status": "绝判",
+		"statusDuration": 96,
+		"hitEffect": {
+			"type": "MultiEffect",
+			"effects": [
+				{
+					"type": "ParticleEffect",
+					"particles": 1,
+					"sizeFrom": 0,
+					"sizeTo": 100,
+					"sizeInterp": "pow5Out",
+					"length": 0,
+					"baseLength": 0,
+					"lifetime": 70,
+					"colorFrom": "25C9AB00",
+					"colorTo": "25C9AB"
+				},
+				{
+					"type": "ParticleEffect",
+					"particles": 1,
+					"sizeFrom": 100,
+					"sizeTo": 0,
+					"sizeInterp": "pow5In",
+					"length": 0,
+					"baseLength": 0,
+					"startDelay": 68,
+					"lifetime": 33,
+					"colorFrom": "25C9AB",
+					"colorTo": "25C9AB90"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 18,
+					"sizeFrom": 0,
+					"sizeTo": 135,
+					"strokeFrom": 0,
+					"strokeTo": 10,
+					"colorFrom": "25C9AB90",
+					"colorTo": "25C9AB"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 70,
+					"startDelay": 18,
+					"sizeFrom": 135,
+					"sizeTo": 135,
+					"strokeFrom": 10,
+					"strokeTo": 10,
+					"colorFrom": "25C9AB",
+					"colorTo": "25C9AB"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 8,
+					"startDelay": 88,
+					"sizeFrom": 135,
+					"sizeTo": 0,
+					"strokeFrom": 10,
+					"strokeTo": 2,
+					"colorFrom": "25C9AB",
+					"colorTo": "25C9AB90"
+				},
+				{
+					"type": "ParticleEffect",
+					"particles": 1,
+					"sizeFrom": 0,
+					"sizeTo": 45,
+					"sizeInterp": "pow5Out",
+					"length": 0,
+					"baseLength": 0,
+					"lifetime": 70,
+					"layer": 120,
+					"colorFrom": "00000000",
+					"colorTo": "000000"
+				},
+				{
+					"type": "ParticleEffect",
+					"particles": 1,
+					"sizeFrom": 45,
+					"sizeTo": 0,
+					"sizeInterp": "pow5In",
+					"length": 0,
+					"baseLength": 0,
+					"startDelay": 68,
+					"lifetime": 33,
+					"layer": 120,
+					"colorFrom": "000000",
+					"colorTo": "000000"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 30,
+					"sizeFrom": 180,
+					"sizeTo": 0,
+					"strokeFrom": 0,
+					"strokeTo": 9,
+					"colorFrom": "25C9AB90",
+					"colorTo": "25C9AB"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 30,
+					"startDelay": 15,
+					"sizeFrom": 180,
+					"sizeTo": 0,
+					"strokeFrom": 0,
+					"strokeTo": 9,
+					"colorFrom": "25C9AB90",
+					"colorTo": "25C9AB"
+				},
+				{
+					"type": "WaveEffect",
+					"lifetime": 30,
+					"startDelay": 30,
+					"sizeFrom": 180,
+					"sizeTo": 0,
+					"strokeFrom": 0,
+					"strokeTo": 9,
+					"colorFrom": "25C9AB90",
+					"colorTo": "25C9AB"
+				}
+			]
+		},
+		"hitSound": "shootCorvus",
+		"despawnEffect": "none",
+		"fragLifeMin": 1,
+		"fragBullets": 1,
+		"fragBullet": {
+			"type": "BasicBulletType",
+			"hittable": false,
+			"collides": false,
+			"absorbable": false,
+			"splashDamageRadius": 175,
+			"splashDamage": 3840,
+			"pierceArmor": true,
+			"status": "崩溃",
+			"statusDuration": 200,
+			"speed": 0,
+			"lifetime": 103,
+			"sprite": "circle-bullet",
+			"backColor": "25C9AB00",
+			"frontColor": "FFFFFF00",
+			"lightColor": "25C9AB",
+			"lightningDamage": 187,
+			"lightning": 1,
+			"lightningLength": 7,
+			"width": 50,
+			"height": 50,
+			"hitShake": 22,
+			"hitSound": "explosionReactor2",
+			"hitSoundVolume": 18,
+			"hitEffect": {
+				"type": "MultiEffect",
+				"effects": [
+					{
+						"type": "ParticleEffect",
+						"particles": 1,
+						"sizeFrom": 0,
+						"sizeTo": 175,
+						"length": 0,
+						"baseLength": 0,
+						"sizeInterp": "pow10Out",
+						"lifetime": 180,
+						"colorFrom": "25C9ABA0",
+						"colorTo": "25C9AB00"
+					},
+					{
+						"type": "ParticleEffect",
+						"particles": 28,
+						"sizeFrom": 28,
+						"sizeTo": 0,
+						"sizeInterp": "pow10In",
+						"interp": "pow5Out",
+						"length": 175,
+						"baseLength": 0,
+						"lifetime": 360,
+						"colorFrom": "25C9AB80",
+						"colorTo": "25C9AB50"
+					},
+					{
+						"type": "ParticleEffect",
+						"particles": 22,
+						"line": true,
+						"strokeFrom": 3,
+						"strokeTo": 0,
+						"lenFrom": 60,
+						"lenTo": 0,
+						"length": 200,
+						"baseLength": 0,
+						"lifetime": 33,
+						"colorFrom": "25C9AB",
+						"colorTo": "25C9AB"
+					},
+					{
+						"type": "WaveEffect",
+						"lifetime": 30,
+						"sizeFrom": 0,
+						"sizeTo": 300,
+						"strokeFrom": 10,
+						"strokeTo": 0,
+						"colorFrom": "25C9AB",
+						"colorTo": "25C9AB"
+					},
+					{
+						"type": "WaveEffect",
+						"lifetime": 30,
+						"startDelay": 10,
+						"sizeFrom": 0,
+						"sizeTo": 280,
+						"strokeFrom": 10,
+						"strokeTo": 0,
+						"colorFrom": "25C9AB",
+						"colorTo": "25C9AB"
+					},
+					{
+						"type": "WaveEffect",
+						"lifetime": 30,
+						"startDelay": 20,
+						"sizeFrom": 0,
+						"sizeTo": 270,
+						"strokeFrom": 10,
+						"strokeTo": 0,
+						"colorFrom": "25C9AB",
+						"colorTo": "25C9AB"
+					}
+				]
+			},
+			"intervalBullets": 50,
+			"intervalRandomSpread": 360,
+			"intervalSpread": 1,
+			"bulletInterval": 3,
+			"intervalBullet": {
+				"type": "LaserBulletType",
+				"damage": 10,
+				"knockback": -2.5,
+				"lifetime": 0,
+				"pierce": true,
+				"pierceCap": 99,
+				"length": 220,
+				"width": 0,
+				"lightColor": "000000",
+				"hitEffect": "none",
+				"despawnEffect": "none",
+				"laserEffect": "none"
+			}
+		}
+	},
+	"consumes": {
+		"power": 67,
+		"coolant": {
+			"amount": 1.116666666666667,
+			"optional": true
+		}
+	},
+	"reload": 300,
+	"rotateSpeed": 1.2,
+	"range": 450,
+	"category": "turret",
+	"requirements": [
+		"三级协议/9178"
+	]
+}

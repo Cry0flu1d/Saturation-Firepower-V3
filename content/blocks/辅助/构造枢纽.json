@@ -1,0 +1,28 @@
+{
+    "type":"BuildTurret",
+    "name": "构造枢纽",
+    "category":"effect",
+    "health":3360,
+    "size":5,
+    "range":420,
+    "buildSpeed": 18,
+    "canOverdrive":false,
+    "heatColor": "25C9ABE5",
+    "consumes":{
+        "power":36,
+        "liquid":{
+            "liquid":"cryofluid",
+            "amount":0.6
+        }
+    },
+    "research":{
+        "parent":"纳米修"
+    },
+    "requirements":[
+        "silicon/750",
+        "plastanium/900",
+        "镄/600",
+        "泰勒合金/500",
+        "二级协议/2"
+    ]
+}

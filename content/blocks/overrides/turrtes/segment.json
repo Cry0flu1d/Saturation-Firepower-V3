@@ -1,0 +1,8 @@
+{
+    "consumes": {
+        "power": 6
+    },
+    	"range": 240,
+    "bulletDamage": 108,
+    "retargetTime": 4
+}
