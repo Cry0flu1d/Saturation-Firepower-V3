@@ -662,7 +662,7 @@
 	],
 	"category": "turret",
 	"research": {
-		"parent": "战研",
+		"parent": "裂梅",
 		"objectives": [
 			{
 				"type": "OnSector",
