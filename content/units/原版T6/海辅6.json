@@ -20,7 +20,7 @@
 	"trailScl": 5,
 	"health": 154000,
 	"buildSpeed": 5,
-	"armor": 42,
+	"armor": 48,
 	"shieldColor": "98FFA9",
 	"abilities": [
 		{
@@ -45,9 +45,9 @@
 		{
 			"type": "ForceFieldAbility",
 			"radius": 190,
-			"max": 16000,
+			"max": 18000,
 			"regen": 40,
-			"cooldown": 1080
+			"cooldown": 900
 		},
 		{
 			"type": "RegenAbility",
@@ -74,7 +74,7 @@
 			"shootSound": "shootLancer",
 			"shootY": 10,
 			"rotate": true,
-			"rotateSpeed": 2,
+			"rotateSpeed": 3,
 			"reload": 80,
 			"cooldownTime": 40,
 			"layerOffset": 0.1,
@@ -197,7 +197,7 @@
 			"shootY": 5,
 			"shake": 4,
 			"rotate": true,
-			"rotateSpeed": 2,
+			"rotateSpeed": 2.5,
 			"reload": 120,
 			"alternate": true,
 			"bullet": {
@@ -321,8 +321,8 @@
 					"powerSclDecrease": 0.5,
 					"unitDamageScl": 1.5,
 					"hitUnits": true,
-					"status": "休克",
-					"statusDuration": 90,
+					"status": "干扰",
+					"statusDuration": 30,
 					"frontColor": "98FFA9",
 					"backColor": "98FFA9",
 					"despawnEffect": "none",
@@ -348,7 +348,7 @@
 			"shootY": 5,
 			"shake": 4,
 			"rotate": true,
-			"rotateSpeed": 2,
+			"rotateSpeed": 2.5,
 			"reload": 105,
 			"alternate": true,
 			"bullet": {
@@ -499,7 +499,7 @@
 			"shootY": 5,
 			"shake": 4,
 			"rotate": true,
-			"rotateSpeed": 2,
+			"rotateSpeed": 2.5,
 			"reload": 90,
 			"alternate": true,
 			"bullet": {

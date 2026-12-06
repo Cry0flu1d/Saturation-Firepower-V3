@@ -24,7 +24,8 @@
 			"type": "RailBulletType",
 			"pointEffectSpace": 18,
 			"pointEffect": "railTrail",
-			"damage": 135,
+			"damage": 120,
+			"armorMultiplier": 0.75,
 			"knockback": 3,
 			"lifetime": 30,
 			"length": 208,
@@ -69,8 +70,9 @@
 			"hitEffect": "flakExplosionBig",
 			"despawnEffect": "none",
 			"scaledSplashDamage": true,
-			"damage": 85,
-			"splashDamage": 150,
+			"armorMultiplier": 0.33,
+			"damage": 110,
+			"splashDamage": 180,
 			"splashDamageRadius": 30
 		}
 	},

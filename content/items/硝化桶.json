@@ -3,7 +3,7 @@
 	"color": "333333",
 	"alwaysUnlocked":false,
 	"radioactivity": 0,
-	"explosiveness": 1,
-	"flammability": 2.5,
+	"explosiveness": 2.5,
+	"flammability": 2,
 	"research": "硝化重油"
 }

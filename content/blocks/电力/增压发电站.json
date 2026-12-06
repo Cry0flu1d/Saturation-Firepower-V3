@@ -44,7 +44,8 @@
 	},
 	"itemDurationMultipliers": {
 		"pyratite": 3,
-		"石油桶":4
+		"石油桶":4,
+		"硝化桶":1.5
 	},
 	"buildCostMultiplier": 0.95,
 	"requirements": [

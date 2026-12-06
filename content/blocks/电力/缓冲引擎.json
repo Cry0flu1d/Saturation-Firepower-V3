@@ -23,7 +23,8 @@
 		"itemExplosive": {}
 	},
 	"itemDurationMultipliers": {
-		"集束": 0.5
+		"集束": 0.5,
+		"硝化桶": 1.5
 	},
 	"requirements": [
 		"metaglass/55",
