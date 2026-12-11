@@ -1,0 +1,338 @@
+{
+    "type": "flying",
+    "name": "镇星",
+    "controller": "FlyingFollowAI",
+	"speed": 1.28,
+	"accel": 0.08,
+	"drag": 0.055,
+    "rotateSpeed": 0.75,
+    "lightRadius": 240,
+    "lightColor": "FF5B5B",
+    "immunities": [
+        "blasted","burning","electrified",
+        "freezing","melting","disarmed",
+        "sapped","shocked","slow",
+        "tarred","unmoving","wet",
+        "spore-slowed","corroded",
+        "标记","裂位标记","休克",
+        "拆解","干扰","绝判","油蚀",
+        "碎解","阳电","阴电","崩溃",
+        "崩解","殁火","急冻","失衡",
+        "虚弱","余热","御守"
+    ],
+    "hitSize": 84,
+    "flying": true,
+    "faceTarget": false,
+    "health": 300000,
+    "armor": 120,
+    "engineOffset": 0,
+    "engineSize": 0,
+    "lowAltitude": true,
+    "engines": [
+        {
+            "x": -17.5,
+            "y": -52,
+            "radius": 6,
+            "rotation": -135
+        },
+        {
+            "x": 17.5,
+            "y": -52,
+            "radius": 6,
+            "rotation": -45
+        }
+    ],
+    "abilities": [
+        {
+            "type": "StatusFieldAbility",
+            "duration": 150,
+            "reload": 120,
+            "range": 300,
+            "applyEffect": "none",
+			"activeEffect": {
+				"type": "WaveEffect",
+				"lifetime": 15,
+				"sizeFrom": 300,
+				"sizeTo": 310,
+				"strokeFrom": 8,
+				"strokeTo": 4,
+				"colorFrom": "ff5b5b",
+				"colorTo": "ff5b5b00"
+			},
+            "effect": "御守"
+        },
+		{
+			"type": "RepairFieldAbility",
+			"amount": 7200,
+			"healEffect": "none",
+			"reload": 120,
+			"range": 300,
+			"activeEffect": "none"
+		},
+        {
+            "type": "RegenAbility",
+            "amount": 20
+        }
+    ],
+    "weapons": [
+        {
+			"name": "镇星-雷达",
+			"reload": 900,
+			"x": 0,
+			"y": -15.5,
+			"shootY": 14.25,
+			"shootCone": 360,
+			"rotate": true,
+			"rotateSpeed": 3.75,
+			"mirror": false,
+			"shootSound": "waveSpawn",
+			"layerOffset": 1,
+			"recoil": 0,
+            "shoot": {
+				"shots": 3,
+				"shotDelay": 20
+			},
+			"bullet": {
+				"type": "BasicBulletType",
+				"damage": 0,
+				"speed": 900,
+				"lifetime": 1,
+				"instantDisappear": true,
+				"shootEffect": {
+					"type": "WaveEffect",
+					"interp": "pow5Out",
+					"lifetime": 120,
+					"sizeFrom": 0,
+					"sizeTo": 1200,
+					"strokeFrom": 16,
+					"strokeTo": 0,
+					"colorFrom": "ff5b5b",
+					"colorTo": "FFFFFFA0"
+				},
+				"smokeEffect": "none",
+				"splashDamageRadius": 1200,
+				"splashDamage": 0.1,
+				"buildingDamageMultiplier": 0,
+				"hitEffect": "none",
+				"despawnEffect": "none",
+				"statusDuration": 600,
+				"status": "标记",
+				"spawnBullets": [
+					{
+						"type": "BasicBulletType",
+						"showStats": true,
+						"damage": 0,
+						"speed": 1200,
+						"lifetime": 1,
+						"instantDisappear": true,
+						"smokeEffect": "none",
+						"splashDamageRadius": 1200,
+						"splashDamage": 0.1,
+						"buildingDamageMultiplier": 0,
+						"hitEffect": "none",
+						"despawnEffect": "none",
+						"statusDuration": 240,
+						"status": "电磁紊乱"
+					}
+				]
+			}
+        },
+        {
+            "name": "镇星-修",
+            "type": "RepairBeamWeapon",
+            "x": 20,
+            "y": -20,
+            "shootY": 6,
+            "beamWidth": 2,
+            "mirror": true,
+            "targetBuildings": true,
+            "repairSpeed": 141.66666666667,
+            "laserColor":"FF5B5B",
+            "healColor":"FF5B5B",
+            "recentDamageMultiplier":1,
+            "bullet": {
+                "maxRange": 300
+            }
+        },
+        {
+            "name": "镇星-点防",
+            "type": "PointDefenseWeapon",
+            "display": false,
+            "x": 14.25,
+            "y": 31.5,
+            "rotate": true,
+            "rotateSpeed": 6,
+            "mirror": true,
+            "alternate": false,
+            "shootY": 2,
+            "inaccuracy": 0,
+            "recoil": 1,
+            "reload": 3,
+            "targetInterval": 10,
+            "targetSwitchInterval": 4,
+            "beamEffect":{
+                "type": "WrapEffect",
+                "effect": "pointBeam",
+                "color": "ff5b5b"
+            },
+            "bullet": {
+                "speed": 28,
+                "lifetime": 10,
+                "shootEffect": "sparkShoot",
+                "hitEffect":{
+                    "type": "WrapEffect",
+                    "effect": "pointHit",
+                    "color": "ff5b5b"
+                },
+                "maxRange": 420,
+                "damage": 240
+            }
+        },
+		{
+			"name": "明烛3",
+			"reload": 15,
+			"x": 17.5,
+			"y": 10,
+			"shootY": 6,
+			"rotate": true,
+			"rotateSpeed": 15,
+			"shootCone": 15,
+			"inaccuracy": 5,
+			"shoot": {
+				"shots": 4,
+				"shotDelay": 2
+			},
+			"controllable": false,
+			"autoTarget": true,
+			"layerOffset": 0.001,
+			"bullet": {
+				"type": "BasicBulletType",
+				"speed": 15,
+				"lifetime": 20,
+				"width": 8,
+				"height": 20,
+				"damage": 60,
+				"pierceArmor": true,
+				"pierce": true,
+				"pierceCap": 3,
+				"statusDuration": 300,
+				"status": "碎解",
+				"frontColor": "FFFFFF",
+				"backColor": "ff5b5b",
+				"trailLength": 6,
+				"trailWidth": 2,
+				"trailColor": "ff5b5b88",
+				"trailRotation": true,
+				"shootEffect": "shootSmallColor",
+				"smokeEffect": "shootSmallSmoke",
+				"hitEffect": "hitBulletBig",
+				"hitColor": "ff5b5b",
+				"despawnEffect": "hitBulletColor"
+			}
+		}
+    ],
+    "parts": [
+        {
+            "type": "HoverPart",
+            "layerOffset": -1,
+            "mirror": true,
+            "x": -24,
+            "y": -33,
+            "radius": 24,
+            "color": "FF5B5B",
+            "phase": 100,
+            "circles": 2,
+            "stroke": 6,
+            "minStroke": 0
+        },
+        {
+            "type": "ShapePart",
+            "stroke": 2.5,
+            "strokeTo": 2.5,
+            "color": "FF5B5BAA",
+            "circle": true,
+            "hollow": true,
+            "radius": 300,
+            "radiusTo": 300,
+            "layer": 110
+        },
+        {
+            "type": "HaloPart",
+            "rotateSpeed": 0,
+            "sides": 3,
+            "shapes": 4,
+            "color": "FF5B5BAA",
+            "tri": true,
+            "hollow": true,
+            "stroke": 0,
+            "strokeTo": 0.1,
+            "radius": 36,
+            "radiusTo": 36,
+            "triLength": 84,
+            "triLengthTo": 84,
+            "haloRadius": 200,
+            "haloRotation": 0,
+            "haloRotateSpeed": -0.25,
+            "layer": 110
+        },
+        {
+            "type": "HaloPart",
+            "rotateSpeed": 0,
+            "sides": 3,
+            "shapes": 4,
+            "color": "FF5B5BAA",
+            "tri": true,
+            "hollow": true,
+            "stroke": 0,
+            "strokeTo": 0.1,
+            "radius": 36,
+            "radiusTo": 36,
+            "triLength": 16,
+            "triLengthTo": 16,
+            "haloRadius": 200,
+            "shapeRotation": 180,
+            "haloRotation": 0,
+            "haloRotateSpeed": -0.25,
+            "layer": 110
+        },
+        {
+            "type": "HaloPart",
+            "rotateSpeed": 0,
+            "sides": 3,
+            "shapes": 4,
+            "color": "FF5B5BAA",
+            "tri": true,
+            "hollow": true,
+            "stroke": 0,
+            "strokeTo": 0.1,
+            "radius": 36,
+            "radiusTo": 36,
+            "triLength": 24,
+            "triLengthTo": 24,
+            "haloRadius": 300,
+            "shapeRotation": 180,
+            "haloRotateSpeed": -0.33,
+            "layer": 110
+        },
+        {
+            "type": "HaloPart",
+            "rotateSpeed": 0,
+            "sides": 3,
+            "shapes": 4,
+            "color": "FF5B5BAA",
+            "tri": true,
+            "hollow": true,
+            "stroke": 0,
+            "strokeTo": 0.1,
+            "radius": 24,
+            "radiusTo": 24,
+            "triLength": 60,
+            "triLengthTo": 60,
+            "haloRadius": 375,
+            "haloRotation": 90,
+            "shapeRotation": 180,
+            "haloRotateSpeed": 0.15,
+            "layer": 110
+        }
+    ]
+}

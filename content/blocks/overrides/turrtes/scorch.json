@@ -1,36 +1,40 @@
 {
-    "ammoTypes": {
+	"ammoTypes": {
 		"coal": {
 			"speed": 3.35,
 			"lifetime": 18,
 			"damage": 17,
-            "status": "burning",
+			"status": "burning",
 			"statusDuration": 300,
 			"pierce": true,
 			"hitSize": 7,
-            "collidesAir": false,
+			"width": 0,
+			"height": 0,
+			"collidesAir": false,
 			"ammoMultiplier": 3,
 			"shootEffect": "shootSmallFlame",
 			"hitEffect": "hitFlameSmall",
 			"despawnEffect": "none",
-            "keepVelocity":false,
-            "hittable": false
+			"keepVelocity":false,
+			"hittable": false
 		},
 		"pyratite": {
 			"speed": 4,
 			"lifetime": 18,
 			"damage": 60,
-            "status": "burning",
+			"status": "burning",
 			"statusDuration": 600,
 			"pierce": true,
 			"hitSize": 7,
-            "collidesAir": false,
+			"width": 0,
+			"height": 0,
+			"collidesAir": false,
 			"ammoMultiplier": 6,
 			"shootEffect": "shootPyraFlame",
 			"hitEffect": "hitFlameSmall",
 			"despawnEffect": "none",
-            "keepVelocity":false,
-            "hittable": false
+			"keepVelocity":false,
+			"hittable": false
 		}
-    }
+	}
 }

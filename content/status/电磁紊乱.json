@@ -1,0 +1,16 @@
+{
+	"color": "FF5B5B",
+	"speedMultiplier": 0.2,
+	"reloadMultiplier": 0.2,
+	"effectChance": 0.167,
+	"effect": {
+		"type": "MultiEffect",
+		"effects": [
+			{
+                    "type": "WrapEffect",
+                    "effect": "pointShockwave",
+                    "color": "ff5b5b"
+			}
+		]
+	}
+}
